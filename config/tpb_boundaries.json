@@ -1,0 +1,29 @@
+{
+  "description": "TPB boundary services and the project rule for spatial work. Human-readable version: README_BOUNDARIES.md",
+  "checked": "2026-12-08",
+  "service": "https://gis.mwcog.org/wa/rest/services/RTDC/Boundaries/MapServer",
+  "native_crs": {"wkid": 102685, "latest_wkid": 2248, "name": "NAD83 Maryland State Plane (US feet)"},
+  "layers": {
+    "modeled_area": {
+      "id": 0, "name": "Mapping Boundaries - TPB Modeled Area", "features": 26, "name_field": "NAMELSAD",
+      "query": "https://gis.mwcog.org/wa/rest/services/RTDC/Boundaries/MapServer/0/query?outFields=*&where=1%3D1"
+    },
+    "members": {
+      "id": 1, "name": "Mapping Boundaries - TPB Members", "features": 22, "name_field": "TPBMember.NAMELSAD",
+      "query": "https://gis.mwcog.org/wa/rest/services/RTDC/Boundaries/MapServer/1/query?outFields=*&where=1%3D1"
+    }
+  },
+  "rule": {
+    "analysis_area": "modeled_area (dissolved)",
+    "drop_outside_modeled_area": true,
+    "flag_column": "outside_tpb_member_area",
+    "flag_meaning": {"1": "not inside any TPB Member jurisdiction (still inside the modeled area)", "0": "inside a TPB Member jurisdiction"},
+    "report_difference_in_every_tpb_result": true
+  },
+  "modeled_area_not_members": [
+    "Carroll MD", "Howard MD", "Anne Arundel MD", "Calvert MD", "St. Mary's MD",
+    "Stafford VA", "Fauquier VA", "Spotsylvania VA", "King George VA", "Fredericksburg VA", "Clarke VA", "Jefferson WV"
+  ],
+  "context_source": "Moran, M. S. (2018-05-08). An Introduction to the TPB Travel Demand Forecasting Model. COG Cooperative Forecasting and Data Subcommittee. coop_forec_subc_180508_tpb_tdfm_TemplateB_v5.pdf",
+  "legacy_not_for_tpb_work": "config/ncr_boundary.json (COG_24Agencies footprint)"
+}
