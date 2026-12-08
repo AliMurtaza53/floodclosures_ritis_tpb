@@ -17,11 +17,8 @@ TPB package: July 8 2019 flood closures, future-work proposal, spatial database.
 - `README_BOUNDARIES.md` and `AGENTS.MD`: Modeled Area plus the `outside_tpb_member_area` flag, reported in every TPB result.
 - One commit per task. The user pushes.
 
-## Pending, needs ArcGIS Pro closed
-ArcGIS Pro holds `.lock` files on these, so they could not be moved yet:
-- `TPB_GIS_handoff_20261124/` (to `A3_spatial_db/`)
-- `July8_2019_scenario_evidence_20261124/` (to `A1_flood_closure_2019-07-08/`)
-- the empty shell of `july_8_2019_dmv_flood_closures_v2_VALIDATIONSET/` (only locks left)
+## Not in git
+File geodatabases (`*.gdb/`) stay on disk but are gitignored: binary, large, and ArcGIS rewrites them. The CSV/GeoJSON exports next to them carry the same data. `data/raw/` (RITIS) is also ignored.
 
 ## Known duplicates, not deleted
 - `TPB_GIS_handoff_20261124/TPB_GIS_handoff_20261124/` repeats the outer folder.
