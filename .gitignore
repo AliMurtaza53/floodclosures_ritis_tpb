@@ -2,3 +2,6 @@
 __pycache__/
 *.pyc
 **/data/processed/_*.json
+data/raw/*
+!data/raw/README.md
+!data/raw/MANIFEST.csv
