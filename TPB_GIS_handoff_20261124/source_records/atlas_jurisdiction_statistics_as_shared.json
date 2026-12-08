@@ -1,0 +1,1603 @@
+{
+  "period": "1996\u20132024",
+  "region": {
+    "name": "All TPB Member Jurisdictions",
+    "where": "(CZ_TYPE = 'C' AND ((STATE = 'DISTRICT OF COLUMBIA' AND CZ_FIPS IN (1)) OR (STATE = 'MARYLAND' AND CZ_FIPS IN (17, 21, 31, 33)) OR (STATE = 'VIRGINIA' AND CZ_FIPS IN (13, 59, 107, 153, 510, 600, 610, 683, 685)))) OR (CZ_TYPE = 'Z' AND ((STATE = 'DISTRICT OF COLUMBIA' AND CZ_FIPS IN (1)) OR (STATE = 'MARYLAND' AND CZ_FIPS IN (4, 9, 13, 16, 503, 504)) OR (STATE = 'VIRGINIA' AND CZ_FIPS IN (42, 52, 53, 54, 505, 506, 526, 527))))",
+    "total": 11652,
+    "flash_flood": 1002,
+    "flood": 1292,
+    "coastal_flood": 100,
+    "flood_all": 2611,
+    "heat": 586,
+    "wind": 4341,
+    "top_types": [
+      {
+        "type": "Thunderstorm Wind",
+        "count": 4168
+      },
+      {
+        "type": "Flood",
+        "count": 1292
+      },
+      {
+        "type": "Winter Weather",
+        "count": 1045
+      },
+      {
+        "type": "Flash Flood",
+        "count": 1002
+      },
+      {
+        "type": "Hail",
+        "count": 833
+      },
+      {
+        "type": "Dense Fog",
+        "count": 616
+      }
+    ],
+    "parent_note": null
+  },
+  "jurisdictions": [
+    {
+      "id": "24031",
+      "name": "Montgomery County",
+      "where": "(CZ_TYPE = 'C' AND STATE = 'MARYLAND' AND CZ_FIPS = 31) OR (CZ_TYPE = 'Z' AND STATE = 'MARYLAND' AND CZ_FIPS IN (9, 503, 504))",
+      "total": 1976,
+      "flash_flood": 215,
+      "flood": 199,
+      "coastal_flood": 0,
+      "flood_all": 443,
+      "heat": 70,
+      "wind": 773,
+      "top_types": [
+        {
+          "type": "Thunderstorm Wind",
+          "count": 743
+        },
+        {
+          "type": "Flash Flood",
+          "count": 215
+        },
+        {
+          "type": "Flood",
+          "count": 199
+        },
+        {
+          "type": "Winter Weather",
+          "count": 189
+        },
+        {
+          "type": "Hail",
+          "count": 155
+        },
+        {
+          "type": "Dense Fog",
+          "count": 97
+        }
+      ],
+      "parent_note": null
+    },
+    {
+      "id": "51059",
+      "name": "Fairfax County",
+      "where": "(CZ_TYPE = 'C' AND STATE = 'VIRGINIA' AND CZ_FIPS = 59) OR (CZ_TYPE = 'Z' AND STATE = 'VIRGINIA' AND CZ_FIPS IN (53))",
+      "total": 1718,
+      "flash_flood": 212,
+      "flood": 287,
+      "coastal_flood": 1,
+      "flood_all": 521,
+      "heat": 62,
+      "wind": 636,
+      "top_types": [
+        {
+          "type": "Thunderstorm Wind",
+          "count": 618
+        },
+        {
+          "type": "Flood",
+          "count": 287
+        },
+        {
+          "type": "Flash Flood",
+          "count": 212
+        },
+        {
+          "type": "Hail",
+          "count": 143
+        },
+        {
+          "type": "Winter Weather",
+          "count": 108
+        },
+        {
+          "type": "Dense Fog",
+          "count": 70
+        }
+      ],
+      "parent_note": null
+    },
+    {
+      "id": "51107",
+      "name": "Loudoun County",
+      "where": "(CZ_TYPE = 'C' AND STATE = 'VIRGINIA' AND CZ_FIPS = 107) OR (CZ_TYPE = 'Z' AND STATE = 'VIRGINIA' AND CZ_FIPS IN (42, 505, 506))",
+      "total": 1536,
+      "flash_flood": 70,
+      "flood": 124,
+      "coastal_flood": 0,
+      "flood_all": 210,
+      "heat": 56,
+      "wind": 614,
+      "top_types": [
+        {
+          "type": "Thunderstorm Wind",
+          "count": 587
+        },
+        {
+          "type": "Winter Weather",
+          "count": 180
+        },
+        {
+          "type": "Hail",
+          "count": 133
+        },
+        {
+          "type": "Flood",
+          "count": 124
+        },
+        {
+          "type": "Dense Fog",
+          "count": 114
+        },
+        {
+          "type": "Flash Flood",
+          "count": 70
+        }
+      ],
+      "parent_note": null
+    },
+    {
+      "id": "24021",
+      "name": "Frederick County",
+      "where": "(CZ_TYPE = 'C' AND STATE = 'MARYLAND' AND CZ_FIPS = 21) OR (CZ_TYPE = 'Z' AND STATE = 'MARYLAND' AND CZ_FIPS IN (4))",
+      "total": 1441,
+      "flash_flood": 90,
+      "flood": 218,
+      "coastal_flood": 0,
+      "flood_all": 328,
+      "heat": 45,
+      "wind": 537,
+      "top_types": [
+        {
+          "type": "Thunderstorm Wind",
+          "count": 506
+        },
+        {
+          "type": "Flood",
+          "count": 218
+        },
+        {
+          "type": "Winter Weather",
+          "count": 134
+        },
+        {
+          "type": "Flash Flood",
+          "count": 90
+        },
+        {
+          "type": "Dense Fog",
+          "count": 89
+        },
+        {
+          "type": "Winter Storm",
+          "count": 71
+        }
+      ],
+      "parent_note": null
+    },
+    {
+      "id": "24033",
+      "name": "Prince George's County",
+      "where": "(CZ_TYPE = 'C' AND STATE = 'MARYLAND' AND CZ_FIPS = 33) OR (CZ_TYPE = 'Z' AND STATE = 'MARYLAND' AND CZ_FIPS IN (13))",
+      "total": 1190,
+      "flash_flood": 111,
+      "flood": 103,
+      "coastal_flood": 0,
+      "flood_all": 247,
+      "heat": 70,
+      "wind": 476,
+      "top_types": [
+        {
+          "type": "Thunderstorm Wind",
+          "count": 460
+        },
+        {
+          "type": "Flash Flood",
+          "count": 111
+        },
+        {
+          "type": "Flood",
+          "count": 103
+        },
+        {
+          "type": "Hail",
+          "count": 89
+        },
+        {
+          "type": "Winter Weather",
+          "count": 87
+        },
+        {
+          "type": "Heat",
+          "count": 59
+        }
+      ],
+      "parent_note": null
+    },
+    {
+      "id": "51153",
+      "name": "Prince William County",
+      "where": "(CZ_TYPE = 'C' AND STATE = 'VIRGINIA' AND CZ_FIPS = 153) OR (CZ_TYPE = 'Z' AND STATE = 'VIRGINIA' AND CZ_FIPS IN (52, 526, 527))",
+      "total": 1059,
+      "flash_flood": 75,
+      "flood": 182,
+      "coastal_flood": 0,
+      "flood_all": 274,
+      "heat": 73,
+      "wind": 298,
+      "top_types": [
+        {
+          "type": "Thunderstorm Wind",
+          "count": 284
+        },
+        {
+          "type": "Flood",
+          "count": 182
+        },
+        {
+          "type": "Winter Weather",
+          "count": 105
+        },
+        {
+          "type": "Dense Fog",
+          "count": 83
+        },
+        {
+          "type": "Flash Flood",
+          "count": 75
+        },
+        {
+          "type": "Hail",
+          "count": 67
+        }
+      ],
+      "parent_note": null
+    },
+    {
+      "id": "24017",
+      "name": "Charles County",
+      "where": "(CZ_TYPE = 'C' AND STATE = 'MARYLAND' AND CZ_FIPS = 17) OR (CZ_TYPE = 'Z' AND STATE = 'MARYLAND' AND CZ_FIPS IN (16))",
+      "total": 917,
+      "flash_flood": 34,
+      "flood": 45,
+      "coastal_flood": 6,
+      "flood_all": 104,
+      "heat": 77,
+      "wind": 397,
+      "top_types": [
+        {
+          "type": "Thunderstorm Wind",
+          "count": 388
+        },
+        {
+          "type": "Hail",
+          "count": 86
+        },
+        {
+          "type": "Winter Weather",
+          "count": 74
+        },
+        {
+          "type": "Heat",
+          "count": 65
+        },
+        {
+          "type": "Flood",
+          "count": 45
+        },
+        {
+          "type": "Dense Fog",
+          "count": 42
+        }
+      ],
+      "parent_note": null
+    },
+    {
+      "id": "11001",
+      "name": "District of Columbia",
+      "where": "(CZ_TYPE = 'C' AND STATE = 'DISTRICT OF COLUMBIA' AND CZ_FIPS = 1) OR (CZ_TYPE = 'Z' AND STATE = 'DISTRICT OF COLUMBIA' AND CZ_FIPS IN (1))",
+      "total": 896,
+      "flash_flood": 108,
+      "flood": 82,
+      "coastal_flood": 66,
+      "flood_all": 270,
+      "heat": 68,
+      "wind": 295,
+      "top_types": [
+        {
+          "type": "Thunderstorm Wind",
+          "count": 282
+        },
+        {
+          "type": "Flash Flood",
+          "count": 108
+        },
+        {
+          "type": "Flood",
+          "count": 82
+        },
+        {
+          "type": "Winter Weather",
+          "count": 81
+        },
+        {
+          "type": "Coastal Flood",
+          "count": 66
+        },
+        {
+          "type": "Heat",
+          "count": 54
+        }
+      ],
+      "parent_note": null
+    },
+    {
+      "id": "51013",
+      "name": "Arlington County",
+      "where": "(CZ_TYPE = 'C' AND STATE = 'VIRGINIA' AND CZ_FIPS = 13) OR (CZ_TYPE = 'Z' AND STATE = 'VIRGINIA' AND CZ_FIPS IN (54))",
+      "total": 568,
+      "flash_flood": 22,
+      "flood": 23,
+      "coastal_flood": 25,
+      "flood_all": 81,
+      "heat": 65,
+      "wind": 164,
+      "top_types": [
+        {
+          "type": "Thunderstorm Wind",
+          "count": 149
+        },
+        {
+          "type": "Winter Weather",
+          "count": 87
+        },
+        {
+          "type": "Heat",
+          "count": 49
+        },
+        {
+          "type": "Dense Fog",
+          "count": 34
+        },
+        {
+          "type": "Winter Storm",
+          "count": 33
+        },
+        {
+          "type": "Coastal Flood",
+          "count": 25
+        }
+      ],
+      "parent_note": null
+    },
+    {
+      "id": "51510",
+      "name": "City of Alexandria",
+      "where": "(CZ_TYPE = 'C' AND STATE = 'VIRGINIA' AND CZ_FIPS = 510) OR (CZ_TYPE = 'Z' AND STATE = 'VIRGINIA' AND CZ_FIPS IN (54))",
+      "total": 499,
+      "flash_flood": 42,
+      "flood": 24,
+      "coastal_flood": 27,
+      "flood_all": 105,
+      "heat": 65,
+      "wind": 82,
+      "top_types": [
+        {
+          "type": "Winter Weather",
+          "count": 87
+        },
+        {
+          "type": "Thunderstorm Wind",
+          "count": 67
+        },
+        {
+          "type": "Heat",
+          "count": 49
+        },
+        {
+          "type": "Flash Flood",
+          "count": 42
+        },
+        {
+          "type": "Dense Fog",
+          "count": 34
+        },
+        {
+          "type": "Winter Storm",
+          "count": 33
+        }
+      ],
+      "parent_note": null
+    },
+    {
+      "id": "51683",
+      "name": "City of Manassas",
+      "where": "(CZ_TYPE = 'C' AND STATE = 'VIRGINIA' AND CZ_FIPS = 683) OR (CZ_TYPE = 'Z' AND STATE = 'VIRGINIA' AND CZ_FIPS IN (52, 527))",
+      "total": 491,
+      "flash_flood": 9,
+      "flood": 13,
+      "coastal_flood": 0,
+      "flood_all": 31,
+      "heat": 73,
+      "wind": 48,
+      "top_types": [
+        {
+          "type": "Winter Weather",
+          "count": 101
+        },
+        {
+          "type": "Dense Fog",
+          "count": 83
+        },
+        {
+          "type": "Heat",
+          "count": 59
+        },
+        {
+          "type": "Frost/Freeze",
+          "count": 36
+        },
+        {
+          "type": "Thunderstorm Wind",
+          "count": 35
+        },
+        {
+          "type": "Winter Storm",
+          "count": 33
+        }
+      ],
+      "parent_note": null
+    },
+    {
+      "id": "51600",
+      "name": "City of Fairfax",
+      "where": "(CZ_TYPE = 'C' AND STATE = 'VIRGINIA' AND CZ_FIPS = 600) OR (CZ_TYPE = 'Z' AND STATE = 'VIRGINIA' AND CZ_FIPS IN (53))",
+      "total": 472,
+      "flash_flood": 6,
+      "flood": 17,
+      "coastal_flood": 1,
+      "flood_all": 35,
+      "heat": 62,
+      "wind": 41,
+      "top_types": [
+        {
+          "type": "Winter Weather",
+          "count": 108
+        },
+        {
+          "type": "Dense Fog",
+          "count": 70
+        },
+        {
+          "type": "Heat",
+          "count": 50
+        },
+        {
+          "type": "Winter Storm",
+          "count": 41
+        },
+        {
+          "type": "Frost/Freeze",
+          "count": 32
+        },
+        {
+          "type": "Strong Wind",
+          "count": 24
+        }
+      ],
+      "parent_note": null
+    },
+    {
+      "id": "51685",
+      "name": "City of Manassas Park",
+      "where": "(CZ_TYPE = 'C' AND STATE = 'VIRGINIA' AND CZ_FIPS = 685) OR (CZ_TYPE = 'Z' AND STATE = 'VIRGINIA' AND CZ_FIPS IN (52, 527))",
+      "total": 426,
+      "flash_flood": 2,
+      "flood": 7,
+      "coastal_flood": 0,
+      "flood_all": 17,
+      "heat": 73,
+      "wind": 13,
+      "top_types": [
+        {
+          "type": "Winter Weather",
+          "count": 101
+        },
+        {
+          "type": "Dense Fog",
+          "count": 83
+        },
+        {
+          "type": "Heat",
+          "count": 59
+        },
+        {
+          "type": "Frost/Freeze",
+          "count": 36
+        },
+        {
+          "type": "Winter Storm",
+          "count": 33
+        },
+        {
+          "type": "Strong Wind",
+          "count": 20
+        }
+      ],
+      "parent_note": null
+    },
+    {
+      "id": "51610",
+      "name": "City of Falls Church",
+      "where": "(CZ_TYPE = 'C' AND STATE = 'VIRGINIA' AND CZ_FIPS = 610) OR (CZ_TYPE = 'Z' AND STATE = 'VIRGINIA' AND CZ_FIPS IN (54))",
+      "total": 399,
+      "flash_flood": 6,
+      "flood": 7,
+      "coastal_flood": 25,
+      "flood_all": 51,
+      "heat": 65,
+      "wind": 41,
+      "top_types": [
+        {
+          "type": "Winter Weather",
+          "count": 87
+        },
+        {
+          "type": "Heat",
+          "count": 49
+        },
+        {
+          "type": "Dense Fog",
+          "count": 34
+        },
+        {
+          "type": "Winter Storm",
+          "count": 33
+        },
+        {
+          "type": "Thunderstorm Wind",
+          "count": 26
+        },
+        {
+          "type": "Coastal Flood",
+          "count": 25
+        }
+      ],
+      "parent_note": null
+    }
+  ],
+  "polygon_map": {
+    "Alexandria": {
+      "display_name": "Alexandria",
+      "jurisdiction": "City of Alexandria",
+      "stats": {
+        "id": "51510",
+        "name": "City of Alexandria",
+        "where": "(CZ_TYPE = 'C' AND STATE = 'VIRGINIA' AND CZ_FIPS = 510) OR (CZ_TYPE = 'Z' AND STATE = 'VIRGINIA' AND CZ_FIPS IN (54))",
+        "total": 499,
+        "flash_flood": 42,
+        "flood": 24,
+        "coastal_flood": 27,
+        "flood_all": 105,
+        "heat": 65,
+        "wind": 82,
+        "top_types": [
+          {
+            "type": "Winter Weather",
+            "count": 87
+          },
+          {
+            "type": "Thunderstorm Wind",
+            "count": 67
+          },
+          {
+            "type": "Heat",
+            "count": 49
+          },
+          {
+            "type": "Flash Flood",
+            "count": 42
+          },
+          {
+            "type": "Dense Fog",
+            "count": 34
+          },
+          {
+            "type": "Winter Storm",
+            "count": 33
+          }
+        ],
+        "parent_note": null
+      },
+      "parent_note": null
+    },
+    "Arlington": {
+      "display_name": "Arlington",
+      "jurisdiction": "Arlington County",
+      "stats": {
+        "id": "51013",
+        "name": "Arlington County",
+        "where": "(CZ_TYPE = 'C' AND STATE = 'VIRGINIA' AND CZ_FIPS = 13) OR (CZ_TYPE = 'Z' AND STATE = 'VIRGINIA' AND CZ_FIPS IN (54))",
+        "total": 568,
+        "flash_flood": 22,
+        "flood": 23,
+        "coastal_flood": 25,
+        "flood_all": 81,
+        "heat": 65,
+        "wind": 164,
+        "top_types": [
+          {
+            "type": "Thunderstorm Wind",
+            "count": 149
+          },
+          {
+            "type": "Winter Weather",
+            "count": 87
+          },
+          {
+            "type": "Heat",
+            "count": 49
+          },
+          {
+            "type": "Dense Fog",
+            "count": 34
+          },
+          {
+            "type": "Winter Storm",
+            "count": 33
+          },
+          {
+            "type": "Coastal Flood",
+            "count": 25
+          }
+        ],
+        "parent_note": null
+      },
+      "parent_note": null
+    },
+    "Bowie": {
+      "display_name": "Bowie",
+      "jurisdiction": "Prince George's County",
+      "stats": {
+        "id": "24033",
+        "name": "Prince George's County",
+        "where": "(CZ_TYPE = 'C' AND STATE = 'MARYLAND' AND CZ_FIPS = 33) OR (CZ_TYPE = 'Z' AND STATE = 'MARYLAND' AND CZ_FIPS IN (13))",
+        "total": 1190,
+        "flash_flood": 111,
+        "flood": 103,
+        "coastal_flood": 0,
+        "flood_all": 247,
+        "heat": 70,
+        "wind": 476,
+        "top_types": [
+          {
+            "type": "Thunderstorm Wind",
+            "count": 460
+          },
+          {
+            "type": "Flash Flood",
+            "count": 111
+          },
+          {
+            "type": "Flood",
+            "count": 103
+          },
+          {
+            "type": "Hail",
+            "count": 89
+          },
+          {
+            "type": "Winter Weather",
+            "count": 87
+          },
+          {
+            "type": "Heat",
+            "count": 59
+          }
+        ],
+        "parent_note": null
+      },
+      "parent_note": "NOAA Storm Events attributes weather reports to Prince George's County; city-level totals are not separately coded."
+    },
+    "Charles": {
+      "display_name": "Charles",
+      "jurisdiction": "Charles County",
+      "stats": {
+        "id": "24017",
+        "name": "Charles County",
+        "where": "(CZ_TYPE = 'C' AND STATE = 'MARYLAND' AND CZ_FIPS = 17) OR (CZ_TYPE = 'Z' AND STATE = 'MARYLAND' AND CZ_FIPS IN (16))",
+        "total": 917,
+        "flash_flood": 34,
+        "flood": 45,
+        "coastal_flood": 6,
+        "flood_all": 104,
+        "heat": 77,
+        "wind": 397,
+        "top_types": [
+          {
+            "type": "Thunderstorm Wind",
+            "count": 388
+          },
+          {
+            "type": "Hail",
+            "count": 86
+          },
+          {
+            "type": "Winter Weather",
+            "count": 74
+          },
+          {
+            "type": "Heat",
+            "count": 65
+          },
+          {
+            "type": "Flood",
+            "count": 45
+          },
+          {
+            "type": "Dense Fog",
+            "count": 42
+          }
+        ],
+        "parent_note": null
+      },
+      "parent_note": null
+    },
+    "College Park": {
+      "display_name": "College Park",
+      "jurisdiction": "Prince George's County",
+      "stats": {
+        "id": "24033",
+        "name": "Prince George's County",
+        "where": "(CZ_TYPE = 'C' AND STATE = 'MARYLAND' AND CZ_FIPS = 33) OR (CZ_TYPE = 'Z' AND STATE = 'MARYLAND' AND CZ_FIPS IN (13))",
+        "total": 1190,
+        "flash_flood": 111,
+        "flood": 103,
+        "coastal_flood": 0,
+        "flood_all": 247,
+        "heat": 70,
+        "wind": 476,
+        "top_types": [
+          {
+            "type": "Thunderstorm Wind",
+            "count": 460
+          },
+          {
+            "type": "Flash Flood",
+            "count": 111
+          },
+          {
+            "type": "Flood",
+            "count": 103
+          },
+          {
+            "type": "Hail",
+            "count": 89
+          },
+          {
+            "type": "Winter Weather",
+            "count": 87
+          },
+          {
+            "type": "Heat",
+            "count": 59
+          }
+        ],
+        "parent_note": null
+      },
+      "parent_note": "NOAA Storm Events attributes weather reports to Prince George's County; city-level totals are not separately coded."
+    },
+    "District of Columbia": {
+      "display_name": "District of Columbia",
+      "jurisdiction": "District of Columbia",
+      "stats": {
+        "id": "11001",
+        "name": "District of Columbia",
+        "where": "(CZ_TYPE = 'C' AND STATE = 'DISTRICT OF COLUMBIA' AND CZ_FIPS = 1) OR (CZ_TYPE = 'Z' AND STATE = 'DISTRICT OF COLUMBIA' AND CZ_FIPS IN (1))",
+        "total": 896,
+        "flash_flood": 108,
+        "flood": 82,
+        "coastal_flood": 66,
+        "flood_all": 270,
+        "heat": 68,
+        "wind": 295,
+        "top_types": [
+          {
+            "type": "Thunderstorm Wind",
+            "count": 282
+          },
+          {
+            "type": "Flash Flood",
+            "count": 108
+          },
+          {
+            "type": "Flood",
+            "count": 82
+          },
+          {
+            "type": "Winter Weather",
+            "count": 81
+          },
+          {
+            "type": "Coastal Flood",
+            "count": 66
+          },
+          {
+            "type": "Heat",
+            "count": 54
+          }
+        ],
+        "parent_note": null
+      },
+      "parent_note": null
+    },
+    "Fairfax": {
+      "display_name": "Fairfax",
+      "jurisdiction": "Fairfax County",
+      "stats": {
+        "id": "51059",
+        "name": "Fairfax County",
+        "where": "(CZ_TYPE = 'C' AND STATE = 'VIRGINIA' AND CZ_FIPS = 59) OR (CZ_TYPE = 'Z' AND STATE = 'VIRGINIA' AND CZ_FIPS IN (53))",
+        "total": 1718,
+        "flash_flood": 212,
+        "flood": 287,
+        "coastal_flood": 1,
+        "flood_all": 521,
+        "heat": 62,
+        "wind": 636,
+        "top_types": [
+          {
+            "type": "Thunderstorm Wind",
+            "count": 618
+          },
+          {
+            "type": "Flood",
+            "count": 287
+          },
+          {
+            "type": "Flash Flood",
+            "count": 212
+          },
+          {
+            "type": "Hail",
+            "count": 143
+          },
+          {
+            "type": "Winter Weather",
+            "count": 108
+          },
+          {
+            "type": "Dense Fog",
+            "count": 70
+          }
+        ],
+        "parent_note": null
+      },
+      "parent_note": null
+    },
+    "Falls Church": {
+      "display_name": "Falls Church",
+      "jurisdiction": "City of Falls Church",
+      "stats": {
+        "id": "51610",
+        "name": "City of Falls Church",
+        "where": "(CZ_TYPE = 'C' AND STATE = 'VIRGINIA' AND CZ_FIPS = 610) OR (CZ_TYPE = 'Z' AND STATE = 'VIRGINIA' AND CZ_FIPS IN (54))",
+        "total": 399,
+        "flash_flood": 6,
+        "flood": 7,
+        "coastal_flood": 25,
+        "flood_all": 51,
+        "heat": 65,
+        "wind": 41,
+        "top_types": [
+          {
+            "type": "Winter Weather",
+            "count": 87
+          },
+          {
+            "type": "Heat",
+            "count": 49
+          },
+          {
+            "type": "Dense Fog",
+            "count": 34
+          },
+          {
+            "type": "Winter Storm",
+            "count": 33
+          },
+          {
+            "type": "Thunderstorm Wind",
+            "count": 26
+          },
+          {
+            "type": "Coastal Flood",
+            "count": 25
+          }
+        ],
+        "parent_note": null
+      },
+      "parent_note": null
+    },
+    "Frederick": {
+      "display_name": "Frederick",
+      "jurisdiction": "Frederick County",
+      "stats": {
+        "id": "24021",
+        "name": "Frederick County",
+        "where": "(CZ_TYPE = 'C' AND STATE = 'MARYLAND' AND CZ_FIPS = 21) OR (CZ_TYPE = 'Z' AND STATE = 'MARYLAND' AND CZ_FIPS IN (4))",
+        "total": 1441,
+        "flash_flood": 90,
+        "flood": 218,
+        "coastal_flood": 0,
+        "flood_all": 328,
+        "heat": 45,
+        "wind": 537,
+        "top_types": [
+          {
+            "type": "Thunderstorm Wind",
+            "count": 506
+          },
+          {
+            "type": "Flood",
+            "count": 218
+          },
+          {
+            "type": "Winter Weather",
+            "count": 134
+          },
+          {
+            "type": "Flash Flood",
+            "count": 90
+          },
+          {
+            "type": "Dense Fog",
+            "count": 89
+          },
+          {
+            "type": "Winter Storm",
+            "count": 71
+          }
+        ],
+        "parent_note": null
+      },
+      "parent_note": null
+    },
+    "Gaithersburg": {
+      "display_name": "Gaithersburg",
+      "jurisdiction": "Montgomery County",
+      "stats": {
+        "id": "24031",
+        "name": "Montgomery County",
+        "where": "(CZ_TYPE = 'C' AND STATE = 'MARYLAND' AND CZ_FIPS = 31) OR (CZ_TYPE = 'Z' AND STATE = 'MARYLAND' AND CZ_FIPS IN (9, 503, 504))",
+        "total": 1976,
+        "flash_flood": 215,
+        "flood": 199,
+        "coastal_flood": 0,
+        "flood_all": 443,
+        "heat": 70,
+        "wind": 773,
+        "top_types": [
+          {
+            "type": "Thunderstorm Wind",
+            "count": 743
+          },
+          {
+            "type": "Flash Flood",
+            "count": 215
+          },
+          {
+            "type": "Flood",
+            "count": 199
+          },
+          {
+            "type": "Winter Weather",
+            "count": 189
+          },
+          {
+            "type": "Hail",
+            "count": 155
+          },
+          {
+            "type": "Dense Fog",
+            "count": 97
+          }
+        ],
+        "parent_note": null
+      },
+      "parent_note": "NOAA Storm Events attributes weather reports to Montgomery County; city-level totals are not separately coded."
+    },
+    "Greenbelt": {
+      "display_name": "Greenbelt",
+      "jurisdiction": "Prince George's County",
+      "stats": {
+        "id": "24033",
+        "name": "Prince George's County",
+        "where": "(CZ_TYPE = 'C' AND STATE = 'MARYLAND' AND CZ_FIPS = 33) OR (CZ_TYPE = 'Z' AND STATE = 'MARYLAND' AND CZ_FIPS IN (13))",
+        "total": 1190,
+        "flash_flood": 111,
+        "flood": 103,
+        "coastal_flood": 0,
+        "flood_all": 247,
+        "heat": 70,
+        "wind": 476,
+        "top_types": [
+          {
+            "type": "Thunderstorm Wind",
+            "count": 460
+          },
+          {
+            "type": "Flash Flood",
+            "count": 111
+          },
+          {
+            "type": "Flood",
+            "count": 103
+          },
+          {
+            "type": "Hail",
+            "count": 89
+          },
+          {
+            "type": "Winter Weather",
+            "count": 87
+          },
+          {
+            "type": "Heat",
+            "count": 59
+          }
+        ],
+        "parent_note": null
+      },
+      "parent_note": "NOAA Storm Events attributes weather reports to Prince George's County; city-level totals are not separately coded."
+    },
+    "Hyattsville": {
+      "display_name": "Hyattsville",
+      "jurisdiction": "Prince George's County",
+      "stats": {
+        "id": "24033",
+        "name": "Prince George's County",
+        "where": "(CZ_TYPE = 'C' AND STATE = 'MARYLAND' AND CZ_FIPS = 33) OR (CZ_TYPE = 'Z' AND STATE = 'MARYLAND' AND CZ_FIPS IN (13))",
+        "total": 1190,
+        "flash_flood": 111,
+        "flood": 103,
+        "coastal_flood": 0,
+        "flood_all": 247,
+        "heat": 70,
+        "wind": 476,
+        "top_types": [
+          {
+            "type": "Thunderstorm Wind",
+            "count": 460
+          },
+          {
+            "type": "Flash Flood",
+            "count": 111
+          },
+          {
+            "type": "Flood",
+            "count": 103
+          },
+          {
+            "type": "Hail",
+            "count": 89
+          },
+          {
+            "type": "Winter Weather",
+            "count": 87
+          },
+          {
+            "type": "Heat",
+            "count": 59
+          }
+        ],
+        "parent_note": null
+      },
+      "parent_note": "NOAA Storm Events attributes weather reports to Prince George's County; city-level totals are not separately coded."
+    },
+    "Laurel": {
+      "display_name": "Laurel",
+      "jurisdiction": "Prince George's County",
+      "stats": {
+        "id": "24033",
+        "name": "Prince George's County",
+        "where": "(CZ_TYPE = 'C' AND STATE = 'MARYLAND' AND CZ_FIPS = 33) OR (CZ_TYPE = 'Z' AND STATE = 'MARYLAND' AND CZ_FIPS IN (13))",
+        "total": 1190,
+        "flash_flood": 111,
+        "flood": 103,
+        "coastal_flood": 0,
+        "flood_all": 247,
+        "heat": 70,
+        "wind": 476,
+        "top_types": [
+          {
+            "type": "Thunderstorm Wind",
+            "count": 460
+          },
+          {
+            "type": "Flash Flood",
+            "count": 111
+          },
+          {
+            "type": "Flood",
+            "count": 103
+          },
+          {
+            "type": "Hail",
+            "count": 89
+          },
+          {
+            "type": "Winter Weather",
+            "count": 87
+          },
+          {
+            "type": "Heat",
+            "count": 59
+          }
+        ],
+        "parent_note": null
+      },
+      "parent_note": "NOAA Storm Events attributes weather reports to Prince George's County; city-level totals are not separately coded."
+    },
+    "Loudoun": {
+      "display_name": "Loudoun",
+      "jurisdiction": "Loudoun County",
+      "stats": {
+        "id": "51107",
+        "name": "Loudoun County",
+        "where": "(CZ_TYPE = 'C' AND STATE = 'VIRGINIA' AND CZ_FIPS = 107) OR (CZ_TYPE = 'Z' AND STATE = 'VIRGINIA' AND CZ_FIPS IN (42, 505, 506))",
+        "total": 1536,
+        "flash_flood": 70,
+        "flood": 124,
+        "coastal_flood": 0,
+        "flood_all": 210,
+        "heat": 56,
+        "wind": 614,
+        "top_types": [
+          {
+            "type": "Thunderstorm Wind",
+            "count": 587
+          },
+          {
+            "type": "Winter Weather",
+            "count": 180
+          },
+          {
+            "type": "Hail",
+            "count": 133
+          },
+          {
+            "type": "Flood",
+            "count": 124
+          },
+          {
+            "type": "Dense Fog",
+            "count": 114
+          },
+          {
+            "type": "Flash Flood",
+            "count": 70
+          }
+        ],
+        "parent_note": null
+      },
+      "parent_note": null
+    },
+    "Manassas": {
+      "display_name": "Manassas",
+      "jurisdiction": "City of Manassas",
+      "stats": {
+        "id": "51683",
+        "name": "City of Manassas",
+        "where": "(CZ_TYPE = 'C' AND STATE = 'VIRGINIA' AND CZ_FIPS = 683) OR (CZ_TYPE = 'Z' AND STATE = 'VIRGINIA' AND CZ_FIPS IN (52, 527))",
+        "total": 491,
+        "flash_flood": 9,
+        "flood": 13,
+        "coastal_flood": 0,
+        "flood_all": 31,
+        "heat": 73,
+        "wind": 48,
+        "top_types": [
+          {
+            "type": "Winter Weather",
+            "count": 101
+          },
+          {
+            "type": "Dense Fog",
+            "count": 83
+          },
+          {
+            "type": "Heat",
+            "count": 59
+          },
+          {
+            "type": "Frost/Freeze",
+            "count": 36
+          },
+          {
+            "type": "Thunderstorm Wind",
+            "count": 35
+          },
+          {
+            "type": "Winter Storm",
+            "count": 33
+          }
+        ],
+        "parent_note": null
+      },
+      "parent_note": null
+    },
+    "Manassas Park": {
+      "display_name": "Manassas Park",
+      "jurisdiction": "City of Manassas Park",
+      "stats": {
+        "id": "51685",
+        "name": "City of Manassas Park",
+        "where": "(CZ_TYPE = 'C' AND STATE = 'VIRGINIA' AND CZ_FIPS = 685) OR (CZ_TYPE = 'Z' AND STATE = 'VIRGINIA' AND CZ_FIPS IN (52, 527))",
+        "total": 426,
+        "flash_flood": 2,
+        "flood": 7,
+        "coastal_flood": 0,
+        "flood_all": 17,
+        "heat": 73,
+        "wind": 13,
+        "top_types": [
+          {
+            "type": "Winter Weather",
+            "count": 101
+          },
+          {
+            "type": "Dense Fog",
+            "count": 83
+          },
+          {
+            "type": "Heat",
+            "count": 59
+          },
+          {
+            "type": "Frost/Freeze",
+            "count": 36
+          },
+          {
+            "type": "Winter Storm",
+            "count": 33
+          },
+          {
+            "type": "Strong Wind",
+            "count": 20
+          }
+        ],
+        "parent_note": null
+      },
+      "parent_note": null
+    },
+    "Montgomery": {
+      "display_name": "Montgomery",
+      "jurisdiction": "Montgomery County",
+      "stats": {
+        "id": "24031",
+        "name": "Montgomery County",
+        "where": "(CZ_TYPE = 'C' AND STATE = 'MARYLAND' AND CZ_FIPS = 31) OR (CZ_TYPE = 'Z' AND STATE = 'MARYLAND' AND CZ_FIPS IN (9, 503, 504))",
+        "total": 1976,
+        "flash_flood": 215,
+        "flood": 199,
+        "coastal_flood": 0,
+        "flood_all": 443,
+        "heat": 70,
+        "wind": 773,
+        "top_types": [
+          {
+            "type": "Thunderstorm Wind",
+            "count": 743
+          },
+          {
+            "type": "Flash Flood",
+            "count": 215
+          },
+          {
+            "type": "Flood",
+            "count": 199
+          },
+          {
+            "type": "Winter Weather",
+            "count": 189
+          },
+          {
+            "type": "Hail",
+            "count": 155
+          },
+          {
+            "type": "Dense Fog",
+            "count": 97
+          }
+        ],
+        "parent_note": null
+      },
+      "parent_note": null
+    },
+    "Prince George's": {
+      "display_name": "Prince George's",
+      "jurisdiction": "Prince George's County",
+      "stats": {
+        "id": "24033",
+        "name": "Prince George's County",
+        "where": "(CZ_TYPE = 'C' AND STATE = 'MARYLAND' AND CZ_FIPS = 33) OR (CZ_TYPE = 'Z' AND STATE = 'MARYLAND' AND CZ_FIPS IN (13))",
+        "total": 1190,
+        "flash_flood": 111,
+        "flood": 103,
+        "coastal_flood": 0,
+        "flood_all": 247,
+        "heat": 70,
+        "wind": 476,
+        "top_types": [
+          {
+            "type": "Thunderstorm Wind",
+            "count": 460
+          },
+          {
+            "type": "Flash Flood",
+            "count": 111
+          },
+          {
+            "type": "Flood",
+            "count": 103
+          },
+          {
+            "type": "Hail",
+            "count": 89
+          },
+          {
+            "type": "Winter Weather",
+            "count": 87
+          },
+          {
+            "type": "Heat",
+            "count": 59
+          }
+        ],
+        "parent_note": null
+      },
+      "parent_note": null
+    },
+    "Prince Georges": {
+      "display_name": "Prince Georges",
+      "jurisdiction": "Prince George's County",
+      "stats": {
+        "id": "24033",
+        "name": "Prince George's County",
+        "where": "(CZ_TYPE = 'C' AND STATE = 'MARYLAND' AND CZ_FIPS = 33) OR (CZ_TYPE = 'Z' AND STATE = 'MARYLAND' AND CZ_FIPS IN (13))",
+        "total": 1190,
+        "flash_flood": 111,
+        "flood": 103,
+        "coastal_flood": 0,
+        "flood_all": 247,
+        "heat": 70,
+        "wind": 476,
+        "top_types": [
+          {
+            "type": "Thunderstorm Wind",
+            "count": 460
+          },
+          {
+            "type": "Flash Flood",
+            "count": 111
+          },
+          {
+            "type": "Flood",
+            "count": 103
+          },
+          {
+            "type": "Hail",
+            "count": 89
+          },
+          {
+            "type": "Winter Weather",
+            "count": 87
+          },
+          {
+            "type": "Heat",
+            "count": 59
+          }
+        ],
+        "parent_note": null
+      },
+      "parent_note": null
+    },
+    "Prince William": {
+      "display_name": "Prince William",
+      "jurisdiction": "Prince William County",
+      "stats": {
+        "id": "51153",
+        "name": "Prince William County",
+        "where": "(CZ_TYPE = 'C' AND STATE = 'VIRGINIA' AND CZ_FIPS = 153) OR (CZ_TYPE = 'Z' AND STATE = 'VIRGINIA' AND CZ_FIPS IN (52, 526, 527))",
+        "total": 1059,
+        "flash_flood": 75,
+        "flood": 182,
+        "coastal_flood": 0,
+        "flood_all": 274,
+        "heat": 73,
+        "wind": 298,
+        "top_types": [
+          {
+            "type": "Thunderstorm Wind",
+            "count": 284
+          },
+          {
+            "type": "Flood",
+            "count": 182
+          },
+          {
+            "type": "Winter Weather",
+            "count": 105
+          },
+          {
+            "type": "Dense Fog",
+            "count": 83
+          },
+          {
+            "type": "Flash Flood",
+            "count": 75
+          },
+          {
+            "type": "Hail",
+            "count": 67
+          }
+        ],
+        "parent_note": null
+      },
+      "parent_note": null
+    },
+    "Rockville": {
+      "display_name": "Rockville",
+      "jurisdiction": "Montgomery County",
+      "stats": {
+        "id": "24031",
+        "name": "Montgomery County",
+        "where": "(CZ_TYPE = 'C' AND STATE = 'MARYLAND' AND CZ_FIPS = 31) OR (CZ_TYPE = 'Z' AND STATE = 'MARYLAND' AND CZ_FIPS IN (9, 503, 504))",
+        "total": 1976,
+        "flash_flood": 215,
+        "flood": 199,
+        "coastal_flood": 0,
+        "flood_all": 443,
+        "heat": 70,
+        "wind": 773,
+        "top_types": [
+          {
+            "type": "Thunderstorm Wind",
+            "count": 743
+          },
+          {
+            "type": "Flash Flood",
+            "count": 215
+          },
+          {
+            "type": "Flood",
+            "count": 199
+          },
+          {
+            "type": "Winter Weather",
+            "count": 189
+          },
+          {
+            "type": "Hail",
+            "count": 155
+          },
+          {
+            "type": "Dense Fog",
+            "count": 97
+          }
+        ],
+        "parent_note": null
+      },
+      "parent_note": "NOAA Storm Events attributes weather reports to Montgomery County; city-level totals are not separately coded."
+    },
+    "Takoma Park": {
+      "display_name": "Takoma Park",
+      "jurisdiction": "Montgomery County",
+      "stats": {
+        "id": "24031",
+        "name": "Montgomery County",
+        "where": "(CZ_TYPE = 'C' AND STATE = 'MARYLAND' AND CZ_FIPS = 31) OR (CZ_TYPE = 'Z' AND STATE = 'MARYLAND' AND CZ_FIPS IN (9, 503, 504))",
+        "total": 1976,
+        "flash_flood": 215,
+        "flood": 199,
+        "coastal_flood": 0,
+        "flood_all": 443,
+        "heat": 70,
+        "wind": 773,
+        "top_types": [
+          {
+            "type": "Thunderstorm Wind",
+            "count": 743
+          },
+          {
+            "type": "Flash Flood",
+            "count": 215
+          },
+          {
+            "type": "Flood",
+            "count": 199
+          },
+          {
+            "type": "Winter Weather",
+            "count": 189
+          },
+          {
+            "type": "Hail",
+            "count": 155
+          },
+          {
+            "type": "Dense Fog",
+            "count": 97
+          }
+        ],
+        "parent_note": null
+      },
+      "parent_note": "NOAA Storm Events attributes weather reports to Montgomery County; city-level totals are not separately coded."
+    },
+    "Bladensburg": {
+      "display_name": "Bladensburg",
+      "jurisdiction": "Prince George's County",
+      "stats": {
+        "id": "24033",
+        "name": "Prince George's County",
+        "where": "(CZ_TYPE = 'C' AND STATE = 'MARYLAND' AND CZ_FIPS = 33) OR (CZ_TYPE = 'Z' AND STATE = 'MARYLAND' AND CZ_FIPS IN (13))",
+        "total": 1190,
+        "flash_flood": 111,
+        "flood": 103,
+        "coastal_flood": 0,
+        "flood_all": 247,
+        "heat": 70,
+        "wind": 476,
+        "top_types": [
+          {
+            "type": "Thunderstorm Wind",
+            "count": 460
+          },
+          {
+            "type": "Flash Flood",
+            "count": 111
+          },
+          {
+            "type": "Flood",
+            "count": 103
+          },
+          {
+            "type": "Hail",
+            "count": 89
+          },
+          {
+            "type": "Winter Weather",
+            "count": 87
+          },
+          {
+            "type": "Heat",
+            "count": 59
+          }
+        ],
+        "parent_note": null
+      },
+      "parent_note": "NOAA Storm Events attributes weather reports to Prince George's County; city-level totals are not separately coded."
+    }
+  }
+}

@@ -1,0 +1,57 @@
+Inland Flooding Travel Demand Model (TDM) Analysis
+TPB and ICF previously evaluated the region’s risk to forward-looking inland flooding, including pluvial and fluvial flooding, in the Inland Flood Analysis Addendum. Building on this work, TPB conducted an analysis to assess how future flooding in the region may impact the existing roadway network and travel demand. This memorandum presents the methodology and results of the analysis, which integrates future pluvial and fluvial flooding using Fathom U.S. Flood Maps, into TPB’s Travel Demand Model (TDM) to better understand travel impacts. 
+Methodology
+Modeled Event
+The analysis assessed a 2050 1-in-100-year rainfall event across TPB’s full roadway network, intended to represent flooding associated with a future severe thunderstorm system. 
+Flood Hazard Inputs
+To evaluate the impacts from a future derecho, the analysis incorporates Fathom U.S. Pluvial and Fluvial Flood Maps for a 1-in-100-year event in 2050 under SSP2-4.5.
+The pluvial layer represents flooding due to short-term extreme rainfall exceeding surface drainage capacity.
+The fluvial layer represents riverine flooding when a river exceeds its capacity and inundates surrounding areas (approximately 6 hours or more after the peak rainfall event).
+The U.S. Fathom Pluvial and Fluvial Flood Map datasets were applied consistent with the TPB Inland Flood Analysis Addendum. The flood depth layers were used to derive a single representative value reflecting the most severe flooding condition at each location, and the layers were spatially joined to roadway assets to quantify exposure under the modeled event.
+Temporal Resolution
+The event is modeled as three time series using approximately half-day increments to capture changing flood conditions and initial recovery.
+Time Series 1: Day 1 Morning (Peak Event)
+Represents peak rainfall and surface flooding conditions. This period is modeled using the pluvial flood layer. 
+Time Series 2: Day 1 Evening (~6 Hours Post-Peak)
+Represents conditions about 6 hours after peak rainfall, when surface flooding has largely subsided and riverine flooding becomes the main source of disruption. This period is modeled using the fluvial flood layer.
+Time Series 3: Day 2 (Recovery Period)
+Represents the day following peak event, when most floodwaters have receded. Roadways closures during this period could primarily be driven by damage and cleanup needs associated with flood exposure. This period is modeled using a depth-damage function based on the fluvial layer only to focus on road segments impacted by the generally greatest flood depths and flows during and immediately after the event.
+Impact Assumptions
+Day 1 (AM, PM)
+Day 1 impacts were represented through reductions in speed and/or capacity (i.e., closure), based on flood depth at each given road segment. If a segment intersected multiple flood depths, the maximum flood depth along the segment was assumed.
+ REF _Ref221712238 \h Table 1 outlines the relationship assumed between flood depth, roadway impact, and exposure score. This approach is consistent with the methods used in the Hampton Roads Joint Land Use Study.
+Table  SEQ Table \* ARABIC 1. Day 1 flood depth thresholds and corresponding impact and exposure score.
+Exposure Score
+Flood Depth
+Roadway Impact
+0
+0.0’’
+No adjustments to speed or capacity
+1
+0.01’’- 3.0’’
+Reduction of speed to 25 mph
+2
+3.01”- 6.0’’
+Reduction of speed to 25 mph and reduction in link capacity by 50%
+3
+> 6.01”
+Reduction in capacity by 100%
+Day 2
+Day 2 impacts were represented through closures resulting from residual infrastructure damage and repair needs following floodwater recession. The analysis used the global road infrastructure depth-damage function, derived from Huizinga et al. (2017), and assumed the 40% damage likelihood, corresponding to 3.3 feet of flood depth, as the threshold to represent road closures on Day 2.
+ REF _Ref227078690 \h Table 2 outlines the relationship assumed between flood depth, roadway impact, and exposure score.
+Table  SEQ Table \* ARABIC 2. Day 2 flood depth thresholds and corresponding impact and exposure score.
+Exposure Score
+Flood Depth
+Roadway Impact
+0
+0.0’’
+No adjustments to capacity
+3
+≥ 3.3” 
+Reduction in capacity by 100%
+ 
+Potential Improvements
+There are several opportunities to build on this analysis, which are described below. 
+Bridge elevation data: The current analysis does not evaluate bridges. Future analyses could incorporate bridge elevation data derived from LiDAR to more accurately assess bridge exposure to flooding. 
+Mode shift: Additional analysis could evaluate potential mode shifts from transit to personal vehicles resulting from flooding at metro and bus stations, given that elevation data is available.  
+Additional flood scenarios: Additional flood scenarios could be evaluated, including multiple return periods (e.g., 1-in-500-year event) and temporal domains.

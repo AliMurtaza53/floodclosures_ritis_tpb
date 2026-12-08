@@ -1,0 +1,37 @@
+[
+  {
+    "sheet": "Agency reports",
+    "records": 69,
+    "columns": 33,
+    "date_type_checked": true,
+    "passed": true
+  },
+  {
+    "sheet": "NOAA storm events",
+    "records": 64,
+    "columns": 22,
+    "date_type_checked": false,
+    "passed": true
+  },
+  {
+    "sheet": "Waze flood reports",
+    "records": 2390,
+    "columns": 19,
+    "date_type_checked": false,
+    "passed": true
+  },
+  {
+    "sheet": "Combined evidence",
+    "records": 69,
+    "columns": 42,
+    "date_type_checked": false,
+    "passed": true
+  },
+  {
+    "sheet": "Model link mapping",
+    "records": 581,
+    "columns": 58,
+    "date_type_checked": false,
+    "passed": true
+  }
+]

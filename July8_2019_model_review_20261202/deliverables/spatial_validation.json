@@ -1,0 +1,68 @@
+{
+  "checks": [
+    {
+      "layer": "noaa_storm_events",
+      "rows": 64,
+      "geometry": "Point",
+      "valid": true
+    },
+    {
+      "layer": "waze_flood_reports",
+      "rows": 2390,
+      "geometry": "Point",
+      "valid": true
+    },
+    {
+      "layer": "news_support_supplied_status",
+      "rows": 60,
+      "geometry": "Point",
+      "valid": true
+    },
+    {
+      "layer": "model_network_reference",
+      "rows": 52908,
+      "geometry": "MultiLineString",
+      "valid": true
+    },
+    {
+      "layer": "news_all_supplied_records",
+      "rows": 72,
+      "geometry": null,
+      "valid": true
+    },
+    {
+      "layer": "agency_reports_with_evidence",
+      "rows": 69,
+      "geometry": "Point",
+      "valid": true
+    },
+    {
+      "layer": "agency_model_link_candidates",
+      "rows": 574,
+      "geometry": "MultiLineString",
+      "valid": true
+    },
+    {
+      "layer": "candidate_link_period_review",
+      "rows": 2296,
+      "geometry": null,
+      "valid": true
+    },
+    {
+      "layer": "supporting_evidence_associations",
+      "rows": 221,
+      "geometry": null,
+      "valid": true
+    },
+    {
+      "layer": "TPB_member_boundaries",
+      "rows": 22,
+      "geometry": "MultiPolygon",
+      "valid": true
+    }
+  ],
+  "join_keys_valid": true,
+  "verified_scenario_parameters_left_null": true,
+  "period_bounds_valid": true,
+  "source_association_ids_valid": true
+}

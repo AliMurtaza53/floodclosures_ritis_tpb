@@ -1,0 +1,61 @@
+member,segments_with_reports,seg_guid,road,composite_score,closure_count,n_events_above_median_duration,median_duration_hr,risk_2050_high,aadt
+Arlington County,58,46a13e79-deb6-4eeb-8a66-2c8a659d8552,Interstate 395 Nb,16,15,1,2.69,0.0,
+Arlington County,58,2b80439e-17a8-4ec5-8668-99d118f8ce68,Interstate 66 Eb,14,14,0,,2.7,
+Arlington County,58,00fdb6f1-2051-4625-a52f-8bf138cf83d1,Interstate 66 Eb,12,11,1,4.57,0.0,33000.0
+Charles County,73,fa0e0e77-ece3-4c4d-8f19-854ac28cac7c,Leonardtown Rd (sb/l),15,11,4,4.75,0.0,
+Charles County,73,d8f741ca-04d8-4b0a-8637-c556e3762ca4,Old Washington Rd,14,9,5,5.76,2.2,
+Charles County,73,f6c0b916-327b-4396-99b7-0bb859d99c00,Cobb Island Rd,12,10,2,3.62,0.0,
+City of Alexandria,10,946b96cb-874d-4899-8d5f-7e6a912f5a66,Interstate 395 Sb,9,8,1,4.59,2.7,80000.0
+City of Alexandria,10,1ace2604-97fc-4757-bacb-61c63aa5d561,Interstate 395 Nb,3,3,0,,3.0,87000.0
+City of Alexandria,10,9bca8f48-76d4-490c-8a95-e1fe433d2e4e,Interstate 395 Sb,2,2,0,,2.35,
+City of Bowie,8,730ae74e-2feb-45d4-a31a-eb4cf5945608,Annapolis Rd,9,8,1,1.35,0.0,
+City of Bowie,8,28f53bc9-7a68-4f9a-aae3-caf5de612878,John Hanson Hwy (wb/l),7,6,1,1.47,0.0,54226.0
+City of Bowie,8,67f35625-0a80-496f-bf3e-f124bb09da0a,John Hanson Hwy (wb/l),3,3,0,1.71,0.0,
+City of College Park,9,ef5d169f-81b3-4c75-98ce-4d094bc9c2ab,Capital Beltway,29,27,2,0.61,3.0,
+City of College Park,9,b6bbd7f2-9c6d-4268-b7fb-53278ac3ff9a,Capital Beltway (sb/l),10,10,0,0.72,0.0,
+City of College Park,9,31970872-3b1a-42a9-a6e0-725422005451,Baltimore Ave,10,9,1,1.84,0.0,
+City of Fairfax,8,e1b42bdf-cbc5-4890-813e-04169a8bee40,Embassy Ln,4,2,2,32.79,0.0,
+City of Fairfax,8,f7f017ad-ad6a-4f4f-9892-8dbf432db9b2,University Dr,4,2,2,10.92,2.4,
+City of Fairfax,8,3fa7c012-32f8-4cc6-abee-dbbdf71c7a62,Fairfax Blvd,4,2,2,10.06,2.2,
+City of Frederick,5,f3903cad-dcf9-4fe3-9099-c6e1462033c4,Catoctin Mountain Hwy (sb/l),3,3,0,0.79,2.2,
+City of Frederick,5,ff6765bc-ce2b-4ab3-928c-d773c95deb6a,Ramp 5 Fr Us 40/15 Sb To Us 40 Eb,2,2,0,1.04,1.8,
+City of Frederick,5,9cb24636-e79b-4099-87eb-489ecbb531a0,Jefferson National Pike,1,1,0,0.53,0.0,
+City of Gaithersburg,14,1d32dc36-ede5-4f9d-9e08-c3d4ad3c9a24,Clopper Rd,11,7,4,3.76,1.85,
+City of Gaithersburg,14,e17e4839-ebfe-4f83-8087-3366b4b8ea2e,Eisenhower Memorial Hwy,5,5,0,1.38,2.65,
+City of Gaithersburg,14,ee8fcbd2-eadd-4d1b-9426-c64a31fc9827,Eisenhower Memorial Hwy,3,3,0,0.59,2.3,98320.0
+City of Greenbelt,8,cfb74c61-f918-42fd-9c1f-e81b0945e18a,Capital Beltway (sb/l),13,13,0,0.87,2.0,
+City of Greenbelt,8,66816603-34d4-49c0-96d0-59528a0c31e5,Capital Beltway,8,7,1,0.27,2.0,104246.0
+City of Greenbelt,8,cd249ca0-32dc-47e9-b134-dcde9f04ba28,Kenilworth Ave (sb/l),6,6,0,0.35,0.0,
+City of Laurel,4,08bb3af5-7b6e-4f3c-b307-342e63fbe437,Alley 11,2,2,0,0.56,0.0,
+City of Laurel,4,38434537-95aa-483f-a00e-45ba559ff26c,Second St,1,1,0,1.97,2.55,
+City of Laurel,4,e7623663-de18-4720-9859-49770ba14a0a,Washington Blvd (sb/l),1,1,0,0.47,2.55,16662.0
+City of Manassas,4,13508aea-fa7e-4f49-a573-36e9aa080213,Grant Ave,2,2,0,0.19,2.55,
+City of Manassas,4,d69d6e04-1006-41c2-be48-0b4a3dc7f3c7,Sudley Rd,1,1,0,,2.5,
+City of Manassas,4,74e8c520-d58e-4353-9579-f43eec9510ee,Grant Ave,1,1,0,,0.0,
+City of Rockville,16,5313354a-7679-44f4-8522-d929c5caccb0,Norbeck Rd (wb/l),16,13,3,2.82,2.55,
+City of Rockville,16,77f2d401-fac6-44de-a701-58952d4dcb61,Eisenhower Memorial Hwy,9,8,1,0.24,0.95,
+City of Rockville,16,b73c566a-157a-4db6-9d92-74ddc53e8bcb,Is 270 Local Lanes (nb),9,7,2,1.79,2.7,
+City of Takoma Park,4,d81f64fb-ae0e-4efe-a6eb-d1d1d67c0cab,New Hampshire Ave,9,9,0,2.35,0.0,19351.0
+City of Takoma Park,4,a82aa14c-8620-4096-be22-970d380f9bdc,University Blvd,2,1,1,32.96,0.0,18826.0
+City of Takoma Park,4,9290bdf6-e164-41fd-9fbf-4cabe9e4ba74,Carroll Ave,2,1,1,18.78,2.55,5952.0
+District of Columbia,40,e6c75910-b228-4818-b54f-3db20e26ce2b,SOUTH CAPITOL ST BN,7,5,2,3.43,0.0,
+District of Columbia,40,5a77b9c1-40af-4333-823b-4f4585815020,7TH ST SW,5,5,0,,2.55,3648.0
+District of Columbia,40,44f0046f-d261-474f-8471-fc6e3043bb01,SOUTH CAPITOL ST BN,3,3,0,0.3,2.55,
+Fairfax County,403,c5931bf9-95f4-4b74-bae7-8d899dfe9a63,Old Courthouse Rd,36,24,12,21.53,2.55,
+Fairfax County,403,97a51a9e-8d11-45ef-ae5b-9ee0bde56f33,Spicewood Dr,34,22,12,12.54,1.65,
+Fairfax County,403,afa87054-dff4-49e8-ba13-b90115a31aac,Prosperity Ave,28,17,11,5.83,2.85,4700.0
+Frederick County,129,b718458f-3af2-4a89-948d-4259e12f3ff0,Urbana Pike,35,24,11,3.75,2.25,6356.0
+Frederick County,129,12bd7ec4-7721-482f-a144-2e8a5352970e,Urbana Pike,20,16,4,1.65,2.25,
+Frederick County,129,c9e05025-e442-4d58-b8f5-4659b80fba61,Wolfsville Rd,17,13,4,3.56,2.25,
+Loudoun County,176,ee9fc5e9-dbff-4879-8c0d-bbd21f95b020,Sycolin Rd,48,36,12,8.07,2.55,
+Loudoun County,176,2a6e7436-c272-4301-8d4a-f9600dce960c,Hollow Oak Rd,27,15,12,70.56,2.4,
+Loudoun County,176,5e3ba584-7981-4a3f-8d35-3014bcf7aa14,Edwards Ferry Rd Ne,23,13,10,9.25,0.0,
+Montgomery County,181,645a7b74-5e89-444f-bbde-e674e673b2f5,Colesville Rd,44,42,2,0.16,0.0,34491.0
+Montgomery County,181,8f8bda61-a51c-439d-b0c2-f9b310796007,Capital Beltway,34,26,8,3.69,2.7,
+Montgomery County,181,2a6ed820-d3a2-44d4-9ee2-a24e34882814,Capital Beltway,32,29,3,0.92,2.0,
+Prince George's County,249,7f560b18-de69-48b3-8a8e-c2849e12c737,Water St,64,48,16,4.96,2.25,
+Prince George's County,249,4456a67d-6df2-4598-8406-36d08fa50537,Capital Beltway,25,25,0,0.54,1.25,7492.0
+Prince George's County,249,8b4ffcfe-81aa-4f6d-adbf-6c96e74167c3,Kenilworth Ave (sb/l),24,21,3,2.3,1.2,4407.0
+Prince William County,189,a11fd228-2723-4d2f-ae99-56ec87cc9d00,Artemus Rd,31,17,14,17.97,0.0,
+Prince William County,189,d398e8f9-95a7-4e44-a6c0-c8dc087463df,Valley View Dr,24,13,11,13.73,2.55,
+Prince William County,189,bb8cf7d2-281b-486d-b754-69aeff580681,Brentsville Rd,24,12,12,42.05,0.0,2300.0

@@ -1,0 +1,15 @@
+state,tpb_member,records,distinct_coordinate_road_sites,positive_maximum_lane_reports
+DC,District of Columbia,2,2,2
+MD,Charles County,3,3,3
+MD,City of Gaithersburg,2,2,1
+MD,City of Rockville,1,1,0
+MD,Frederick County,1,1,0
+MD,Montgomery County,4,4,2
+MD,Outside TPB member area,5,5,2
+MD,Prince George's County,5,5,2
+VA,Arlington County,7,7,3
+VA,City of Fairfax,1,1,1
+VA,Fairfax County,28,17,5
+VA,Loudoun County,8,6,4
+VA,Montgomery County,1,1,1
+VA,Outside TPB member area,1,1,1

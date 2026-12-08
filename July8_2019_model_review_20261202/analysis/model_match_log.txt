@@ -1,0 +1,102 @@
+Road links eligible: 31751 excluded connectors/transit/unclassified: 21157
+{
+  "links_total": 52908,
+  "eligible_physical_road_links": 31751,
+  "excluded_link_types": 21157,
+  "match_categories": {
+    "Strong candidate: route/street and direction": 25,
+    "Unresolved: spatial candidate only": 19,
+    "Provisional: reference-name and direction": 8,
+    "Unresolved: no eligible road within 500 m": 7,
+    "Provisional: route/street; direction or offset unresolved": 5,
+    "Unresolved: route number or concurrency": 3,
+    "Unresolved: source location unknown": 1,
+    "Provisional: reference-name; direction or offset unresolved": 1
+  },
+  "source_points_with_multiple_supported_candidates": 24,
+  "candidate_pairs": 574,
+  "reciprocal_geometry_checks_passed": 28062,
+  "direction_method": "A-to-B line tangent at point projection; reciprocal A/B geometry check. N/R are retained, not interpreted as compass directions.",
+  "lane_fields": "AM=AMLane, PM=PMLane, MD/NT=OPLane (guide tables 23-24). 7-lane centroid placeholders excluded with FType=0.",
+  "guide_pages_pdf": [
+    44,
+    124,
+    125,
+    131,
+    226
+  ],
+  "candidate_radius_metres": 500,
+  "close_offset_metres": 60.96,
+  "provisional_offset_metres": 150,
+  "note": "Strong/provisional describe geometric evidence only, not confirmed flooding, closure duration or capacity reductions."
+}
+case_id state              road                    reference_street_hint                  best_model_road  best_distance_m                                              match_category
+DOT_001    MD             US 40                                      NaN                              NaN              NaN                   Unresolved: no eligible road within 500 m
+DOT_002    VA              VA 7                              E Market St           VA 7 - E Market Street            18.14                Strong candidate: route/street and direction
+DOT_003    MD            MD 355                              Urbana Pike             MD 355 - Urbana Pike             0.52                Strong candidate: route/street and direction
+DOT_004    MD             MD 25                                      NaN                              NaN              NaN                   Unresolved: no eligible road within 500 m
+DOT_005    MD             I-270           Eisenhower Memorial Hwy (sb/l)                            I-270             4.42   Provisional: route/street; direction or offset unresolved
+DOT_006    MD             MD 28                 Muncaster Mill Rd (wb/l)             MD 28 - Norbeck Road             7.75                Strong candidate: route/street and direction
+DOT_007    MD             I-270                  Is 270 Local Lanes (nb)                            I-270            21.18                Strong candidate: route/street and direction
+DOT_008    VA             I-495                        Interstate 495 Nb            I-495 Capital Beltway             2.77                Strong candidate: route/street and direction
+DOT_009    VA            RT 738                          Old Dominion Dr       VA 738 - Old Dominon Drive            11.50                Strong candidate: route/street and direction
+DOT_010    MD            MD 117         Ramp 1 Fr Is 270 Nb To Md 117 Wb        MD 117 - W Diamond Avenue             0.07                Strong candidate: route/street and direction
+DOT_011    VA            RT 773                         Edwards Ferry Rd             Edward Ferry Road NE             2.52                          Unresolved: spatial candidate only
+DOT_012    MD MASSACHUSETTS AVE                             Goldsboro Rd             Massachusetts Avenue             2.97   Provisional: route/street; direction or offset unresolved
+DOT_013    VA            RT 674                           Hunter Mill Rd        VA 674 - Hunter Mill Road             1.41                Strong candidate: route/street and direction
+DOT_014    VA             I-395                        Interstate 395 Nb                            I-395             2.12                Strong candidate: route/street and direction
+DOT_015    VA             US 29                            Langston Blvd              US 29 - Lee Highway             2.56                Strong candidate: route/street and direction
+DOT_016    VA           RT 1928                             Pine Hill Rd            Old Chain Bridge Road           137.28                          Unresolved: spatial candidate only
+DOT_017    VA            VA 110                             Richmond Hwy VA 110 - Jefferson Davis Highway            20.22                Strong candidate: route/street and direction
+DOT_018    VA            VA 120                               N Glebe Rd              VA 120 - Glebe Road             3.72                Strong candidate: route/street and direction
+DOT_019    VA            RT 693                                 Poole Ln              Westmoreland Street            85.61                          Unresolved: spatial candidate only
+DOT_020    VA           RT 1991                                Carrie Ct                              NaN              NaN                   Unresolved: no eligible road within 500 m
+DOT_021    VA           RT 3601               Georgetown Pike Service Rd                  Georgetown Pike             3.67                   Provisional: reference-name and direction
+DOT_022    VA           RT 3601               Georgetown Pike Service Rd                  Georgetown Pike             3.67                   Provisional: reference-name and direction
+DOT_023    VA            RT 693                                 Poole Ln              Westmoreland Street            85.61                          Unresolved: spatial candidate only
+DOT_024    VA           RT 2070                             Brentwood Pl      VA 626 - Sherwood Hall Lane           444.93                     Unresolved: route number or concurrency
+DOT_025    VA             US 50                           Arlington Blvd      US 50 - Arlington Boulevard             0.92                Strong candidate: route/street and direction
+DOT_026    VA             US 50                           Arlington Blvd      US 50 - Arlington Boulevard             0.92                Strong candidate: route/street and direction
+DOT_027    VA           RT 7092                                 Olive Ct                 Collingwood Road            75.27                          Unresolved: spatial candidate only
+DOT_028    VA           RT 7092                                 Olive Ct                 Collingwood Road            75.27                          Unresolved: spatial candidate only
+DOT_029    VA            RT 674                                      NaN        VA 674 - Hunter Mill Road           341.10                          Unresolved: spatial candidate only
+DOT_030    VA            RT 674                                      NaN        VA 674 - Hunter Mill Road           341.10                          Unresolved: spatial candidate only
+DOT_031    VA           RT 1029                                Chapel Dr            Wakefield Chapel Road           478.85                          Unresolved: spatial candidate only
+DOT_032    VA           RT 1029                                Chapel Dr            Wakefield Chapel Road           478.85                          Unresolved: spatial candidate only
+DOT_033    VA           RT 2846                           N Albemarle St                Chesterbrook Road             1.97                          Unresolved: spatial candidate only
+DOT_034    VA           RT 2846                           N Albemarle St                Chesterbrook Road             1.97                          Unresolved: spatial candidate only
+DOT_035    VA            RT 677                        Old Courthouse Rd              Old Courthouse Road             1.36                   Provisional: reference-name and direction
+DOT_036    VA            RT 677                        Old Courthouse Rd              Old Courthouse Road             1.36                   Provisional: reference-name and direction
+DOT_037    VA           RT 3858                           Browns Mill Rd                 Browns Mill Road             0.03                   Provisional: reference-name and direction
+DOT_038    VA           RT 3858                           Browns Mill Rd                 Browns Mill Road             0.03                   Provisional: reference-name and direction
+DOT_039    VA           RT 7313                               Algarve St                  Springhill Road           136.41                          Unresolved: spatial candidate only
+DOT_040    VA           RT 7313                               Algarve St                  Springhill Road           136.41                          Unresolved: spatial candidate only
+DOT_041    VA           RT 1991                                Carrie Ct                              NaN              NaN                   Unresolved: no eligible road within 500 m
+DOT_042    VA            RT 792                                  Lake Dr                Algonkian Parkway           311.67                          Unresolved: spatial candidate only
+DOT_043    VA            RT 792                                  Lake Dr                Algonkian Parkway           311.67                          Unresolved: spatial candidate only
+DOT_044    VA            RT 773                                      NaN                              NaN              NaN                   Unresolved: no eligible road within 500 m
+DOT_045    VA            RT 773                                      NaN                              NaN              NaN                   Unresolved: no eligible road within 500 m
+DOT_046    VA              VA 7                           Harry Byrd Hwy        VA 7 - Harry Byrd Highway            23.78                Strong candidate: route/street and direction
+DOT_047    VA           RT 2792                                Venice St                      Shreve Road           112.44                          Unresolved: spatial candidate only
+DOT_048    VA           RT 6780                               Fairfax Dr              Little Falls Street           114.41                          Unresolved: spatial candidate only
+DOT_049    MD              I-95                   Capital Beltway (sb/l)          I-495 - Capital Beltway             0.44                     Unresolved: route number or concurrency
+DOT_050    VA             US 29                             Fairfax Blvd        US 29 - Fairfax Boulevard             2.23   Provisional: route/street; direction or offset unresolved
+DOT_051    MD              I-95                          Capital Beltway          I-495 - Capital Beltway             0.21                     Unresolved: route number or concurrency
+DOT_052    MD             I-495 Ramp 8 Fr Is 495 Sb To Clara Barton Pkwy            I-495 Capital Beltway             0.47   Provisional: route/street; direction or offset unresolved
+DOT_053    VA              I-66                         Interstate 66 Eb                             I-66             2.32                Strong candidate: route/street and direction
+DOT_054    MD             US 50                         Columbia Park Rd      US 50 - John Hanson Highway             9.09                Strong candidate: route/street and direction
+DOT_055    MD             MD 97                           Brookeville Rd           MD 97 - Georgia Avenue             1.21                Strong candidate: route/street and direction
+DOT_056    MD            MD 450                                      NaN         MD 450 - Defense Highway             0.24                Strong candidate: route/street and direction
+DOT_057    MD   OLD MARLBORO PE                        Old Marlboro Pike                Old Marlboro Pike             3.03                   Provisional: reference-name and direction
+DOT_058    VA             I-395                        Interstate 395 Sb                            I-395             2.95   Provisional: route/street; direction or offset unresolved
+DOT_059    MD            MD 925                        Old Washington Rd              Old Washington Road             1.74                   Provisional: reference-name and direction
+DOT_060    DC     MALCOLM X AVE                      SOUTH CAPITOL ST BN              Malcolm X Avenue SE           183.69                          Unresolved: spatial candidate only
+DOT_061    VA               NaN                               Pioneer Dr                        I-395 HOV           201.90                         Unresolved: source location unknown
+DOT_062    VA            RT 660                                      NaN                              NaN              NaN                   Unresolved: no eligible road within 500 m
+DOT_063    DC          CANAL RD                              CANAL RD NW                    Canal Road NW             0.03                Strong candidate: route/street and direction
+DOT_064    MD              MD 5                    Leonardtown Rd (sb/l)          MD 5 - Leonardtown Road             1.84                Strong candidate: route/street and direction
+DOT_065    MD            MD 238                                      NaN             MD 238 - Maddox Road             2.88                Strong candidate: route/street and direction
+DOT_066    MD            MD 238                                      NaN             MD 238 - Maddox Road             3.41                Strong candidate: route/street and direction
+DOT_067    VA           RT 1701                         Sugarland Run Dr Willow Place/Sugarland Run Drive            99.01 Provisional: reference-name; direction or offset unresolved
+DOT_068    MD              MD 4                                 Water St       MD 4 - Pennsylvania Avenue            12.58                Strong candidate: route/street and direction
+DOT_069    MD            MD 227                                   Ray Dr            MD 227 - Pomfret Road             0.13                Strong candidate: route/street and direction

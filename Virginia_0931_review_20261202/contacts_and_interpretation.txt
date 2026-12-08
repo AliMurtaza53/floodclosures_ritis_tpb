@@ -1,0 +1,80 @@
+Virginia July 8, 2019 09:31 report investigation
+Checked December 2, 2026
+
+DIRECTLY VERIFIED IN THE ARCHIVE
+The 27 exported rows matched one-to-one to the richer local RITIS weather archive using coordinates and the full location/direction description.
+The minute-only source export obscures two second-level start times:
+- 23 Fairfax-location rows share the base identifier VDOT_WXNO3622748-07082019 and start at July 8, 2019 09:31:20 EDT.
+- 4 Loudoun-location rows share VDOT_WXNO3622749-07082019 and start at July 8, 2019 09:31:49 EDT.
+Every row is described as Weather: Storm, with event_type=weather, event_subtype=flood and agency_event_type=Weather.
+None has a positive lane-closure count. Both opposite-direction rows occur at identical coordinates for 13 sites; one site has only one row.
+Thus there are 14 mapped sites. Eleven of the 13 pairs also have identical archive closing timestamps.
+The two split-closing pairs are Route 1029 and Route 2846: one direction closes July 9, the other July 11.
+All 27 coordinates are inside Fairfax County (23 rows / 12 sites) or Loudoun County (4 rows / 2 sites).
+The two Route 693 rows have County=Arlington despite falling in Fairfax and explicitly describing Fairfax County in Location.
+Do not use the raw County text alone to assign operational responsibility.
+All 44 Virginia agency records in the full-day case are within the Northern Virginia district's geographic coverage:
+28 Fairfax County, 8 Loudoun County, 7 Arlington County and 1 City of Fairfax, based on point/polygon intersections.
+This does not establish road ownership: cities and Arlington maintain many roads themselves; the reporting office and road owner are different concepts.
+
+SPATIAL AND TEMPORAL STRUCTURE
+The 14 sites span 57.36 km. Closing groups are descriptive, not a statistical hotspot test against an exposure/control population.
+The July 8 21:32 group has 11 rows at 6 sites as much as 30.59 km apart (Routes 693, 1991, 2070, 7092, 674 and 7313).
+This is not a single adjacent flooded segment or small neighborhood cluster.
+The July 11 15:36 group has 4 rows at 3 sites spanning 13.52 km (1029E, 2846S, 677E and 677W).
+The remaining small closing groups mostly reflect the two directions at one coordinate, so counting rows exaggerates spatial replication.
+Full closing dates and site counts are in closing_groups_with_full_dates.csv.
+The four July 11 rows share archive_updated=July 9 09:21:20 EDT. Their archive closing time is roughly 54 hours 15 minutes later.
+The 11 rows closing July 8 21:32 share archive_updated=July 8 20:33:00 EDT.
+Shared archival closing values are identical even at fractional-second precision within each group.
+The archive's ended and closed fields are equal here; cleared is blank. Their semantic interpretation must be checked with the source and archive owners.
+
+INTERPRETATION, WITH LIMITS
+The shared ID prefixes, exact second-level starts, two-county split and repeated direction entries strongly suggest two multi-location weather-event
+families expanded into child road/direction records, rather than 27 independently reported and independently timed closure incidents.
+The identifiers alone do not prove how VaTraffic represented parent/child objects or who entered them. Obtain source audit histories to verify that.
+Some locations may have genuinely flooded, and opposite directions can genuinely reopen at different times.
+Nothing in this extract identifies the individual operator, proves an automatic expiry, proves a shift-change process, or establishes actual reopening.
+Treat these as two storm-event families associated with 14 candidate affected locations until confirmed. Do not set 27 model links to zero capacity
+for these full incident intervals on the basis of the Flood classification or archive closing timestamp alone.
+Preserve the suffix IDs for direction/location mapping while keeping the shared event-family field to avoid inflating independent-event frequency.
+
+RESPONSIBLE OFFICE AND CONTACTS (PUBLIC SOURCES CHECKED DECEMBER 2, 2026)
+Primary named contact: Jessica Paris, P.E., District Traffic Operations Director, Virginia Department of Transportation, Northern Virginia District.
+Email: jessica.paris@vdot.virginia.gov
+Official source: November 2026 Northern Virginia Transportation Update, printed page 5 (PDF page 6):
+https://www.vdot.virginia.gov/media/vdotvirginiagov/about/districts/2026-nova-district-transportation-update_acc.pdf
+District office address: 4975 Alliance Drive, Fairfax, VA 22030.
+District general routing contact: novainfo@vdot.virginia.gov; 800-367-7623.
+Official source: https://www.vdot.virginia.gov/about/districts/
+
+Operational office: Northern Virginia Traffic Operations Center, at the McConnell Public Safety and Transportation Operations Center,
+4890 Alliance Drive, Fairfax, VA 22030. This is a different address from district headquarters.
+NOVA operations-center phone published in the December 2024 two-way communications policy: 703-539-0100.
+Ask Jessica/the district office for the operations-center supervisor or the person responsible for historical VaTraffic weather records.
+Phone source (printed page 6):
+https://www.vdot.virginia.gov/media/vdotvirginiagov/doing-business/technical-guidance-and-support/technical-guidance-documents/traffic-operations/IIM-TOD-20-02.3_Two-Way_Radio_Communications_2024_Final_acc120524_RM.pdf
+Facility source: https://www.fairfaxcounty.gov/publicaffairs/fairfax-county-press-rooms
+VDOT facility presentation: https://www.fairfaxcounty.gov/transportation/sites/transportation/files/Assets/Documents/PDF/TAC/VDOT%20Signal%20Operations%20Presentation%2011-19-19.pdf
+
+Archive/translation contact: RITIS/CATT Laboratory technical support, support@ritis.org; 301-405-9963.
+Address: Technology Ventures Building, 5000 College Avenue, Suite 2206, College Park, MD 20742.
+Official source: https://ritis.org/access and https://www.ritis.org/usecases
+Ask the archive team about suffix generation, standardized Flood mapping and timestamp semantics.
+
+System terminology: VDOT's official historical incident guidance identifies VaTraffic as the source operations application.
+https://library.vdot.virginia.gov/guides/planning-data/traffic/historical-incidents
+Use 'historical VaTraffic/511 weather event and its RITIS export' in the inquiry. Ask whether 'ICMS' refers to the source application,
+an archive interface, or another system; it is not a field identifying the operator in these records.
+
+QUESTIONS THAT WILL RESOLVE THE UNCERTAINTY
+1. Are WXNO3622748 and WXNO3622749 parent weather events with multiple affected roads/directions? Did VDOT or RITIS assign the suffixes?
+2. Does Weather: Storm indicate observed inundation at each location, a storm advisory, or a mixed list of potentially affected roads?
+3. Was 09:31:20/09:31:49 the onset of water, record creation, or insertion/update of a list? Were the locations added later to an existing event?
+4. Does ended/closed represent operator-confirmed reopening, feed removal, expiry, or an archive-inferred end when updates cease?
+5. Why did 11 rows end at July 8 21:32:00.461008 EDT, and 4 at July 11 15:36:00.410952 EDT?
+6. Why do the July 11 rows retain a July 9 09:21:20 source updated value? Is a later transition omitted from the export?
+7. Are the point coordinates event locations, route reference points, intersections or geocoded placeholders? What are the affected segment limits?
+8. Can you provide original event revision histories, operator actions/notes, lane states and confirmed closure/reopening times for the two IDs?
+
+No emails or messages have been sent as part of this investigation.

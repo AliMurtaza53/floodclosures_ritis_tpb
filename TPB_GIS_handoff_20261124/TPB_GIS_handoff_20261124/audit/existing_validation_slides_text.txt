@@ -1,0 +1,527 @@
+PAGE 1
+MATOC Briefing for National Capital Region 
+Transportation Planning Board Technical Committee
+Taran Hutchinson
+Facilitator
+March 6, 2026
+
+
+PAGE 2
+March 6, 2026
+MATOC Briefing for NCR TPB Technical Subcommittee
+2
+Background Information
+
+PAGE 3
+March 6, 2026
+MATOC Briefing for NCR TPB Technical Subcommittee
+I-66 Tour Bus Crash
+Friday, May 22, 2009 
+3
+
+
+PAGE 4
+March 6, 2026
+MATOC Briefing for NCR TPB Technical Subcommittee
+Program Overview
+• MATOC is a joint operations program between DDOT, MDOT, VDOT, & WMATA 
+to improve inter-agency information sharing and coordination
+• Focuses on DOT Operations and Traffic Incident Management (TIM) topic areas
+• MATOC’s mission is to provide its stakeholders situational awareness of 
+transportation operations in and around the National Capital Region (NCR)
+• MATOC develops and implements the tools and processes needed to facilitate 
+coordinated operating agency responses during incidents
+• This is achieved through the development and communication of timely and 
+reliable information that enables operating agencies and the traveling public to 
+make appropriate decisions
+• MATOC is not command and control, it is advisory in nature and serves as a 
+decision support function
+• Modeled after similar organizations and efforts in other metropolitan areas
+4
+
+PAGE 5
+March 6, 2026
+MATOC Briefing for NCR TPB Technical Subcommittee
+Program Overview
+• 2005: SAFETEA-LU funding ($1.7M) secured through former Virginia 
+Congressman Moran to establish what is now MATOC
+• 2006-2009: National Capital Region Transportation Planning Board (TPB) helped 
+facilitate the formation of MATOC
+• Concept of Operations developed with assistance from DDOT & USDOT Volpe Center
+• Governing documents developed and signed (MOU, bylaws, funding agreement)
+• Formed as an independent entity of its “owners:” DDOT, MDOT, VDOT, WMATA
+• Trial phase of operations kicked off in 2008 and established formal operations in 2009
+• Since 2010: MATOC Program has been administered through the University of 
+Maryland Center for Advanced Transportation Technology (CATT)
+• Annual $1.5M target work plan budget funded by DDOT, MDOT, VDOT ($500k/agency)
+• MATOC Steering Committee is made up of senior transportation officials from 
+DDOT, MDOT, VDOT, WMATA and TPB (ex officio member)
+• Analysis of the MATOC Program – Benefit-Cost Ratio of 10:1
+ 5
+
+PAGE 6
+March 6, 2026
+MATOC Briefing for NCR TPB Technical Subcommittee
+Organization Overview
+• The MATOC Program is governed by a Steering Committee and supported by 
+several committees and working groups covering specific DOT topic areas
+• Operations Subcommittee focuses on roadway operations and traffic incident management 
+topics; provides guidelines on how MATOC Operations and its center is run
+• Information Systems Subcommittee focuses on systems integration and technical issues 
+and advises the Steering Committee on technical aspects of the Regional Integrated 
+Transportation Information System (RITIS)
+• Transit Task Force is a forum for regional/local transit operators to discuss service 
+coordination issues related to unplanned and planned events
+• Severe Weather Coordination Working Group serves as a forum for select DOT/DPW 
+maintenance members to share and discuss mobilization and recovery plans before, during 
+and after severe weather events
+• MATOC Operations Center is the operational component of the program
+6
+
+PAGE 7
+March 6, 2026
+MATOC Briefing for NCR TPB Technical Subcommittee
+7
+MATOC Operations
+
+PAGE 8
+March 6, 2026
+MATOC Briefing for NCR TPB Technical Subcommittee
+MATOC Operations Center 
+• Normal Operations
+• Monday-Friday, 4:30am-8:00pm
+• On-Call after hours and weekends; rotating schedule
+• Able to ramp up to 24/7 coverage
+• Five staff; two frontline operators and three in support roles
+• Operational Posture
+• Normal Operations: Focus on regular weekday AM/PM rush
+• Enhanced Operations:
+• Planned/Special Events – July 4th, Inaugurations, etc.
+• Severe Weather – Winter storms, derechos, hurricanes, etc.
+• MATOC Staff regularly communicates with area transportation, public safety 
+operations centers and watch desks on a daily basis
+• Serves as a transportation watch desk / information clearing house / 
+resource desk for its stakeholders
+• “Detect, Verify, Evaluate, Elevate, Re-evaluate”  (Goal: 15 minutes or less)
+ 8
+
+PAGE 9
+March 6, 2026
+MATOC Briefing for NCR TPB Technical Subcommittee
+MATOC Resources
+• Systems Monitored 
+• Regional Integrated Transportation Information System (RITIS), CapWIN, WebEOC, NCR 
+Dashboard, HSIN NCR Connect, Video Sharing Platforms (MView/Claris), Public Safety & 
+Media Scanners, Local-Regional-Statewide Alerts, Commuter Bus & Rail Operations, 
+Weather, DOT mobilization plans, and Social Media (X, Waze), Fire Department CAD feeds
+• Communications
+• Phone, CapWIN, MATOC Alerts (Everbridge), RICCS Alerts, TMARS (800Mhz radio)
+• MATOC Staff provide 
+• Enhanced monitoring of the area’s transportation network
+• Travel advisories (planned & special events)
+• Incident and severe weather based coordination activities
+• Onsite and online RITIS training
+• Other RITIS related tools
+• Probe Data Analytics (PDA) Suite – Various traffic data visualizations
+9
+
+PAGE 10
+March 6, 2026
+MATOC Briefing for NCR TPB Technical Subcommittee
+MATOC Partners
+• Collaborating Agencies – Traffic Incidents
+• DDOT, MDOT, VDOT, WMATA
+• U.S. Park Police
+• Regional Homeland Security and Emergency Management Watch Desks
+• Additional Collaborating Agencies
+• Regional/Local Public Transportation Operators (Rail and Bus)
+• Tolling Facilities: MDTA, Transurban, I-66 EMP, MWAA/DTR, Dulles Greenway, etc.
+• Local Traffic Management Centers
+• National Weather Service
+• COG Public Safety (“COG Snow Calls” staff) and Public Information Officers Committee/staff
+• Recipients of MATOC Notifications
+• Notifications go out to subscribing federal, state, and local public sector agencies
+•  These agencies also may monitor RITIS or receive RITIS-based automated data feeds
+• MATOC continuously monitors agency communications feeds
+• Transportation, public safety, emergency management, state/local jurisdictions, and media
+ 10
+
+PAGE 11
+March 6, 2026
+MATOC Briefing for NCR TPB Technical Subcommittee
+Regional Integrated Transportation Information System (RITIS)
+Local Regional
+Multi-State National/Global
+MATOC’s Common Operating Picture
+
+
+PAGE 12
+March 6, 2026
+MATOC Briefing for NCR TPB Technical Subcommittee
+12
+MATOC Involvement in Incidents
+
+PAGE 13
+March 6, 2026
+MATOC Briefing for NCR TPB Technical Subcommittee
+MATOC’s Area of Interest
+• Area of Interest
+• National Capital Region “+1”
+• Roadway network defined by MATOC Operations 
+Subcommittee
+• Expands and contracts based on travel patterns
+• Focus Areas
+• Interstates and major arterials
+• Jurisdictional borders and river crossings
+• Incidents or events that may impact multiple 
+jurisdictions or transportation modes
+• Special events and seasonal hotspots and 
+bottlenecks
+• MATOC has tools to evaluate ripple effects  
+13
+
+PAGE 14
+March 6, 2026
+MATOC Briefing for NCR TPB Technical Subcommittee
+MATOC’s Triggers and Incident Classifications
+• Triggers 
+• Capacity: 50% travel lanes closed
+• Incident Duration: >30 minutes
+• Queue: >4 mile delay (freeways)
+• Institutional knowledge 
+• Operator experience and intuition
+• Incident response activity
+• Speed probe data
+• Incident Classification
+• Minor (<30min)
+• Intermediate (>30min to 2hrs)
+• Major (>2hrs)
+14
+
+PAGE 15
+March 6, 2026
+MATOC Briefing for NCR TPB Technical Subcommittee
+Generalized Transportation Incident Timeline
+MATOC has the most impact after Incident Verification (T2 )
+15
+MATOC Monitoring Assess cascading impacts and improve coordinated agency response 
+
+PAGE 16
+March 6, 2026
+MATOC Briefing for NCR TPB Technical Subcommittee
+Congestion Mode
+Measured Speed vs Free Flow Speed
+“Visualizing congestion”
+Comparative Speed Mode
+Measured Speed vs Historical Speeds
+“Detecting abnormal congestion”
+Speed Mode
+Measured (Raw) Speed
+“What your vehicle/phone is reporting”
+Probe Speed Data: Homing in on an incident
+16
+
+PAGE 17
+March 6, 2026
+MATOC Briefing for NCR TPB Technical Subcommittee
+MVIEW Regional CCTV Sharing Platform
+
+PAGE 18
+March 6, 2026
+MATOC Briefing for NCR TPB Technical Subcommittee
+NCR Geospatial Data Exchange: CAD2GIS Feeds
+Scrapyard Fire & Closure of US-1 in Fairfax County, VA
+
+PAGE 19
+March 6, 2026
+MATOC Briefing for NCR TPB Technical Subcommittee
+Tractor Trailer Crash
+I-95 SB before
+MD-200
+US-29 SB
+(Local DOT & Transit)
+MD-295 SB
+(NPS/USPP)
+I-95 SB
+(State DOT)
+Assessing Cascading Impacts
+
+PAGE 20
+March 6, 2026
+MATOC Briefing for NCR TPB Technical Subcommittee
+Connecting the Dots: July 8, 2019
+
+PAGE 21
+March 6, 2026
+MATOC Briefing for NCR TPB Technical Subcommittee
+Weather Events?
+?
+?
+?
+
+
+PAGE 22
+March 6, 2026
+MATOC Briefing for NCR TPB Technical Subcommittee
+Weather Events: Atmospheric vs Surface Conditions
+Probe Speed Data Probe Speed Data & Weather Radar
+Road Weather Data
+(precipitation on roadway surface)
+Liquid
+Frozen
+Road Weather Data
+(precipitation on roadway surface)
+
+
+PAGE 23
+March 6, 2026
+MATOC Briefing for NCR TPB Technical Subcommittee
+23
+MATOC Severe Weather Coordination Timeline
+
+PAGE 24
+March 6, 2026
+MATOC Briefing for NCR TPB Technical Subcommittee
+24
+Agency Mobilization Levels
+
+
+PAGE 25
+March 6, 2026
+MATOC Briefing for NCR TPB Technical Subcommittee
+25
+Road Conditions Table
+Typical brief out
+• “Currently our interstates are at 
+Condition 2, closer to Condition 
+3 in our western region. Our 
+primaries are at Condition 3. 
+We have started on our 
+secondary roads and 
+subdivision but they are both at 
+Condition 4”
+• “If the forecast holds, we 
+should be able to get our 
+interstates and primaries to 
+Condition 1 by 8am.  
+Secondary roads should be at 
+Condition 2 by noon.  We 
+expect subdivisions to remain 
+at a Condition 3 until mid 
+afternoon.”
+
+PAGE 26
+March 6, 2026
+MATOC Briefing for NCR TPB Technical Subcommittee
+Jan 26-30: Gov./School Closures, Telework Options, Delayed Openings
+Feb 2-6: School Closures & Delayed Openings
+January 25, 2026 Winter Storm
+
+PAGE 27
+March 6, 2026
+MATOC Briefing for NCR TPB Technical Subcommittee
+• Ongoing Challenges
+• Information overload; so much data, so many tools
+• Balance between exchanging too much and too little information – too much becomes “noise”, 
+but too little risks omissions
+• System resiliency; ensuring existing data sets/sources are maintained
+• Security / Utility specific incidents and events
+• Law enforcement sensitive or private sector data and information
+• Opportunities
+• Having more Traffic Incident Management practitioners represented at the MATOC table
+• Enhance technical systems and data sharing capabilities; incorporating artificial intelligence
+• New data types: dashcam feeds, connected vehicle data
+• Outreach and Training:
+• Enable public sector agencies and organizations to utilize MATOC’s information sharing systems 
+• Overall, MATOC continues to pursue its core missions to serve the region
+Looking to the Future
+27
+
+PAGE 28
+March 6, 2026
+MATOC Briefing for NCR TPB Technical Subcommittee
+Questions
+Taran Hutchinson
+MATOC Facilitator
+Metropolitan Area Transportation Operations Coordination Program
+5000 College Avenue, Suite 3121
+College Park, MD 20742
+Phone: 301-405-7841
+taran.hutchinson@matoc.org
+MATOC Website: www.matoc.org
+X: @MATOC
+28
+
+PAGE 29
+March 6, 2026
+MATOC Briefing for NCR TPB Technical Subcommittee
+29
+MATOC’s and Partners’ Systems
+(Reference Materials/Extras)
+
+PAGE 30
+March 6, 2026
+MATOC Briefing for NCR TPB Technical Subcommittee
+Regional Programs & Tools
+• Regional Integrated Transportation Information System (RITIS) – Automated 
+data integration and dissemination system that provides real-time and archived 
+information on the status of the transportation network. Limited to public sector 
+access 
+• TrafficView – Public version of RITIS
+• Video Sharing Systems
+• MVIEW – MCAC’s Regional CCTV sharing platform for public safety partners 
+and first responders (DC, MD, VA, PA, NJ)
+• VDOT Claris - VDOT’s Traffic CCTV sharing platform for public sector 
+partners
+• NCR Watch Desk HSIN Operations Connect Room
+• NCR Geospatial Data Exchange
+30
+
+
+PAGE 31
+March 6, 2026
+MATOC Briefing for NCR TPB Technical Subcommittee
+Regional Integrated Transportation 
+Information System
+• Developed at the University of Maryland’s Center for Advanced Transportation 
+Technology Laboratory (UMD CATT Lab) in mid 2000s
+‒ Compiles real-time (near real-time) transportation data from agencies around the nation
+‒ Consolidates the data into a common format
+‒ Archives the data for performance measures and visual analytics 
+‒ Enables the data to be shared with agencies, researchers, the media, and the public
+• Only available to public sector agencies and organizations
+• Over 11,000 registered RITIS users from around the country, many are from non-DOT 
+disciplines
+• Gives users a common operating picture of a region’s transportation network
+• Puts MATOC staff in a position to identify actions/responses that would be helpful 
+when transportation incidents occur in the National Capital Region
+• RITIS is being used in other operations centers in the region
+• MATOC provides RITIS Training on behalf of the UMD CATT Lab
+31
+
+PAGE 32
+March 6, 2026
+MATOC Briefing for NCR TPB Technical Subcommittee
+DOT Advanced Traffic Management Systems
+MDOT ATMSDDOT ATMS
+VDOT ATMS
+32
+
+PAGE 33
+March 6, 2026
+MATOC Briefing for NCR TPB Technical Subcommittee
+Regional Integrated Transportation 
+Information System
+RITIS
+Fusion & DSS
+33
+
+PAGE 34
+March 6, 2026
+MATOC Briefing for NCR TPB Technical Subcommittee
+Regional Integrated Transportation 
+Information System
+34
+
+PAGE 35
+March 6, 2026
+MATOC Briefing for NCR TPB Technical Subcommittee
+Congestion Mode
+Measured Speed vs Free Flow Speed
+“Visualizing congestion”
+Comparative Speed Mode
+Measured Speed vs Historical Speeds
+“Detecting abnormal congestion”
+Speed Mode
+Measured (Raw) Speed
+“What your vehicle/phone is reporting”
+Probe Speed Data: Homing in on an incident
+35
+
+PAGE 36
+March 6, 2026
+MATOC Briefing for NCR TPB Technical Subcommittee
+PDA Dashboard: Speed & Travel Time Table for NCR Highways 
+(Segmented: “Rural”, “Suburban”, “Urban”)
+“Suburban”“Rural” “Urban”
+
+PAGE 37
+March 6, 2026
+MATOC Briefing for NCR TPB Technical Subcommittee
+37
+PDA Dashboard: Speed & Travel Time Table for I-95 Corridor (VA)
+Towards 
+DC
+I-95
+Corridor
+Towards 
+Richmond
+
+PAGE 38
+March 6, 2026
+MATOC Briefing for NCR TPB Technical Subcommittee
+PDA Speed & Travel Time Tables 
+included in MATOC Notifications 
+
+PAGE 39
+March 6, 2026
+MATOC Briefing for NCR TPB Technical Subcommittee
+www.trafficview.org
+(Public Version of RITIS)
+39
+
+PAGE 40
+March 6, 2026
+MATOC Briefing for NCR TPB Technical Subcommittee
+MVIEW Regional CCTV Sharing Platform
+
+PAGE 41
+March 6, 2026
+MATOC Briefing for NCR TPB Technical Subcommittee
+41
+NCR Geospatial Data Exchange: CAD2GIS Feeds
+
+PAGE 42
+March 6, 2026
+MATOC Briefing for NCR TPB Technical Subcommittee
+Transportation Mutual Aid Radio System (TMARS)
+Center-to-Center Radio Communications
+VDOT
+MDOT/SHA
+TOC-3
+Transurban
+Alexandria
+DOT
+PG DPW&T
+WMATA
+MATOC
+MDOT/SHA
+SOC
+DDOT /
+DC OUC (Host)
+USPP
+MWAA
+Arlington DOT
+Dulles Toll Road
+MC DOT
+42
+I-66 EMP
+VDOT TFO
+MDTA AOC
+South
+MDTA AOC
+Central
+MDTA ICC
+
+PAGE 43
+March 6, 2026
+MATOC Briefing for NCR TPB Technical Subcommittee
+MATOC Operations Center
+(2009 - 2013) 
+
+PAGE 44
+March 6, 2026
+MATOC Briefing for NCR TPB Technical Subcommittee
+MATOC Operations Center 
+MATOC Operations Center
+(2014 - Present) 

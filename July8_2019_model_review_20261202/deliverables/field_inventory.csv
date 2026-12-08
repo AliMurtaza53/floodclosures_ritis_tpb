@@ -1,0 +1,360 @@
+dataset,field,pandas_type,non_null_rows,rows
+agency,agency,str,69,69
+agency,standardized_type,str,69,69
+agency,agency_type,str,69,69
+agency,agency_subtype,object,0,69
+agency,original_start,str,69,69
+agency,start_mmddyyyy,str,69,69
+agency,original_closed,str,69,69
+agency,start_hhmm,str,69,69
+agency,closed_hhmm,str,69,69
+agency,ticket_status,str,69,69
+agency,location,str,69,69
+agency,operating_center,str,69,69
+agency,detection_source,str,69,69
+agency,lat,float64,69,69
+agency,lon,float64,69,69
+agency,road,str,68,69
+agency,direction,str,69,69
+agency,county_reported,str,69,69
+agency,state_reported,str,69,69
+agency,EDC Incident Type,str,69,69
+agency,roadway_clearance_text,str,69,69
+agency,duration_text,str,69,69
+agency,operator_note_count,int64,69,69
+agency,Notifications Sent,float64,17,69
+agency,Responders,float64,21,69
+agency,DMS Used,float64,3,69
+agency,Vehicles Involved,object,0,69
+agency,max_lanes_closed,float64,27,69
+agency,Reliability Score,object,0,69
+agency,Confidence Score,object,0,69
+agency,"ST, AT",str,69,69
+agency,source_excel_row,int64,69,69
+agency,case_id,str,69,69
+agency,state,str,69,69
+agency,start_utc,"datetime64[us, UTC]",69,69
+agency,closed_utc,"datetime64[us, UTC]",69,69
+agency,start_local,"datetime64[us, America/New_York]",69,69
+agency,closed_local,"datetime64[us, America/New_York]",69,69
+agency,duration_minutes,float64,69,69
+agency,duration_label_minutes,float64,69,69
+agency,roadway_clearance_minutes,float64,69,69
+agency,lane_evidence,bool,69,69
+agency,source_time_role,str,69,69
+agency,AM_ticket_overlap_minutes,float64,69,69
+agency,AM_ticket_overlap,bool,69,69
+agency,MD_ticket_overlap_minutes,float64,69,69
+agency,MD_ticket_overlap,bool,69,69
+agency,PM_ticket_overlap_minutes,float64,69,69
+agency,PM_ticket_overlap,bool,69,69
+agency,NT_ticket_overlap_minutes,float64,69,69
+agency,NT_ticket_overlap,bool,69,69
+agency,archive_id,str,69,69
+agency,archive_description,str,46,69
+agency,archive_updated,str,69,69
+agency,archive_started,str,69,69
+agency,archive_ended,str,69,69
+agency,archive_lanes_blocked,float64,33,69
+agency,archive_link_status,str,69,69
+agency,event_family,str,69,69
+agency,site_key,str,69,69
+agency,location_review,bool,69,69
+agency,evidence_class,str,69,69
+agency,tpb_member,str,69,69
+agency,inside_tpb,bool,69,69
+noaa,BEGIN_AZIMUTH,str,64,64
+noaa,BEGIN_DATE_TIME,str,64,64
+noaa,state,str,64,64
+noaa,county_zone,str,64,64
+noaa,start_hhmm,str,64,64
+noaa,lat,float64,64,64
+noaa,BEGIN_LOCATION,str,64,64
+noaa,lon,float64,64,64
+noaa,BEGIN_RANGE,int64,64,64
+noaa,CATEGORY,object,0,64
+noaa,CZ_FIPS,int64,64,64
+noaa,source_timezone,str,64,64
+noaa,CZ_TYPE,str,64,64
+noaa,DAMAGE_CROPS,object,0,64
+noaa,DAMAGE_PROPERTY,str,64,64
+noaa,DATA_SOURCE,str,64,64
+noaa,DEATHS_DIRECT,int64,64,64
+noaa,DEATHS_INDIRECT,int64,64,64
+noaa,Day,str,64,64
+noaa,END_AZIMUTH,str,64,64
+noaa,END_DATE_TIME,str,64,64
+noaa,end_lat,float64,64,64
+noaa,END_LOCATION,str,64,64
+noaa,end_lon,float64,64,64
+noaa,END_RANGE,int64,64,64
+noaa,episode_id,int64,64,64
+noaa,episode_narrative,str,64,64
+noaa,noaa_id,int64,64,64
+noaa,event_narrative,str,64,64
+noaa,event_type,str,64,64
+noaa,Event_End_DateTime,int64,64,64
+noaa,Event_Start_DateTime,int64,64,64
+noaa,FLOOD_CAUSE,str,64,64
+noaa,INJURIES_DIRECT,int64,64,64
+noaa,INJURIES_INDIRECT,int64,64,64
+noaa,MAGNITUDE,object,0,64
+noaa,MAGNITUDE_TYPE,object,0,64
+noaa,MONTH_NAME,str,64,64
+noaa,Month,str,64,64
+noaa,OBJECTID,int64,64,64
+noaa,reported_by,str,64,64
+noaa,state_name,str,64,64
+noaa,STATE_FIPS,int64,64,64
+noaa,TOR_F_SCALE,object,0,64
+noaa,TOR_LENGTH,object,0,64
+noaa,TOR_OTHER_CZ_FIPS,object,0,64
+noaa,TOR_OTHER_CZ_NAME,object,0,64
+noaa,TOR_OTHER_CZ_STATE,object,0,64
+noaa,TOR_OTHER_WFO,object,0,64
+noaa,TOR_WIDTH,object,0,64
+noaa,WFO,str,64,64
+noaa,YEAR,int64,64,64
+noaa,source_excel_row,int64,64,64
+noaa,start_utc,"datetime64[us, UTC]",64,64
+noaa,start_local,"datetime64[us, America/New_York]",64,64
+noaa,end_utc,"datetime64[us, UTC]",64,64
+noaa,end_local,"datetime64[us, America/New_York]",64,64
+noaa,source_time_role,str,64,64
+noaa,explicit_closure_text,bool,64,64
+noaa,raw_ncei_id_found,bool,64,64
+noaa,raw_ncei_start_text,str,64,64
+noaa,raw_ncei_start_matches,bool,64,64
+noaa,raw_ncei_end_matches,bool,64,64
+waze,agency,str,2390,2390
+waze,standardized_type,str,2390,2390
+waze,agency_type,str,2390,2390
+waze,agency_subtype,str,2390,2390
+waze,original_start,str,2390,2390
+waze,original_closed,str,2390,2390
+waze,ticket_status,str,2390,2390
+waze,location,str,2310,2390
+waze,operating_center,str,2390,2390
+waze,detection_source,str,2390,2390
+waze,lat,float64,2390,2390
+waze,lon,float64,2390,2390
+waze,road,str,2310,2390
+waze,direction,str,887,2390
+waze,county_reported,str,2390,2390
+waze,state_reported,str,2390,2390
+waze,EDC Incident Type,str,2390,2390
+waze,roadway_clearance_text,str,2390,2390
+waze,duration_text,str,2390,2390
+waze,operator_note_count,int64,2390,2390
+waze,Notifications Sent,float64,0,2390
+waze,Responders,float64,0,2390
+waze,DMS Used,float64,0,2390
+waze,Vehicles Involved,float64,0,2390
+waze,max_lanes_closed,float64,0,2390
+waze,Reliability Score,float64,0,2390
+waze,Confidence Score,float64,0,2390
+waze,User Report Rating,float64,0,2390
+waze,source_file,str,2390,2390
+waze,source_row,int64,2390,2390
+waze,start_utc,"datetime64[us, UTC]",2390,2390
+waze,closed_utc,"datetime64[us, UTC]",2390,2390
+waze,waze_id,str,2390,2390
+waze,start_local,"datetime64[us, America/New_York]",2390,2390
+waze,closed_local,"datetime64[us, America/New_York]",2390,2390
+waze,duration_minutes,float64,2390,2390
+waze,source_time_role,str,2390,2390
+waze,report_group,str,2390,2390
+waze,group_size,int64,2390,2390
+waze,tpb_member,str,2390,2390
+news,record_id,str,72,72
+news,orig_row,float64,25,72
+news,record_class,str,72,72
+news,jurisdiction,str,72,72
+news,county_or_city,str,72,72
+news,state,str,72,72
+news,location,str,72,72
+news,road_name,str,72,72
+news,limits_or_cross_street,str,64,72
+news,direction_lanes,str,72,72
+news,lat,float64,60,72
+news,lon,float64,60,72
+news,coord_source,str,72,72
+news,first_documented_edt,str,56,72
+news,first_documented_utc,str,52,72
+news,first_documented_basis,str,71,72
+news,time_precision,str,72,72
+news,reopened_edt,str,8,72
+news,reopened_utc,str,5,72
+news,reopened_basis,str,68,72
+news,duration_hours,float64,3,72
+news,duration_note,str,72,72
+news,closure_episode,str,72,72
+news,impact,str,72,72
+news,rescues_documented,float64,8,72
+news,validation_tier,str,72,72
+news,use_in_validation,str,72,72
+news,verification_status,str,72,72
+news,corrections_vs_original,str,72,72
+news,verification_notes,str,39,72
+news,source_urls,str,72,72
+news,source_status_role,str,72,72
+model_link_candidates,case_id,str,574,574
+model_link_candidates,model_link_id,int64,574,574
+model_link_candidates,model_a_node,int64,574,574
+model_link_candidates,model_b_node,int64,574,574
+model_link_candidates,model_street_name,str,574,574
+model_link_candidates,distance_m,float64,574,574
+model_link_candidates,name_support,str,574,574
+model_link_candidates,reference_hint,str,548,574
+model_link_candidates,reference_hint_distance_m,float64,548,574
+model_link_candidates,reported_route,str,574,574
+model_link_candidates,model_route,str,574,574
+model_link_candidates,route_conflict,bool,574,574
+model_link_candidates,reported_direction,str,574,574
+model_link_candidates,model_heading_degrees,float64,574,574
+model_link_candidates,model_compass_heading,str,574,574
+model_link_candidates,direction_agrees,object,396,574
+model_link_candidates,direction_basis,str,574,574
+model_link_candidates,reciprocal_geometry_check,bool,574,574
+model_link_candidates,travel_direction_code,str,574,574
+model_link_candidates,oneway_code,int64,574,574
+model_link_candidates,facility_type,int64,574,574
+model_link_candidates,model_jurisdiction_code,int64,574,574
+model_link_candidates,network_year,int64,574,574
+model_link_candidates,project_id,str,574,574
+model_link_candidates,model_am_lanes,int64,574,574
+model_link_candidates,model_md_lanes,int64,574,574
+model_link_candidates,model_pm_lanes,int64,574,574
+model_link_candidates,model_nt_lanes,int64,574,574
+model_link_candidates,model_am_limit,int64,574,574
+model_link_candidates,model_md_limit,int64,574,574
+model_link_candidates,model_pm_limit,int64,574,574
+model_link_candidates,model_nt_limit,int64,574,574
+model_link_candidates,rank_cost,float64,574,574
+model_link_candidates,reported_max_lanes_closed,float64,256,574
+model_link_candidates,post_2017_project_code,bool,574,574
+model_link_candidates,ramp_review,bool,574,574
+model_link_candidates,source_location_review,bool,574,574
+model_link_candidates,match_category,str,574,574
+model_link_candidates,closure_verified,bool,574,574
+model_link_candidates,affected_segment_limits,str,574,574
+model_link_candidates,AM_ticket_overlap_minutes,float64,574,574
+model_link_candidates,AM_model_closed_or_transit_only,bool,574,574
+model_link_candidates,AM_lane_count_exceeds_model,bool,574,574
+model_link_candidates,AM_verified_lanes_closed,float64,0,574
+model_link_candidates,MD_ticket_overlap_minutes,float64,574,574
+model_link_candidates,MD_model_closed_or_transit_only,bool,574,574
+model_link_candidates,MD_lane_count_exceeds_model,bool,574,574
+model_link_candidates,MD_verified_lanes_closed,float64,0,574
+model_link_candidates,PM_ticket_overlap_minutes,float64,574,574
+model_link_candidates,PM_model_closed_or_transit_only,bool,574,574
+model_link_candidates,PM_lane_count_exceeds_model,bool,574,574
+model_link_candidates,PM_verified_lanes_closed,float64,0,574
+model_link_candidates,NT_ticket_overlap_minutes,float64,574,574
+model_link_candidates,NT_model_closed_or_transit_only,bool,574,574
+model_link_candidates,NT_lane_count_exceeds_model,bool,574,574
+model_link_candidates,NT_verified_lanes_closed,float64,0,574
+model_link_candidates,candidate_order,int64,574,574
+model_link_candidates,support_rank,float64,574,574
+combined,agency,str,69,69
+combined,standardized_type,str,69,69
+combined,agency_type,str,69,69
+combined,agency_subtype,object,0,69
+combined,original_start,str,69,69
+combined,start_mmddyyyy,str,69,69
+combined,original_closed,str,69,69
+combined,start_hhmm,str,69,69
+combined,closed_hhmm,str,69,69
+combined,ticket_status,str,69,69
+combined,location,str,69,69
+combined,operating_center,str,69,69
+combined,detection_source,str,69,69
+combined,lat,float64,69,69
+combined,lon,float64,69,69
+combined,road,str,68,69
+combined,direction,str,69,69
+combined,county_reported,str,69,69
+combined,state_reported,str,69,69
+combined,EDC Incident Type,str,69,69
+combined,roadway_clearance_text,str,69,69
+combined,duration_text,str,69,69
+combined,operator_note_count,int64,69,69
+combined,Notifications Sent,float64,17,69
+combined,Responders,float64,21,69
+combined,DMS Used,float64,3,69
+combined,Vehicles Involved,object,0,69
+combined,max_lanes_closed,float64,27,69
+combined,Reliability Score,object,0,69
+combined,Confidence Score,object,0,69
+combined,"ST, AT",str,69,69
+combined,source_excel_row,int64,69,69
+combined,case_id,str,69,69
+combined,state,str,69,69
+combined,start_utc,"datetime64[us, UTC]",69,69
+combined,closed_utc,"datetime64[us, UTC]",69,69
+combined,start_local,"datetime64[us, America/New_York]",69,69
+combined,closed_local,"datetime64[us, America/New_York]",69,69
+combined,duration_minutes,float64,69,69
+combined,duration_label_minutes,float64,69,69
+combined,roadway_clearance_minutes,float64,69,69
+combined,lane_evidence,bool,69,69
+combined,source_time_role,str,69,69
+combined,AM_ticket_overlap_minutes,float64,69,69
+combined,AM_ticket_overlap,bool,69,69
+combined,MD_ticket_overlap_minutes,float64,69,69
+combined,MD_ticket_overlap,bool,69,69
+combined,PM_ticket_overlap_minutes,float64,69,69
+combined,PM_ticket_overlap,bool,69,69
+combined,NT_ticket_overlap_minutes,float64,69,69
+combined,NT_ticket_overlap,bool,69,69
+combined,archive_id,str,69,69
+combined,archive_description,str,46,69
+combined,archive_updated,str,69,69
+combined,archive_started,str,69,69
+combined,archive_ended,str,69,69
+combined,archive_lanes_blocked,float64,33,69
+combined,archive_link_status,str,69,69
+combined,event_family,str,69,69
+combined,site_key,str,69,69
+combined,location_review,bool,69,69
+combined,evidence_class,str,69,69
+combined,tpb_member,str,69,69
+combined,inside_tpb,bool,69,69
+combined,reference_street_hint,str,59,69
+combined,reference_hint_distance_m,float64,59,69
+combined,reported_compass_directions,str,69,69
+combined,direction_basis,str,69,69
+combined,best_model_link_id,float64,62,69
+combined,match_category,str,69,69
+combined,preferred_candidate_ids,str,69,69
+combined,supported_candidates,int64,69,69
+combined,best_model_road,str,62,69
+combined,best_distance_m,float64,62,69
+combined,ambiguous_nearby_supported_links,object,62,69
+combined,best_model_am_lanes,float64,62,69
+combined,best_model_md_lanes,float64,62,69
+combined,best_model_pm_lanes,float64,62,69
+combined,best_model_nt_lanes,float64,62,69
+combined,best_model_heading,str,62,69
+combined,best_candidate_post_2017,object,62,69
+combined,noaa_same_road_ids,str,69,69
+combined,noaa_same_road_count,int64,69,69
+combined,noaa_context_only_ids,str,69,69
+combined,noaa_same_road_closure_text_ids,str,69,69
+combined,waze_within_200m,int64,69,69
+combined,waze_within_500m,int64,69,69
+combined,waze_same_road_200m,int64,69,69
+combined,waze_groups_200m,int64,69,69
+combined,waze_report_ids_200m,str,69,69
+combined,supplied_news_ids,str,69,69
+combined,supplied_news_statuses,str,69,69
+combined,news_possible_noaa_origin,str,69,69
+combined,news_same_road_use_yes,str,69,69
+combined,evidence_interpretation,str,69,69
+combined,confirmed_closure_start,object,0,69
+combined,confirmed_reopening_time,object,0,69
+combined,confirmed_lanes_closed,object,0,69
+combined,next_review,str,69,69
+combined,maximum_lane_count_conflicts_with_archive,bool,69,69
+combined,maximum_lane_count_exceeds_best_model,bool,69,69
+combined,news_source_urls,str,69,69

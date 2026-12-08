@@ -1,0 +1,258 @@
+{
+  "version": "1.1.0",
+  "version_date": "2026-08-07",
+  "geography": "TPB Planning Area \u2014 24 member agencies (COG Member Boundaries)",
+  "years": "2009\u20132025",
+  "n_ritis_tpb": 195075,
+  "n_waze": 172423,
+  "n_dot": 22652,
+  "n_noaa": 7272,
+  "members_with_zero_dot": [],
+  "map_and_members_scope": "DOT only (VDOT + MDOT_CHART + DDOT_CAPTOP)",
+  "member_counts": [
+    {
+      "member": "Fairfax County",
+      "n_dot": 7206,
+      "top_hazard": "Winter (snow / ice)"
+    },
+    {
+      "member": "Loudoun County",
+      "n_dot": 5614,
+      "top_hazard": "Winter (snow / ice)"
+    },
+    {
+      "member": "Prince William County",
+      "n_dot": 3694,
+      "top_hazard": "Winter (snow / ice)"
+    },
+    {
+      "member": "Arlington County",
+      "n_dot": 1805,
+      "top_hazard": "Winter (snow / ice)"
+    },
+    {
+      "member": "Montgomery County",
+      "n_dot": 920,
+      "top_hazard": "Flood"
+    },
+    {
+      "member": "City of Alexandria",
+      "n_dot": 898,
+      "top_hazard": "Winter (snow / ice)"
+    },
+    {
+      "member": "Prince George's County",
+      "n_dot": 779,
+      "top_hazard": "Flood"
+    },
+    {
+      "member": "Frederick County",
+      "n_dot": 508,
+      "top_hazard": "Flood"
+    },
+    {
+      "member": "City of Fairfax",
+      "n_dot": 217,
+      "top_hazard": "Winter (snow / ice)"
+    },
+    {
+      "member": "Charles County",
+      "n_dot": 191,
+      "top_hazard": "Flood"
+    },
+    {
+      "member": "City of Manassas",
+      "n_dot": 173,
+      "top_hazard": "Winter (snow / ice)"
+    },
+    {
+      "member": "City Falls Church",
+      "n_dot": 153,
+      "top_hazard": "Winter (snow / ice)"
+    },
+    {
+      "member": "District of Columbia",
+      "n_dot": 147,
+      "top_hazard": "Wind / trees"
+    },
+    {
+      "member": "City of College Park",
+      "n_dot": 73,
+      "top_hazard": "Flood"
+    },
+    {
+      "member": "City of Rockville",
+      "n_dot": 53,
+      "top_hazard": "Flood"
+    },
+    {
+      "member": "City of Gaithersburg",
+      "n_dot": 50,
+      "top_hazard": "Flood"
+    },
+    {
+      "member": "City of Greenbelt",
+      "n_dot": 45,
+      "top_hazard": "Flood"
+    },
+    {
+      "member": "City of Manassas Park",
+      "n_dot": 36,
+      "top_hazard": "Winter (snow / ice)"
+    },
+    {
+      "member": "City of Bowie",
+      "n_dot": 31,
+      "top_hazard": "Flood"
+    },
+    {
+      "member": "City of Frederick",
+      "n_dot": 29,
+      "top_hazard": "Winter (snow / ice)"
+    },
+    {
+      "member": "City of Takoma Park",
+      "n_dot": 19,
+      "top_hazard": "Flood"
+    },
+    {
+      "member": "City of Hyattsville",
+      "n_dot": 7,
+      "top_hazard": "Flood"
+    },
+    {
+      "member": "City of Laurel",
+      "n_dot": 3,
+      "top_hazard": "Flood"
+    },
+    {
+      "member": "Town of Bladensburg",
+      "n_dot": 1,
+      "top_hazard": "Flood"
+    }
+  ],
+  "hazard_counts": [
+    {
+      "hazard": "Flood",
+      "feed": "DOT",
+      "n": 6327
+    },
+    {
+      "hazard": "Flood",
+      "feed": "Waze",
+      "n": 42140
+    },
+    {
+      "hazard": "Fog / visibility",
+      "feed": "DOT",
+      "n": 90
+    },
+    {
+      "hazard": "Fog / visibility",
+      "feed": "Waze",
+      "n": 110088
+    },
+    {
+      "hazard": "Hail",
+      "feed": "Waze",
+      "n": 1473
+    },
+    {
+      "hazard": "Tropical cyclone",
+      "feed": "DOT",
+      "n": 336
+    },
+    {
+      "hazard": "Wind / trees",
+      "feed": "DOT",
+      "n": 2949
+    },
+    {
+      "hazard": "Winter (snow / ice)",
+      "feed": "DOT",
+      "n": 12950
+    },
+    {
+      "hazard": "Winter (snow / ice)",
+      "feed": "Waze",
+      "n": 18722
+    },
+    {
+      "hazard": "Flood",
+      "feed": "NOAA",
+      "n": 1971
+    },
+    {
+      "hazard": "Fog / visibility",
+      "feed": "NOAA",
+      "n": 477
+    },
+    {
+      "hazard": "Hail",
+      "feed": "NOAA",
+      "n": 440
+    },
+    {
+      "hazard": "Tornado",
+      "feed": "NOAA",
+      "n": 67
+    },
+    {
+      "hazard": "Tropical cyclone",
+      "feed": "NOAA",
+      "n": 15
+    },
+    {
+      "hazard": "Wind / trees",
+      "feed": "NOAA",
+      "n": 3222
+    },
+    {
+      "hazard": "Winter (snow / ice)",
+      "feed": "NOAA",
+      "n": 1080
+    }
+  ],
+  "matches": {
+    "dot_x_noaa_same_day": {
+      "left_n": 22652,
+      "matched_n": 4330,
+      "match_rate": 0.1912,
+      "pad_days": 0
+    },
+    "dot_x_noaa_pm1": {
+      "left_n": 22652,
+      "matched_n": 6679,
+      "match_rate": 0.2949,
+      "pad_days": 1
+    },
+    "waze_x_noaa_same_day": {
+      "left_n": 172423,
+      "matched_n": 4143,
+      "match_rate": 0.024,
+      "pad_days": 0
+    },
+    "waze_x_noaa_pm1": {
+      "left_n": 172423,
+      "matched_n": 6190,
+      "match_rate": 0.0359,
+      "pad_days": 1
+    },
+    "waze_x_dot_same_day": {
+      "left_n": 172423,
+      "matched_n": 21909,
+      "match_rate": 0.1271,
+      "pad_days": 0
+    },
+    "waze_x_dot_pm1": {
+      "left_n": 172423,
+      "matched_n": 30101,
+      "match_rate": 0.1746,
+      "pad_days": 1
+    },
+    "rule": "Left-join style presence match: same canonical hazard family, softened county name, and calendar day (\u00b1pad). Not a claim of identical incidents.",
+    "crosswalk": "Canonical families are defined by keyword rules on RITIS subtype fields and by a fixed EVENT_TYPE map for NOAA. Construction / roadwork / accidents are excluded. Waze 'flooding' and DOT 'flood'/'major flood' both map to Flood; Waze 'fog' and DOT 'fog|visibility reduced' both map to Fog / visibility; snow and ice map to Winter."
+  },
+  "feeds_note": "Waze = RITIS reporting_system WAZE. DOT = VDOT + MDOT_CHART + DDOT_CAPTOP. Comparison charts keep all three feeds; the year map and member-agency table use DOT only. NOAA has a separate atlas; Waze is shown for volume context only.",
+  "crosswalk": "Canonical families are defined by keyword rules on RITIS subtype fields and by a fixed EVENT_TYPE map for NOAA. Construction / roadwork / accidents are excluded. Waze 'flooding' and DOT 'flood'/'major flood' both map to Flood; Waze 'fog' and DOT 'fog|visibility reduced' both map to Fog / visibility; snow and ice map to Winter."
+}

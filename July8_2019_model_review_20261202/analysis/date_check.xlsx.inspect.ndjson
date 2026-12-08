@@ -1,0 +1,8 @@
+{"kind":"workbook","id":"wb/zc0jk8","sheets":1,"tables":1}
+{"kind":"sheet","id":"ws/spz8li","name":"dates","index":0,"range":"A1:A4","address":"A1:A4","tables":1}
+{"kind":"table","sheet":"dates","address":"A1:A4","rows":4,"cols":1,"values":[["2019-07-08T17:55:27.000Z"],["'2019-07-08T13:55:27-04:00"],["2019-07-08T13:55:27-04:00"],["'2019-07-08T13:55:27-04:00"]]}
+{"kind":"region","sheet":"dates","address":"A1:A4","rows":4,"cols":1,"nonEmpty":4,"text":4,"maxTextLength":26,"preview":[["2019-07-08T17:55:27.000Z"],["'2019-07-08T13:55:27-04:00"],["2019-07-08T13:55:27-04:00"],["'2019-07-08T13:55:27-04:00"]],"previewAddress":"A1:A4","previewRows":4,"previewCols":1}
+{"kind":"computedStyle","sheet":"dates","for":"A1","style":{"fill":{"type":3,"gradientStops":[],"pattern":{"patternType":1},"pictureEffects":[]},"font":{"size":11,"name":"Carlito"},"border":{},"wrapText":false,"horizontalAlignment":"general","styleId":0}}
+{"kind":"computedStyle","sheet":"dates","for":"A2","style":{"fill":{"type":3,"gradientStops":[],"pattern":{"patternType":1},"pictureEffects":[]},"font":{"size":11,"name":"Carlito"},"border":{},"wrapText":false,"horizontalAlignment":"general","styleId":0}}
+{"kind":"computedStyle","sheet":"dates","for":"A3","style":{"fill":{"type":3,"gradientStops":[],"pattern":{"patternType":1},"pictureEffects":[]},"font":{"size":11,"name":"Carlito"},"border":{},"numberFormat":"@","wrapText":false,"horizontalAlignment":"general","styleId":1}}
+{"kind":"computedStyle","sheet":"dates","for":"A4","style":{"fill":{"type":3,"gradientStops":[],"pattern":{"patternType":1},"pictureEffects":[]},"font":{"size":11,"name":"Carlito"},"border":{},"numberFormat":"@","wrapText":false,"horizontalAlignment":"general","styleId":1}}

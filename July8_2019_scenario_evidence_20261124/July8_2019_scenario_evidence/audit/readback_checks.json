@@ -1,0 +1,260 @@
+{
+  "status": "passed",
+  "layers": [
+    {
+      "database": "shared_maps.gdb",
+      "layer": "flood_history_links",
+      "records": 1588,
+      "count_pass": true,
+      "null_geometry": 0,
+      "empty_geometry": 0,
+      "invalid_geometry": 0,
+      "crs": "EPSG:26918"
+    },
+    {
+      "database": "shared_maps.gdb",
+      "layer": "flood_history_report_points",
+      "records": 3898,
+      "count_pass": true,
+      "null_geometry": 0,
+      "empty_geometry": 0,
+      "invalid_geometry": 0,
+      "crs": "EPSG:26918"
+    },
+    {
+      "database": "shared_maps.gdb",
+      "layer": "federal_flood_context",
+      "records": 2078,
+      "count_pass": true,
+      "null_geometry": 0,
+      "empty_geometry": 0,
+      "invalid_geometry": 0,
+      "crs": "EPSG:26918"
+    },
+    {
+      "database": "shared_maps.gdb",
+      "layer": "tpb_members",
+      "records": 22,
+      "count_pass": true,
+      "null_geometry": 0,
+      "empty_geometry": 0,
+      "invalid_geometry": 0,
+      "crs": "EPSG:26918"
+    },
+    {
+      "database": "shared_maps.gdb",
+      "layer": "tpb_outer_boundary",
+      "records": 1,
+      "count_pass": true,
+      "null_geometry": 0,
+      "empty_geometry": 0,
+      "invalid_geometry": 0,
+      "crs": "EPSG:26918"
+    },
+    {
+      "database": "shared_maps.gdb",
+      "layer": "legacy_cog_boundary",
+      "records": 1,
+      "count_pass": true,
+      "null_geometry": 0,
+      "empty_geometry": 0,
+      "invalid_geometry": 0,
+      "crs": "EPSG:26918"
+    },
+    {
+      "database": "shared_maps.gdb",
+      "layer": "members_as_displayed",
+      "records": 22,
+      "count_pass": true,
+      "null_geometry": 0,
+      "empty_geometry": 0,
+      "invalid_geometry": 0,
+      "crs": "EPSG:26918"
+    },
+    {
+      "database": "shared_maps.gdb",
+      "layer": "tpb_roads_with_flood_risk",
+      "records": 105336,
+      "count_pass": true,
+      "null_geometry": 0,
+      "empty_geometry": 0,
+      "invalid_geometry": 0,
+      "crs": "EPSG:26918"
+    },
+    {
+      "database": "shared_maps.gdb",
+      "layer": "trip_assets_linestring",
+      "records": 16,
+      "count_pass": true,
+      "null_geometry": 0,
+      "empty_geometry": 0,
+      "invalid_geometry": 0,
+      "crs": "EPSG:26918"
+    },
+    {
+      "database": "shared_maps.gdb",
+      "layer": "trip_assets_point",
+      "records": 10,
+      "count_pass": true,
+      "null_geometry": 0,
+      "empty_geometry": 0,
+      "invalid_geometry": 0,
+      "crs": "EPSG:26918"
+    },
+    {
+      "database": "shared_maps.gdb",
+      "layer": "trip_program_footprints_linestring",
+      "records": 1,
+      "count_pass": true,
+      "null_geometry": 0,
+      "empty_geometry": 0,
+      "invalid_geometry": 0,
+      "crs": "EPSG:26918"
+    },
+    {
+      "database": "shared_maps.gdb",
+      "layer": "trip_program_footprints_polygon",
+      "records": 2,
+      "count_pass": true,
+      "null_geometry": 0,
+      "empty_geometry": 0,
+      "invalid_geometry": 0,
+      "crs": "EPSG:26918"
+    },
+    {
+      "database": "shared_maps.gdb",
+      "layer": "trip_program_footprints_point",
+      "records": 1,
+      "count_pass": true,
+      "null_geometry": 0,
+      "empty_geometry": 0,
+      "invalid_geometry": 0,
+      "crs": "EPSG:26918"
+    },
+    {
+      "database": "shared_maps.gdb",
+      "layer": "trip_all_projects_register",
+      "records": 40,
+      "count_pass": true
+    },
+    {
+      "database": "shared_maps.gdb",
+      "layer": "hazard_briefing_display_points",
+      "records": 22652,
+      "count_pass": true,
+      "null_geometry": 0,
+      "empty_geometry": 0,
+      "invalid_geometry": 0,
+      "crs": "EPSG:26918"
+    },
+    {
+      "database": "shared_maps.gdb",
+      "layer": "atlas_coastal_geolocated",
+      "records": 100,
+      "count_pass": true,
+      "null_geometry": 0,
+      "empty_geometry": 0,
+      "invalid_geometry": 0,
+      "crs": "EPSG:26918"
+    },
+    {
+      "database": "shared_maps.gdb",
+      "layer": "atlas_heat_zone_centroids",
+      "records": 586,
+      "count_pass": true,
+      "null_geometry": 0,
+      "empty_geometry": 0,
+      "invalid_geometry": 0,
+      "crs": "EPSG:26918"
+    },
+    {
+      "database": "shared_maps.gdb",
+      "layer": "atlas_storm_reported_points",
+      "records": 7144,
+      "count_pass": true,
+      "null_geometry": 0,
+      "empty_geometry": 0,
+      "invalid_geometry": 0,
+      "crs": "EPSG:26918"
+    },
+    {
+      "database": "shared_maps.gdb",
+      "layer": "atlas_events_without_coordinates",
+      "records": 4508,
+      "count_pass": true
+    },
+    {
+      "database": "shared_maps.gdb",
+      "layer": "climate_annual_values",
+      "records": 6510,
+      "count_pass": true
+    },
+    {
+      "database": "shared_maps.gdb",
+      "layer": "climate_reporting_geographies",
+      "records": 7,
+      "count_pass": true,
+      "null_geometry": 0,
+      "empty_geometry": 0,
+      "invalid_geometry": 0,
+      "crs": "EPSG:26918"
+    },
+    {
+      "database": "july2019_evidence.gdb",
+      "layer": "nearby_road_candidates",
+      "records": 180,
+      "count_pass": true,
+      "null_geometry": 0,
+      "empty_geometry": 0,
+      "invalid_geometry": 0,
+      "crs": "EPSG:26918"
+    },
+    {
+      "database": "july2019_evidence.gdb",
+      "layer": "agency_flood_records",
+      "records": 62,
+      "count_pass": true,
+      "null_geometry": 0,
+      "empty_geometry": 0,
+      "invalid_geometry": 0,
+      "crs": "EPSG:26918"
+    },
+    {
+      "database": "july2019_evidence.gdb",
+      "layer": "reported_lane_closures",
+      "records": 23,
+      "count_pass": true,
+      "null_geometry": 0,
+      "empty_geometry": 0,
+      "invalid_geometry": 0,
+      "crs": "EPSG:26918"
+    },
+    {
+      "database": "july2019_evidence.gdb",
+      "layer": "crowdsourced_context",
+      "records": 2223,
+      "count_pass": true,
+      "null_geometry": 0,
+      "empty_geometry": 0,
+      "invalid_geometry": 0,
+      "crs": "EPSG:26918"
+    },
+    {
+      "database": "july2019_evidence.gdb",
+      "layer": "federal_storm_context_july8",
+      "records": 64,
+      "count_pass": true,
+      "null_geometry": 0,
+      "empty_geometry": 0,
+      "invalid_geometry": 0,
+      "crs": "EPSG:26918"
+    }
+  ],
+  "trip_distinct_projects": 40,
+  "july_evidence_classes": {
+    "simultaneous_batch_review": 27,
+    "reported_lane_closure": 23,
+    "flood_report_no_lane_count": 9,
+    "weather_alert": 3
+  }
+}

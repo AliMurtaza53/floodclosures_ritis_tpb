@@ -1,0 +1,7 @@
+map,layer,field,classes,colors,style
+Road flooding risk,tpb_roads_with_flood_risk,fi_2020_riskscore (default); other fi_*_riskscore fields for scenarios,0 hidden; 0.01-1.99 low; 2.00-2.49 medium; 2.50-3.00 high,#3A960D; #E59800; #A80000,1.5-point road line
+Road flood history,flood_history_links,composite_score,1;2-3;4-6;7-14;15+,#C5B3E6;#9E86D0;#7A5BB8;#56379A;#2F1660,6-point purple stroke + 3-point white central stroke; draw risk roads above; same symbol-layer order as HTML
+TRIP,trip_assets_linestring; trip_assets_point,phase,Feasibility & Planning Study;Inspection & Assessment;Engineering & Design;Construction & Capital Rehab,#1F5A85;#3A6F58;#9A6B16;#8A5438,lines by phase; small 70%-opaque points with dark outline; review field contains R caveat
+TRIP programs,trip_program_footprints_*,footprint,coverage only,brown dashed outline,Very light polygon fill or no fill. Never interpret as exact project assets.
+Reference boundaries,tpb_members;tpb_outer_boundary,NAME,none,#6B5B95;#3F2F6B,No polygon fill; disable selection in Contents > List By Selection; exclude from popups.
+July evidence,agency_flood_records,evidence_class,reported_lane_closure;flood_report_no_lane_count;simultaneous_batch_review;weather_alert,#A80000;#E59800;#6B5B95;#5B6770,Reported incident locations; symbolize evidence separately. Do not draw as confirmed closed links.

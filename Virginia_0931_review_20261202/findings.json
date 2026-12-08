@@ -1,0 +1,33 @@
+{
+  "source_case_csv": "C:\\Users\\akothaw\\Desktop\\Projects\\TPB_share_Dec\\July8_2019_scenario_evidence_20261124\\July8_2019_scenario_evidence\\tables\\july2019_all_agency_flood_records.csv",
+  "rich_archive": "C:\\Users\\akothaw\\Desktop\\Projects\\rclosures\\overnight\\ritis_flood\\outputs\\ritis_flood_events.parquet",
+  "records": 27,
+  "distinct_sites": 14,
+  "pairs": 13,
+  "same_close_pairs": 11,
+  "split_close_pairs": 2,
+  "maximum_site_separation_km": 57.355361009137475,
+  "geometric_counties": {
+    "Fairfax County": 23,
+    "Loudoun County": 4
+  },
+  "county_text_conflicts": 2,
+  "parent_patterns": [
+    {
+      "parent_id_pattern": "VDOT_WXNO3622748-07082019",
+      "records": 23,
+      "start": "2019-07-08 09:31:20-04:00",
+      "description": "Weather: Storm"
+    },
+    {
+      "parent_id_pattern": "VDOT_WXNO3622749-07082019",
+      "records": 4,
+      "start": "2019-07-08 09:31:49-04:00",
+      "description": "Weather: Storm"
+    }
+  ],
+  "raw_ended_populated": 27,
+  "raw_cleared_populated": 0,
+  "positive_lane_counts": 0,
+  "note": "Parent relationship is inferred from shared archive ID prefixes and exact second-level start times; obtain source audit history to confirm system semantics."
+}

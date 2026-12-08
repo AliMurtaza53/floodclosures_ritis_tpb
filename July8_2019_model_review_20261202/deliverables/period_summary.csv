@@ -1,0 +1,13 @@
+state,period,all_active_tickets,active_lane_report_tickets,active_storm_tickets,active_alert_tickets,lane_report_ticket_minutes,meaning
+DC,AM,0,0,0,0,0.0,"overlap with incident tickets, not verified simultaneous roadway closures"
+DC,MD,2,2,0,0,82.0,"overlap with incident tickets, not verified simultaneous roadway closures"
+DC,PM,1,1,0,0,38.0,"overlap with incident tickets, not verified simultaneous roadway closures"
+DC,NT,0,0,0,0,0.0,"overlap with incident tickets, not verified simultaneous roadway closures"
+MD,AM,7,1,0,5,66.0,"overlap with incident tickets, not verified simultaneous roadway closures"
+MD,MD,17,7,0,5,942.0,"overlap with incident tickets, not verified simultaneous roadway closures"
+MD,PM,5,4,0,1,582.0,"overlap with incident tickets, not verified simultaneous roadway closures"
+MD,NT,4,4,0,0,1842.0,"overlap with incident tickets, not verified simultaneous roadway closures"
+VA,AM,3,3,0,0,142.0,"overlap with incident tickets, not verified simultaneous roadway closures"
+VA,MD,45,14,29,0,3069.0,"overlap with incident tickets, not verified simultaneous roadway closures"
+VA,PM,30,6,24,0,1204.0,"overlap with incident tickets, not verified simultaneous roadway closures"
+VA,NT,26,6,20,0,1199.0,"overlap with incident tickets, not verified simultaneous roadway closures"

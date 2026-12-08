@@ -1,0 +1,6 @@
+map,purpose,url
+Atlas,Live all-hazard Storm Events source,https://services.arcgis.com/jIL9msH9OI208GCb/arcgis/rest/services/NOAA_Storm_Events_Database_1950-2021_v2/FeatureServer/0
+Road flooding risk,Original full road risk source with all scenario fields,https://gis.mwcog.org/wa/rest/services/Hosted/Resilience_Map/FeatureServer/2
+Inland flood zones,Live reference flood-hazard polygons used by shared HTML,https://gis.mwcog.org/wa/rest/services/Hosted/Inland_Flooding/FeatureServer/0
+Independent July event evidence,"Official monthly storm narratives; confirms road closures in region, not individual agency match",https://www.weather.gov/media/lwx/stormdata/2019/July2019.pdf
+Climate outlook,Climate Explorer source of annual jurisdiction data,https://crt-climate-explorer.nemac.org/

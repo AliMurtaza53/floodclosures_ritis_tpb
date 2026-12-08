@@ -1,0 +1,462 @@
+[
+  {
+    "path": "agency_source_records.csv",
+    "bytes": 54094,
+    "sha256": "49cff39921f0fb5ba7874fb5b06e8944084e0e5b5703e021501c8e4d48b3298a"
+  },
+  {
+    "path": "boundary_geometry_repairs.json",
+    "bytes": 178,
+    "sha256": "a61064bd8b160a7ed896c5f2a1132d8ea57be9d5363a590c02fb6f0eaad11e64"
+  },
+  {
+    "path": "candidate_link_period_review.csv",
+    "bytes": 384185,
+    "sha256": "b82e125a282c302123fac3e995b1cd17d7cb01910c6582fcf91200574832f2ee"
+  },
+  {
+    "path": "closing_groups_with_dates.csv",
+    "bytes": 1772,
+    "sha256": "04acf99adfb148579c8917f495e7f8f9d0bf2420a1f4bb0d7cabae9bd34fae09"
+  },
+  {
+    "path": "combined_evidence_full.csv",
+    "bytes": 90885,
+    "sha256": "d06460b966a4c3c2a06770439016a40eb25392b76f3f341e0c7baa9937642894"
+  },
+  {
+    "path": "evidence_associations.csv",
+    "bytes": 50240,
+    "sha256": "f7a7653e2ebf382ab543696cee2cad52719bc073edb8430cc06bef80a7d5964e"
+  },
+  {
+    "path": "field_inventory.csv",
+    "bytes": 14112,
+    "sha256": "7f986ba9f306f50265d58b4945230e18f296f9b6c5abac1b8ab1436ded2bd147"
+  },
+  {
+    "path": "July8_2019_evidence_memo.pdf",
+    "bytes": 10282,
+    "sha256": "4f0bb6786a8f09f913cb9ce65f0c56521fea2414a47325c95696ca937f79e29f"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a00000001.gdbtable",
+    "bytes": 659,
+    "sha256": "861c2d197d4cbae6c5444855023bbb6f2a8d2a4db3f05ced5c02d832a5956c94"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a00000001.gdbtablx",
+    "bytes": 4128,
+    "sha256": "2f5f8d0a7f7cf523d7dea8da0c6c8cd5249baa58d2d49c7b1d0bf211ceed4416"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a00000002.gdbtable",
+    "bytes": 2074,
+    "sha256": "1e3254eb88dd519442b9aecb5224acabe1b84251ab3cd8351181b78d1185985c"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a00000002.gdbtablx",
+    "bytes": 4128,
+    "sha256": "827e2e08889272db954d2a812b070906fcd73522f83466e3a6f0789f04dddf6f"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a00000003.gdbtable",
+    "bytes": 1056,
+    "sha256": "2def31c4687878983f003c3fdfb474ccc376033fea43c884ca3a65620169b4b7"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a00000003.gdbtablx",
+    "bytes": 4128,
+    "sha256": "cb62714709fa03c10c46ab7bd3d247eb3095b987870ce24e51b0b718579a8eb8"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a00000004.freelist",
+    "bytes": 37208,
+    "sha256": "9daa120c8bd7e323e523eba11d3df79bd75e8be11365e06096ab306a1f41d82e"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a00000004.gdbtable",
+    "bytes": 230374,
+    "sha256": "cfe6c7cbe8dfbd1627a90c338d26dc51022b946db97ac633fd0b0d34fadda142"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a00000004.gdbtablx",
+    "bytes": 4128,
+    "sha256": "c5ed1f852efe4622a3fc4570f74ad505f95ce4005790699fe5b2da5c07f4f08f"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a00000005.gdbtable",
+    "bytes": 1724,
+    "sha256": "8fd69b3c0cfe783bd5711838d32c01253865d33c8c4634e09beb8f255109a95e"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a00000005.gdbtablx",
+    "bytes": 4128,
+    "sha256": "bfad1e2de42b11f7ca5de34379d0b251c068ed7c2b8adc88bb460933cf2b7380"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a00000006.gdbtable",
+    "bytes": 939,
+    "sha256": "cb108d8f3d5c48b7a50cc8c39457930adf2653d65b4eea3b7df60e7aac3fe9de"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a00000006.gdbtablx",
+    "bytes": 4128,
+    "sha256": "89ea318853c24d8b919b2689b3622a5ce76868d6b81c281308130f17781700e0"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a00000007.gdbtable",
+    "bytes": 2282,
+    "sha256": "324a04fbb5b7e9d141d8943371c9cc4c742f049c013e3fde77c0be974f3078f8"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a00000007.gdbtablx",
+    "bytes": 4128,
+    "sha256": "e4d2aabc7628a63cbf5fc6f8bb17614e1ba4f2434a68b23fbc0714b285db6f53"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a0000000a.gdbindexes",
+    "bytes": 116,
+    "sha256": "c12bbe6b47cd58d64a4d9b93ce7a015938308b01a7483f5b8680064ca552eeef"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a0000000a.gdbtable",
+    "bytes": 62651,
+    "sha256": "7c63c2ffaad3a60ed76157496873fa72cda412a3d6f109c87930d87ca8486ee8"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a0000000a.gdbtablx",
+    "bytes": 36128,
+    "sha256": "1d082db45bdd21d89641d5e6d5258c2c929d9a8fa36aafb56dd278f365be9535"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a0000000a.spx",
+    "bytes": 4118,
+    "sha256": "564b24205a5c4bc39d8c03386095baa4a90ae5ffb1d8663d25a6c8a3dec6f1c4"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a0000000b.gdbindexes",
+    "bytes": 116,
+    "sha256": "c12bbe6b47cd58d64a4d9b93ce7a015938308b01a7483f5b8680064ca552eeef"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a0000000b.gdbtable",
+    "bytes": 1173355,
+    "sha256": "39332c70cd7b0ecdd2bf110bfd9971e3906c3daecb6dd7c7149450cb92c34cad"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a0000000b.gdbtablx",
+    "bytes": 15392,
+    "sha256": "e0dad1b7ae949b1f39119fe753ce38c8789283f44a5b455faa2899e0c5bcc4a1"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a0000000b.spx",
+    "bytes": 36886,
+    "sha256": "ed596745e21d796d6f4726628a463b7ad871290bda088a3ef3efee12348667fe"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a0000000c.gdbindexes",
+    "bytes": 116,
+    "sha256": "c12bbe6b47cd58d64a4d9b93ce7a015938308b01a7483f5b8680064ca552eeef"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a0000000c.gdbtable",
+    "bytes": 53264,
+    "sha256": "e4b0bf8d202fec457c8237044f1c14a9b9e50f95b0ef54272bdfcf91b07e9a29"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a0000000c.gdbtablx",
+    "bytes": 5152,
+    "sha256": "b04ec8c89eb39c34b4256151be59449eddaacf924b603bf9aa92bb3e93418724"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a0000000c.spx",
+    "bytes": 4118,
+    "sha256": "1928d60b610f2ece9fed87067d0f903d0e2551202826f64343bc7f2eb42fa77e"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a0000000d.gdbindexes",
+    "bytes": 116,
+    "sha256": "c12bbe6b47cd58d64a4d9b93ce7a015938308b01a7483f5b8680064ca552eeef"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a0000000d.gdbtable",
+    "bytes": 25082038,
+    "sha256": "e4b689de50817e480b0236fd954f3f6d0b8b97ebb713ca585440394452f8f842"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a0000000d.gdbtablx",
+    "bytes": 266272,
+    "sha256": "bec60e632bf3c728a76af25995172a30d5b6e75791a472d3cf1f1072161cf014"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a0000000d.spx",
+    "bytes": 671766,
+    "sha256": "a88f8ac6269022e2119dcd277248042cc9695163fcb0a8856aefd06a07bb0566"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a0000001b.gdbindexes",
+    "bytes": 66,
+    "sha256": "f783c7cdca04f92be11d622f5ed3e7be6dc871316a6d7932b7ea4add7540845b"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a0000001b.gdbtable",
+    "bytes": 58624,
+    "sha256": "284e62405c4d30456fbd4b36aebd0b18a5a11841f360de2eb8b9469d68c0d688"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a0000001b.gdbtablx",
+    "bytes": 5152,
+    "sha256": "7627a2d0e65a054284e982b46963b760fe9010f12f314e27e95e6dbd502028f0"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a00000023.gdbindexes",
+    "bytes": 116,
+    "sha256": "c12bbe6b47cd58d64a4d9b93ce7a015938308b01a7483f5b8680064ca552eeef"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a00000023.gdbtable",
+    "bytes": 99600,
+    "sha256": "64363ff61f32561d740510c7b3dafb28855e2fba44edabbc683b6cf6e16e2f15"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a00000023.gdbtablx",
+    "bytes": 5152,
+    "sha256": "b85509759cfba01e3617f2b833678231dc4d16908b87ba4580e7c7d73395c823"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a00000023.spx",
+    "bytes": 4118,
+    "sha256": "5ee0b2aa80ee66efa7eb58585e712b48287d9f85e79162b5b42b16369c9ff532"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a00000024.gdbindexes",
+    "bytes": 116,
+    "sha256": "c12bbe6b47cd58d64a4d9b93ce7a015938308b01a7483f5b8680064ca552eeef"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a00000024.gdbtable",
+    "bytes": 341693,
+    "sha256": "039b0d8cf3fdedb52f75314998804f765e867c77e77ccd1b0ef49acf1f63e0c7"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a00000024.gdbtablx",
+    "bytes": 5152,
+    "sha256": "5ed63a286c56b3dd9be45dfdb3c91046c94abbcc887d352cf6164fa168767351"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a00000024.spx",
+    "bytes": 16406,
+    "sha256": "e44585df4890410449374062af5fecb457ac29ade30df856e22c4daba8e9438d"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a00000025.gdbindexes",
+    "bytes": 66,
+    "sha256": "f783c7cdca04f92be11d622f5ed3e7be6dc871316a6d7932b7ea4add7540845b"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a00000025.gdbtable",
+    "bytes": 429467,
+    "sha256": "5fd0a2eed1aa45246ac54759c195f2c98a1e8dc24de5aaa0c000e57ea2f3c744"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a00000025.gdbtablx",
+    "bytes": 15392,
+    "sha256": "49aa85f984cf4616c51d338899571a226623bbad2ecda1b9bb4363ac7c7c65ab"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a00000026.gdbindexes",
+    "bytes": 66,
+    "sha256": "f783c7cdca04f92be11d622f5ed3e7be6dc871316a6d7932b7ea4add7540845b"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a00000026.gdbtable",
+    "bytes": 51640,
+    "sha256": "9879129a89e57a69f9a85212d0b61676563c833ace5a97aa53dc80a34a954f3a"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a00000026.gdbtablx",
+    "bytes": 5152,
+    "sha256": "173501823e3d3e5e3f98a33100217874f05b403f745ccded88c3539fdb17e9ca"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a00000027.gdbindexes",
+    "bytes": 116,
+    "sha256": "c12bbe6b47cd58d64a4d9b93ce7a015938308b01a7483f5b8680064ca552eeef"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a00000027.gdbtable",
+    "bytes": 821189,
+    "sha256": "9f436323489dcb935f88c9d703a8ad146f327b9dc08f5c972eaebf426aede1d0"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a00000027.gdbtablx",
+    "bytes": 5152,
+    "sha256": "f58bd76a6844f8df466c91754d8482eb72ab108314c1c14c3678c92dd098b841"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/a00000027.spx",
+    "bytes": 4118,
+    "sha256": "e8bff3ba5a63039525d9a5f1f9ef850a9597b47a0ed7f66bbd7eb62c4c26253e"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/gdb",
+    "bytes": 8,
+    "sha256": "9575375fd7c43cd160884c4c81473b90690c71c5fe988392c647f90ae135e5da"
+  },
+  {
+    "path": "July8_2019_flood_evidence.gdb/timestamps",
+    "bytes": 400,
+    "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+  },
+  {
+    "path": "July8_2019_flood_evidence.xlsx",
+    "bytes": 446983,
+    "sha256": "51131bace25f47f22a6e9fc861fb7692e5c1b0e3865e5b3aeab1c0e3d3c36e3c"
+  },
+  {
+    "path": "model_geometry_endpoint_check.csv",
+    "bytes": 32970,
+    "sha256": "09ad1ec0d515fa7b3f3d4da707b706d7ad523b864117903bc83e4475d45381d7"
+  },
+  {
+    "path": "model_link_candidates.csv",
+    "bytes": 240884,
+    "sha256": "323e7839fcba7881c2e94a038d0151d56dcd7bff4702a202211441c1b4e8980a"
+  },
+  {
+    "path": "news_support_with_supplied_verification.csv",
+    "bytes": 57712,
+    "sha256": "1827c24f557b9db2a4c1256eff48171f2e0f86685bdb40415649ab4521130440"
+  },
+  {
+    "path": "noaa_source_records.csv",
+    "bytes": 57521,
+    "sha256": "5d30834899e3c3b4cc520b2e2b066f45a907e9135c4bbb0eb1d33865dd247cbd"
+  },
+  {
+    "path": "period_summary.csv",
+    "bytes": 1306,
+    "sha256": "39fbef280c87bfd3c0f9f3d69a02bd20bd769eaca368743ab54bf8e9789fc6f3"
+  },
+  {
+    "path": "README_START_HERE.txt",
+    "bytes": 9485,
+    "sha256": "5e767a63c06e1e2a7db4241958012721caf928368f4f18f065e6b9c73b92e796"
+  },
+  {
+    "path": "reporting_group_and_location_jurisdiction.csv",
+    "bytes": 491,
+    "sha256": "297dee550a20c2460c04f1a9686116cf779711020298b1a753b63f8712fb1515"
+  },
+  {
+    "path": "reproduction/build_memo.py",
+    "bytes": 3566,
+    "sha256": "5ec3741c34d8b25d500360bb816223ef9806e27dd7529f211f5acbe8edd4868c"
+  },
+  {
+    "path": "reproduction/build_workbook.mjs",
+    "bytes": 3823,
+    "sha256": "53b1badd2a6229748120321d2206c011ae3b510b49bb0c6c6016436972b41b26"
+  },
+  {
+    "path": "reproduction/corroborate.py",
+    "bytes": 8185,
+    "sha256": "f1501e5c3a690d81edb0ec1f37cb55777884d7617a5d1c3c68b621e678c2b762"
+  },
+  {
+    "path": "reproduction/extract_inputs.py",
+    "bytes": 1572,
+    "sha256": "59c096be337548ca8959686530bc4e9f5b68f9d33f96b7e155bec00ebdd65d5d"
+  },
+  {
+    "path": "reproduction/finalize_package.py",
+    "bytes": 11813,
+    "sha256": "79630c3e64a17f4d464f633ec5087db6ec6c689e90f7f1d99d0443d2c3582756"
+  },
+  {
+    "path": "reproduction/input_workbook.json",
+    "bytes": 207235,
+    "sha256": "d0bec64a125d5917847ec7b3b8dcd65b69cb7cc2e4a7065c06aa811439749a39"
+  },
+  {
+    "path": "reproduction/match_model.py",
+    "bytes": 12990,
+    "sha256": "04bc2b40eb05f611087e1e9aa7b34994f5f0c0249f748a962f8b35e916328a3c"
+  },
+  {
+    "path": "reproduction/memo_content.json",
+    "bytes": 9963,
+    "sha256": "640b7709b4775d0a7432dc7afd70f06f9218a00821c29083d29e5865a3120d82"
+  },
+  {
+    "path": "reproduction/model_matching_summary.json",
+    "bytes": 1194,
+    "sha256": "d7b0e3c29a0fc4d32f3ee1d9f4c5a783faea58615ec9f9289a8732e6efcb531b"
+  },
+  {
+    "path": "reproduction/package_evidence.py",
+    "bytes": 13017,
+    "sha256": "a0908917baaa3b298310cf439abf6bc4ddad6aebab5c2c570c6f4751944fb062"
+  },
+  {
+    "path": "reproduction/prepare_evidence.py",
+    "bytes": 11086,
+    "sha256": "fbf1a4489de1ea4d34b9c0173fba7f2d68a861e3858bf8a7d80a1138c4026dbc"
+  },
+  {
+    "path": "reproduction/source_summary.json",
+    "bytes": 746,
+    "sha256": "31ba9e9aa663dd0cf0ee8e9c76fdb1a26b962c350a1682e696518c6f3047c1da"
+  },
+  {
+    "path": "reproduction/validate_spatial.py",
+    "bytes": 2755,
+    "sha256": "d502a1e7dca6890e70a1cdc4fc740ecb97ab979cb709ea1c565b0fae680a6ca3"
+  },
+  {
+    "path": "reproduction/validate_workbook.py",
+    "bytes": 2007,
+    "sha256": "2171f4678177227f3644b9dc49823e9e126bdc8980d8552b00637f4cff0b7af8"
+  },
+  {
+    "path": "source_inventory.csv",
+    "bytes": 62357,
+    "sha256": "8149f676e637c01bf0a4451f66aec13e04ca223076eda5b191e51575ad28af05"
+  },
+  {
+    "path": "spatial_validation.json",
+    "bytes": 1480,
+    "sha256": "96dca35cf17549c4c5d12926065408992dd763d460b26ab07c7a5ebac0cc4ce0"
+  },
+  {
+    "path": "state_summary.csv",
+    "bytes": 565,
+    "sha256": "5431485bfc2861373bf03ce2227827f15d1fc855eda53301dea3c2e202aeec19"
+  },
+  {
+    "path": "ticket_activity_by_state.png",
+    "bytes": 99634,
+    "sha256": "667ffe9db5e49de13db643d6187544227617885c2ed1a6727bb7dd466616cd4c"
+  },
+  {
+    "path": "validation_counts.json",
+    "bytes": 580,
+    "sha256": "131da0b20ebb0e5c1844880e75099c68b01f8077a52126c79a198d540c8f5c80"
+  },
+  {
+    "path": "Virginia_0931_closing_batches_spatial.csv",
+    "bytes": 376,
+    "sha256": "0274c4d4ec1f61b7eaa94b6b291a9bb14912a2b5c412d34d60604d349537d07e"
+  },
+  {
+    "path": "waze_source_records.csv",
+    "bytes": 1102872,
+    "sha256": "f8f4f2891a4df107c0c26d7410191b5e973d37aae9fc499eb349797b2e50b211"
+  },
+  {
+    "path": "workbook_validation.json",
+    "bytes": 699,
+    "sha256": "ca7da90743d68dc40969ee4bfad11f2b08f0b821956d62d19684f08842221808"
+  }
+]

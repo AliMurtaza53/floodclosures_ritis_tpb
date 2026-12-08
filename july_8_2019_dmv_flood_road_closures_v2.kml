@@ -1,0 +1,2504 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>July 8, 2019 DMV Flash Flood Road Closures (v2, verified)</name>
+    <description>Corrected and expanded closure set. Times are EDT (UTC-4). first_documented is the earliest time a source shows the closure in effect, an upper bound on onset. Rows without coordinates are in the CSV only.</description>
+    <Style id="style_dc">
+      <IconStyle>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="style_va">
+      <IconStyle>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="style_md">
+      <IconStyle>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="style_unv">
+      <IconStyle>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/wht-circle.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Folder>
+      <name>Washington, D.C.</name>
+      <Placemark>
+        <name>DC-01 Canal Rd NW (episode 1: flood closure)</name>
+        <styleUrl>#style_dc</styleUrl>
+        <description>Status: CORRECTED | Use: yes | Tier B
+First documented (EDT): 2019-07-08 08:58 [exact_nws]
+Reopened (EDT): n/a
+Impact: Vehicles submerged near Fletcher's Cove; drivers stood on car roofs
+Sources: https://mesonet.agron.iastate.edu/geojson/lsr.php?wfo=LWX&amp;sts=2019-07-08T10:00Z&amp;ets=2019-07-09T06:00Z | https://www.nbcwashington.com/news/local/weather-alert-flash-flood-watch-in-effect-heavy-rain-possible/148729/ | https://dcist.com/story/19/07/08/dozens-of-water-rescues-reported-amid-flash-flooding-across-the-region | https://wtop.com/weather-news/2019/07/flash-flood-risk-continues-for-dc-region-on-monday-morning | https://www.arlnow.com/2019/07/08/flash-flood-warning-issued-for-arlington-3/</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>DC-01</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_FLOOD</value>
+          </Data>
+          <Data name="road_name">
+            <value>Canal Rd NW</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T12:58Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>CORRECTED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>yes</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>original_dataset (agrees with NWS LSR 38.92,-77.10)</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.1035,38.9182,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>DC-01B Canal Rd NW (episode 2: structural repair closure)</name>
+        <styleUrl>#style_dc</styleUrl>
+        <description>Status: NEW_VERIFIED | Use: yes | Tier C
+First documented (EDT): 2019-07-10 [date_only]
+Reopened (EDT): 2019-07-15
+Impact: Erosion compromised a small culvert near Fletcher's Cove (WTOP)
+Sources: https://dcist.com/story/19/07/12/after-flooding-stretch-of-canal-road-will-be-closed-for-repairs-for-a-week | https://wtop.com/dc-transit/2019/07/canal-road-reopens-other-flood-damaged-area-roads-to-remain-closed/</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>DC-01B</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_DAMAGE_REPAIR</value>
+          </Data>
+          <Data name="road_name">
+            <value>Canal Rd NW</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value />
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>NEW_VERIFIED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>yes</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>C</value>
+          </Data>
+          <Data name="coord_source">
+            <value>original_dataset</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.1035,38.9182,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>DC-02 Arizona Ave NW (Canal Rd to MacArthur Blvd)</name>
+        <styleUrl>#style_dc</styleUrl>
+        <description>Status: CORRECTED | Use: yes | Tier B
+First documented (EDT): 2019-07-08 09:28 [exact_nws]
+Reopened (EDT): n/a
+Impact: Closed by flooding; cars stranded at Canal Rd and Arizona Ave (DCist)
+Sources: https://mesonet.agron.iastate.edu/geojson/lsr.php?wfo=LWX&amp;sts=2019-07-08T10:00Z&amp;ets=2019-07-09T06:00Z | https://wtop.com/weather-news/2019/07/flash-flood-risk-continues-for-dc-region-on-monday-morning | https://dcist.com/story/19/07/08/dozens-of-water-rescues-reported-amid-flash-flooding-across-the-region</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>DC-02</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_FLOOD</value>
+          </Data>
+          <Data name="road_name">
+            <value>Arizona Ave NW</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T13:28Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>CORRECTED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>yes</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>original_dataset (agrees with NWS LSR 38.93,-77.11)</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.1062,38.9255,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>DC-03 Constitution Ave NW (12th to 17th Sts), including 15th St intersection</name>
+        <styleUrl>#style_dc</styleUrl>
+        <description>Status: PARTIAL | Use: caution | Tier C
+First documented (EDT): n/a [none]
+Reopened (EDT): n/a
+Impact: Intersection inundated; rescuers used rafts on Constitution Ave (DCist)
+Sources: https://www.nbcwashington.com/news/local/weather-alert-flash-flood-watch-in-effect-heavy-rain-possible/148729/ | https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/ | https://dcist.com/story/19/07/08/dozens-of-water-rescues-reported-amid-flash-flooding-across-the-region</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>DC-03</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_FLOOD</value>
+          </Data>
+          <Data name="road_name">
+            <value>Constitution Ave NW</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value />
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>PARTIAL</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>caution</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>C</value>
+          </Data>
+          <Data name="coord_source">
+            <value>original_dataset</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.0336,38.8921,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>DC-04 Virginia Ave underpass at I-66 (NW)</name>
+        <styleUrl>#style_dc</styleUrl>
+        <description>Status: PARTIAL | Use: caution | Tier C
+First documented (EDT): n/a [none]
+Reopened (EDT): n/a
+Impact: Flooded underpass; DC Water crews worked to clear it (WTOP photo caption); social post says a boat was needed to pass
+Sources: https://wtop.com/media-galleries/2019/07/roads-flood-across-dc-region/</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>DC-04</value>
+          </Data>
+          <Data name="record_class">
+            <value>FLOOD_REPORT</value>
+          </Data>
+          <Data name="road_name">
+            <value>Virginia Ave NW / I-66 underpass</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value />
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>PARTIAL</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>caution</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>C</value>
+          </Data>
+          <Data name="coord_source">
+            <value>original_dataset</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.0522,38.8955,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>DC-05 Rock Creek Pkwy &amp; Beach Dr NW</name>
+        <styleUrl>#style_unv</styleUrl>
+        <description>Status: UNVERIFIED | Use: no | Tier C
+First documented (EDT): n/a [none]
+Reopened (EDT): n/a
+Impact: No 2019-07-08 report found
+Sources: https://mesonet.agron.iastate.edu/geojson/lsr.php?wfo=LWX&amp;sts=2019-07-08T10:00Z&amp;ets=2019-07-09T06:00Z</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>DC-05</value>
+          </Data>
+          <Data name="record_class">
+            <value>FLOOD_REPORT</value>
+          </Data>
+          <Data name="road_name">
+            <value>Rock Creek Pkwy / Beach Dr NW</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value />
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>UNVERIFIED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>no</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>C</value>
+          </Data>
+          <Data name="coord_source">
+            <value>original_dataset</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.0485,38.9268,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>DC-06 Northbound I-395 at 7th St ramp</name>
+        <styleUrl>#style_dc</styleUrl>
+        <description>Status: PARTIAL | Use: caution | Tier B
+First documented (EDT): 2019-07-08 12:09 [report_time]
+Reopened (EDT): n/a
+Impact: Ramp closed by flooding (cause detail not documented)
+Sources: https://wtop.com/weather-news/2019/07/flash-flood-risk-continues-for-dc-region-on-monday-morning | https://crisis24.garda.com/fr/product/302836</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>DC-06</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_FLOOD</value>
+          </Data>
+          <Data name="road_name">
+            <value>I-395 NB / 7th St SW ramp</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T16:09Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>PARTIAL</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>caution</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>original_dataset</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.0219,38.8837,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>DC-07 4700 block S Capitol St SE (incl. Malcolm X Ave and Southern Ave intersections)</name>
+        <styleUrl>#style_dc</styleUrl>
+        <description>Status: PARTIAL | Use: caution | Tier C
+First documented (EDT): n/a [none]
+Reopened (EDT): n/a
+Impact: Deep water; 3 rescues at Malcolm X Ave and 3 at Southern Ave
+Sources: https://wtop.com/weather-news/2019/07/flash-flood-risk-continues-for-dc-region-on-monday-morning | https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/ | https://www.nbcwashington.com/news/local/weather-alert-flash-flood-watch-in-effect-heavy-rain-possible/148729/</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>DC-07</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_FLOOD</value>
+          </Data>
+          <Data name="road_name">
+            <value>S Capitol St SE</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value />
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>PARTIAL</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>caution</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>C</value>
+          </Data>
+          <Data name="coord_source">
+            <value>original_dataset</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.0076,38.8235,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>DC-08 1800 block Kalorama Rd NW</name>
+        <styleUrl>#style_dc</styleUrl>
+        <description>Status: PARTIAL | Use: caution | Tier C
+First documented (EDT): n/a [none]
+Reopened (EDT): n/a
+Impact: Closure only; cause not documented
+Sources: https://wtop.com/weather-news/2019/07/flash-flood-risk-continues-for-dc-region-on-monday-morning</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>DC-08</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_FLOOD</value>
+          </Data>
+          <Data name="road_name">
+            <value>Kalorama Rd NW</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value />
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>PARTIAL</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>caution</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>C</value>
+          </Data>
+          <Data name="coord_source">
+            <value>original_dataset</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.0435,38.9213,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Northern Virginia</name>
+      <Placemark>
+        <name>VA-01 Kirby Rd (1300 block, McLean)</name>
+        <styleUrl>#style_va</styleUrl>
+        <description>Status: VERIFIED | Use: yes | Tier B
+First documented (EDT): 2019-07-08 [date_only]
+Reopened (EDT): 2019-12-11 19:00
+Impact: Pimmit Run and Little Pimmit Run undermined the roadway and damaged the bridge; $2.1M emergency repair (WTOP)
+Sources: https://patch.com/virginia/mclean/mclean-road-reopens-after-long-term-flooding-damage | https://www.tysonsreporter.com/?p=219023 | https://wtop.com/fairfax-county/2019/12/kirby-road-in-mclean-reopens-5-months-after-washout | https://wtop.com/dc-transit/2019/07/dc-area-roads-hit-hard-by-closures-after-flooding</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>VA-01</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_DAMAGE_REPAIR</value>
+          </Data>
+          <Data name="road_name">
+            <value>Kirby Rd</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value />
+          </Data>
+          <Data name="reopened_utc">
+            <value>2019-12-11T23:00Z</value>
+          </Data>
+          <Data name="verification_status">
+            <value>VERIFIED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>yes</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>original_dataset</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.1528,38.9324,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>VA-02 Swinks Mill Rd (at Scotts Run, McLean)</name>
+        <styleUrl>#style_va</styleUrl>
+        <description>Status: CORRECTED | Use: yes | Tier C
+First documented (EDT): 2019-07-08 [date_only]
+Reopened (EDT): 2019-10-18
+Impact: Extensive road and bridge damage at Scotts Run (WTOP)
+Sources: https://patch.com/virginia/mclean/flood-damaged-road-reopens-mclean | https://www.connectionnewspapers.com/news/2019/oct/21/swinks-mill-road-reopens-mclean/ | https://wtop.com/dc-transit/2019/07/canal-road-reopens-other-flood-damaged-area-roads-to-remain-closed/</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>VA-02</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_DAMAGE_REPAIR</value>
+          </Data>
+          <Data name="road_name">
+            <value>Swinks Mill Rd</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value />
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>CORRECTED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>yes</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>C</value>
+          </Data>
+          <Data name="coord_source">
+            <value>original_dataset</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.2111,38.9557,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>VA-03 18th St N (N Lexington St to N McKinley Rd, Westover)</name>
+        <styleUrl>#style_va</styleUrl>
+        <description>Status: PARTIAL | Use: caution | Tier B
+First documented (EDT): 2019-07-08 16:25 [report_time]
+Reopened (EDT): n/a
+Impact: Pavement damage
+Sources: https://www.arlingtonva.us/About-Arlington/Newsroom/Articles/2019/County-Recovers-from-Severe-Flooding-Requests-Damage-Information | https://www.arlnow.com/2019/07/08/flash-flood-warning-issued-for-arlington-3/</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>VA-03</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_DAMAGE_REPAIR</value>
+          </Data>
+          <Data name="road_name">
+            <value>18th St N</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T20:25Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>PARTIAL</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>caution</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>original_dataset</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.1419,38.8868,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>VA-04 20th St N at N George Mason Dr</name>
+        <styleUrl>#style_va</styleUrl>
+        <description>Status: PARTIAL | Use: caution | Tier B
+First documented (EDT): 2019-07-08 16:25 [report_time]
+Reopened (EDT): n/a
+Impact: Pavement damage
+Sources: https://www.arlingtonva.us/About-Arlington/Newsroom/Articles/2019/County-Recovers-from-Severe-Flooding-Requests-Damage-Information | https://www.arlnow.com/2019/07/08/flash-flood-warning-issued-for-arlington-3/</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>VA-04</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_DAMAGE_REPAIR</value>
+          </Data>
+          <Data name="road_name">
+            <value>20th St N</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T20:25Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>PARTIAL</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>caution</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>original_dataset</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.1268,38.8965,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>VA-05 Chain Bridge (N Glebe Rd / Chain Bridge Rd, Arlington side)</name>
+        <styleUrl>#style_va</styleUrl>
+        <description>Status: CORRECTED | Use: yes | Tier A
+First documented (EDT): 2019-07-08 11:15 [report_time]
+Reopened (EDT): 2019-07-08 17:20
+Impact: Closed at DC's request; Canal Rd NW had major flooding
+Sources: https://www.arlnow.com/2019/07/08/flash-flood-warning-issued-for-arlington-3/</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>VA-05</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_FLOOD</value>
+          </Data>
+          <Data name="road_name">
+            <value>Chain Bridge</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T15:15Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value>2019-07-08T21:20Z</value>
+          </Data>
+          <Data name="verification_status">
+            <value>CORRECTED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>yes</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>A</value>
+          </Data>
+          <Data name="coord_source">
+            <value>original_dataset</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.1161,38.9296,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>VA-06 George Washington Memorial Pkwy (near DCA; North Old Town)</name>
+        <styleUrl>#style_va</styleUrl>
+        <description>Status: PARTIAL | Use: caution | Tier B
+First documented (EDT): n/a [none]
+Reopened (EDT): 2019-07-08 15:00
+Impact: Flooding closed the parkway; hundreds of vehicles stranded in the North Old Town section (Connection Newspapers)
+Sources: https://www.arlnow.com/2019/07/08/flash-flood-warning-issued-for-arlington-3/ | https://m.connectionnewspapers.com/news/2019/jul/12/assessing-damage/</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>VA-06</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_FLOOD</value>
+          </Data>
+          <Data name="road_name">
+            <value>George Washington Memorial Pkwy</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value />
+          </Data>
+          <Data name="reopened_utc">
+            <value>2019-07-08T19:00Z</value>
+          </Data>
+          <Data name="verification_status">
+            <value>PARTIAL</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>caution</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>original_dataset (point is about 5.9 km north of DCA; needs line geometry)</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.0725,38.8988,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>VA-07 VA Route 110 (at Memorial Bridge / Rosslyn)</name>
+        <styleUrl>#style_va</styleUrl>
+        <description>Status: VERIFIED | Use: caution | Tier A
+First documented (EDT): 2019-07-08 09:15 [report_time]
+Reopened (EDT): 2019-07-08 12:35
+Impact: Very high standing water; multiple vehicles abandoned (11:15 update)
+Sources: https://www.arlnow.com/2019/07/08/flash-flood-warning-issued-for-arlington-3/ | https://www.washingtonian.com/2019/07/08/here-are-photos-and-videos-of-the-crazy-flooding-around-dc-this-morning</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>VA-07</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_FLOOD</value>
+          </Data>
+          <Data name="road_name">
+            <value>VA-110</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T13:15Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value>2019-07-08T16:35Z</value>
+          </Data>
+          <Data name="verification_status">
+            <value>VERIFIED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>caution</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>A</value>
+          </Data>
+          <Data name="coord_source">
+            <value>original_dataset</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.0628,38.8856,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>VA-08 I-66 Eastbound at N Sycamore St</name>
+        <styleUrl>#style_va</styleUrl>
+        <description>Status: CORRECTED | Use: caution | Tier B
+First documented (EDT): 2019-07-08 11:15 [report_time]
+Reopened (EDT): n/a
+Impact: Flooding; trapped-vehicle detail not found in sources
+Sources: https://www.arlnow.com/2019/07/08/flash-flood-warning-issued-for-arlington-3/</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>VA-08</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_FLOOD</value>
+          </Data>
+          <Data name="road_name">
+            <value>I-66 EB</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T15:15Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>CORRECTED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>caution</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>original_dataset</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.1578,38.8858,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>VA-09 US Route 50 (Washington Blvd to N Glebe Rd)</name>
+        <styleUrl>#style_va</styleUrl>
+        <description>Status: CORRECTED | Use: caution | Tier B
+First documented (EDT): 2019-07-08 11:15 [report_time]
+Reopened (EDT): n/a
+Impact: Road and ramps flooded; at least one water rescue
+Sources: https://www.arlnow.com/2019/07/08/flash-flood-warning-issued-for-arlington-3/</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>VA-09</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_FLOOD</value>
+          </Data>
+          <Data name="road_name">
+            <value>US-50 / Arlington Blvd</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T15:15Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>CORRECTED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>caution</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>original_dataset</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.1056,38.8722,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>VA-10 Lee Hwy &amp; N Kirkwood Rd (with Four Mile Run Dr)</name>
+        <styleUrl>#style_va</styleUrl>
+        <description>Status: CORRECTED | Use: yes | Tier B
+First documented (EDT): 2019-07-08 09:15 [report_time]
+Reopened (EDT): n/a
+Impact: Intersection flooded; Four Mile Run rose more than 11 ft (Arlington County)
+Sources: https://www.arlnow.com/2019/07/08/flash-flood-warning-issued-for-arlington-3/ | https://www.arlingtonva.us/About-Arlington/Newsroom/Articles/2019/County-Recovers-from-Severe-Flooding-Requests-Damage-Information</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>VA-10</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_FLOOD</value>
+          </Data>
+          <Data name="road_name">
+            <value>Lee Hwy</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T13:15Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>CORRECTED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>yes</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>original_dataset</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.0982,38.8962,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>VA-11 Cameron Run corridor (Eisenhower Ave) and King St Metro area, Alexandria</name>
+        <styleUrl>#style_va</styleUrl>
+        <description>Status: CORRECTED | Use: caution | Tier B
+First documented (EDT): 2019-07-08 09:50 [exact_nws]
+Reopened (EDT): n/a
+Impact: Streams flooded; streets near King St Metro flooded; water rescues at E Glebe Rd, Taylor Run Pkwy, Dangerfield Rd, Commonwealth Ave
+Sources: https://mesonet.agron.iastate.edu/geojson/lsr.php?wfo=LWX&amp;sts=2019-07-08T10:00Z&amp;ets=2019-07-09T06:00Z | https://m.washingtontimes.com/news/2019/jul/8/rains-strand-washington-drivers-flood-white-house-/ | https://m.connectionnewspapers.com/news/2019/jul/12/assessing-damage/</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>VA-11</value>
+          </Data>
+          <Data name="record_class">
+            <value>FLOOD_REPORT</value>
+          </Data>
+          <Data name="road_name">
+            <value>Cameron Run / Eisenhower Ave</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T13:50Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>CORRECTED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>caution</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>NWS_LSR_2dp</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.11,38.8,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>VA-12 Hunter Mill Rd under Dulles Toll Rd</name>
+        <styleUrl>#style_va</styleUrl>
+        <description>Status: CORRECTED | Use: yes | Tier B
+First documented (EDT): 2019-07-08 08:42 [exact_nws]
+Reopened (EDT): n/a
+Impact: Stream overflow at the underpass
+Sources: https://mesonet.agron.iastate.edu/geojson/lsr.php?wfo=LWX&amp;sts=2019-07-08T10:00Z&amp;ets=2019-07-09T06:00Z</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>VA-12</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_FLOOD</value>
+          </Data>
+          <Data name="road_name">
+            <value>Hunter Mill Rd</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T12:42Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>CORRECTED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>yes</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>NWS_LSR_2dp</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.31,38.95,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>VA-13 Dempsey St near Old Chesterbrook Rd, McLean</name>
+        <styleUrl>#style_va</styleUrl>
+        <description>Status: NEW_VERIFIED | Use: caution | Tier B
+First documented (EDT): 2019-07-08 10:15 [batch_nws]
+Reopened (EDT): n/a
+Impact: Closed by flooding
+Sources: https://mesonet.agron.iastate.edu/geojson/lsr.php?wfo=LWX&amp;sts=2019-07-08T10:00Z&amp;ets=2019-07-09T06:00Z</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>VA-13</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_FLOOD</value>
+          </Data>
+          <Data name="road_name">
+            <value>Dempsey St</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T14:15Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>NEW_VERIFIED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>caution</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>NWS_LSR_2dp</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.17,38.93,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>VA-14 Hilltop Rd (Willomere Dr to Old Lee Hwy), Merrifield</name>
+        <styleUrl>#style_va</styleUrl>
+        <description>Status: NEW_VERIFIED | Use: caution | Tier B
+First documented (EDT): 2019-07-08 10:15 [batch_nws]
+Reopened (EDT): n/a
+Impact: Closed by flooding
+Sources: https://mesonet.agron.iastate.edu/geojson/lsr.php?wfo=LWX&amp;sts=2019-07-08T10:00Z&amp;ets=2019-07-09T06:00Z</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>VA-14</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_FLOOD</value>
+          </Data>
+          <Data name="road_name">
+            <value>Hilltop Rd</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T14:15Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>NEW_VERIFIED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>caution</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>NWS_LSR_2dp</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.24,38.88,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>VA-15 Walker Rd (Sunnybrook Dr to Manning St), Great Falls</name>
+        <styleUrl>#style_va</styleUrl>
+        <description>Status: NEW_VERIFIED | Use: caution | Tier B
+First documented (EDT): 2019-07-08 10:15 [batch_nws]
+Reopened (EDT): n/a
+Impact: Closed by flooding
+Sources: https://mesonet.agron.iastate.edu/geojson/lsr.php?wfo=LWX&amp;sts=2019-07-08T10:00Z&amp;ets=2019-07-09T06:00Z</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>VA-15</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_FLOOD</value>
+          </Data>
+          <Data name="road_name">
+            <value>Walker Rd</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T14:15Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>NEW_VERIFIED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>caution</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>NWS_LSR_2dp</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.29,38.98,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>VA-16 Paul Spring Rd near Fort Hunt Rd</name>
+        <styleUrl>#style_va</styleUrl>
+        <description>Status: NEW_VERIFIED | Use: caution | Tier B
+First documented (EDT): 2019-07-08 10:15 [batch_nws]
+Reopened (EDT): n/a
+Impact: Closed by flooding
+Sources: https://mesonet.agron.iastate.edu/geojson/lsr.php?wfo=LWX&amp;sts=2019-07-08T10:00Z&amp;ets=2019-07-09T06:00Z</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>VA-16</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_FLOOD</value>
+          </Data>
+          <Data name="road_name">
+            <value>Paul Spring Rd</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T14:15Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>NEW_VERIFIED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>caution</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>NWS_LSR_2dp</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.06,38.76,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>VA-17 Richmond Hwy (US-1) southbound near Mount Vernon</name>
+        <styleUrl>#style_va</styleUrl>
+        <description>Status: NEW_VERIFIED | Use: caution | Tier B
+First documented (EDT): 2019-07-08 10:15 [batch_nws]
+Reopened (EDT): n/a
+Impact: Southbound closed by flooding
+Sources: https://mesonet.agron.iastate.edu/geojson/lsr.php?wfo=LWX&amp;sts=2019-07-08T10:00Z&amp;ets=2019-07-09T06:00Z</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>VA-17</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_FLOOD</value>
+          </Data>
+          <Data name="road_name">
+            <value>US-1 / Richmond Hwy</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T14:15Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>NEW_VERIFIED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>caution</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>NWS_LSR_2dp</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.12,38.72,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>VA-18 Lawyers Rd near Helmwood Ct, Oakton</name>
+        <styleUrl>#style_va</styleUrl>
+        <description>Status: NEW_VERIFIED | Use: caution | Tier B
+First documented (EDT): 2019-07-08 10:15 [batch_nws]
+Reopened (EDT): n/a
+Impact: Closed by flooding
+Sources: https://mesonet.agron.iastate.edu/geojson/lsr.php?wfo=LWX&amp;sts=2019-07-08T10:00Z&amp;ets=2019-07-09T06:00Z</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>VA-18</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_FLOOD</value>
+          </Data>
+          <Data name="road_name">
+            <value>Lawyers Rd</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T14:15Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>NEW_VERIFIED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>caution</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>NWS_LSR_2dp</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.29,38.91,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>VA-19 Old Courthouse Rd near Besley Rd</name>
+        <styleUrl>#style_va</styleUrl>
+        <description>Status: NEW_VERIFIED | Use: caution | Tier B
+First documented (EDT): 2019-07-08 10:15 [batch_nws]
+Reopened (EDT): n/a
+Impact: Closed by flooding
+Sources: https://mesonet.agron.iastate.edu/geojson/lsr.php?wfo=LWX&amp;sts=2019-07-08T10:00Z&amp;ets=2019-07-09T06:00Z</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>VA-19</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_FLOOD</value>
+          </Data>
+          <Data name="road_name">
+            <value>Old Courthouse Rd</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T14:15Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>NEW_VERIFIED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>caution</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>NWS_LSR_2dp</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.26,38.93,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>VA-20 Colvin Run Rd at Leesburg Pike (VA-7)</name>
+        <styleUrl>#style_va</styleUrl>
+        <description>Status: NEW_VERIFIED | Use: caution | Tier B
+First documented (EDT): 2019-07-08 10:15 [batch_nws]
+Reopened (EDT): n/a
+Impact: Closed by flooding
+Sources: https://mesonet.agron.iastate.edu/geojson/lsr.php?wfo=LWX&amp;sts=2019-07-08T10:00Z&amp;ets=2019-07-09T06:00Z</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>VA-20</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_FLOOD</value>
+          </Data>
+          <Data name="road_name">
+            <value>Colvin Run Rd</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T14:15Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>NEW_VERIFIED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>caution</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>NWS_LSR_2dp</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.29,38.97,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>VA-21 Hunter Mill Rd between Cedar Pond Dr and Hunter Station Rd</name>
+        <styleUrl>#style_va</styleUrl>
+        <description>Status: NEW_VERIFIED | Use: caution | Tier B
+First documented (EDT): 2019-07-08 10:15 [batch_nws]
+Reopened (EDT): n/a
+Impact: Closed by flooding
+Sources: https://mesonet.agron.iastate.edu/geojson/lsr.php?wfo=LWX&amp;sts=2019-07-08T10:00Z&amp;ets=2019-07-09T06:00Z</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>VA-21</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_FLOOD</value>
+          </Data>
+          <Data name="road_name">
+            <value>Hunter Mill Rd</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T14:15Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>NEW_VERIFIED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>caution</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>NWS_LSR_2dp</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.31,38.93,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>VA-22 Shreve Rd (Wieland Pl to Buckelew Dr), Falls Church</name>
+        <styleUrl>#style_va</styleUrl>
+        <description>Status: NEW_VERIFIED | Use: caution | Tier B
+First documented (EDT): 2019-07-08 10:15 [batch_nws]
+Reopened (EDT): n/a
+Impact: Closed by flooding
+Sources: https://mesonet.agron.iastate.edu/geojson/lsr.php?wfo=LWX&amp;sts=2019-07-08T10:00Z&amp;ets=2019-07-09T06:00Z</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>VA-22</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_FLOOD</value>
+          </Data>
+          <Data name="road_name">
+            <value>Shreve Rd</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T14:15Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>NEW_VERIFIED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>caution</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>NWS_LSR_2dp</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.2,38.89,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>VA-23 Woodburn Rd near Robey Ave, Annandale</name>
+        <styleUrl>#style_va</styleUrl>
+        <description>Status: NEW_VERIFIED | Use: caution | Tier B
+First documented (EDT): 2019-07-08 10:15 [batch_nws]
+Reopened (EDT): n/a
+Impact: Closed by flooding
+Sources: https://mesonet.agron.iastate.edu/geojson/lsr.php?wfo=LWX&amp;sts=2019-07-08T10:00Z&amp;ets=2019-07-09T06:00Z</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>VA-23</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_FLOOD</value>
+          </Data>
+          <Data name="road_name">
+            <value>Woodburn Rd</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T14:15Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>NEW_VERIFIED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>caution</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>NWS_LSR_2dp</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.24,38.85,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>VA-24 Sunset Hills Rd near Metro Center Dr, Reston</name>
+        <styleUrl>#style_va</styleUrl>
+        <description>Status: NEW_VERIFIED | Use: caution | Tier B
+First documented (EDT): 2019-07-08 10:15 [batch_nws]
+Reopened (EDT): n/a
+Impact: Closed by flooding
+Sources: https://mesonet.agron.iastate.edu/geojson/lsr.php?wfo=LWX&amp;sts=2019-07-08T10:00Z&amp;ets=2019-07-09T06:00Z</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>VA-24</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_FLOOD</value>
+          </Data>
+          <Data name="road_name">
+            <value>Sunset Hills Rd</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T14:15Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>NEW_VERIFIED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>caution</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>NWS_LSR_2dp</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.34,38.95,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>VA-25 Springvale Rd (Brevity Dr to Springvale Ct), Great Falls</name>
+        <styleUrl>#style_va</styleUrl>
+        <description>Status: NEW_VERIFIED | Use: caution | Tier B
+First documented (EDT): 2019-07-08 10:15 [batch_nws]
+Reopened (EDT): n/a
+Impact: Closed by flooding
+Sources: https://mesonet.agron.iastate.edu/geojson/lsr.php?wfo=LWX&amp;sts=2019-07-08T10:00Z&amp;ets=2019-07-09T06:00Z</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>VA-25</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_FLOOD</value>
+          </Data>
+          <Data name="road_name">
+            <value>Springvale Rd</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T14:15Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>NEW_VERIFIED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>caution</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>NWS_LSR_2dp</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.31,38.98,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>VA-26 Prosperity Ave (Hillside Pl to Morningside Dr), Merrifield</name>
+        <styleUrl>#style_va</styleUrl>
+        <description>Status: NEW_VERIFIED | Use: caution | Tier B
+First documented (EDT): 2019-07-08 10:15 [batch_nws]
+Reopened (EDT): n/a
+Impact: Structural damage; closed until further notice (WTOP)
+Sources: https://mesonet.agron.iastate.edu/geojson/lsr.php?wfo=LWX&amp;sts=2019-07-08T10:00Z&amp;ets=2019-07-09T06:00Z | https://wtop.com/dc-transit/2019/07/dc-area-roads-hit-hard-by-closures-after-flooding | https://wtop.com/dc-transit/2019/07/canal-road-reopens-other-flood-damaged-area-roads-to-remain-closed/ | https://www.tysonsreporter.com/2019/07/12/just-in-swinks-mill-road-in-mclean-closed-awaiting-repairs/</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>VA-26</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_DAMAGE_REPAIR</value>
+          </Data>
+          <Data name="road_name">
+            <value>Prosperity Ave</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T14:15Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>NEW_VERIFIED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>caution</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>NWS_LSR_2dp</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.25,38.85,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>VA-27 Georgetown Pike near Potomac River Rd (one lane closed)</name>
+        <styleUrl>#style_va</styleUrl>
+        <description>Status: NEW_VERIFIED | Use: caution | Tier B
+First documented (EDT): 2019-07-08 10:15 [batch_nws]
+Reopened (EDT): n/a
+Impact: One lane closed by flooding
+Sources: https://mesonet.agron.iastate.edu/geojson/lsr.php?wfo=LWX&amp;sts=2019-07-08T10:00Z&amp;ets=2019-07-09T06:00Z</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>VA-27</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_FLOOD</value>
+          </Data>
+          <Data name="road_name">
+            <value>Georgetown Pike</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T14:15Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>NEW_VERIFIED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>caution</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>NWS_LSR_2dp</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.21,38.96,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>VA-28 Waples Mill Rd near Oakton Rd</name>
+        <styleUrl>#style_va</styleUrl>
+        <description>Status: NEW_VERIFIED | Use: caution | Tier B
+First documented (EDT): 2019-07-08 10:15 [batch_nws]
+Reopened (EDT): n/a
+Impact: Closed by flooding
+Sources: https://mesonet.agron.iastate.edu/geojson/lsr.php?wfo=LWX&amp;sts=2019-07-08T10:00Z&amp;ets=2019-07-09T06:00Z</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>VA-28</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_FLOOD</value>
+          </Data>
+          <Data name="road_name">
+            <value>Waples Mill Rd</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T14:15Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>NEW_VERIFIED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>caution</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>NWS_LSR_2dp</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.34,38.87,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>VA-29 Browns Mill Rd (Windstone Dr to Rosewood Hill Dr)</name>
+        <styleUrl>#style_va</styleUrl>
+        <description>Status: NEW_VERIFIED | Use: caution | Tier B
+First documented (EDT): 2019-07-08 10:15 [batch_nws]
+Reopened (EDT): n/a
+Impact: Closed by flooding
+Sources: https://mesonet.agron.iastate.edu/geojson/lsr.php?wfo=LWX&amp;sts=2019-07-08T10:00Z&amp;ets=2019-07-09T06:00Z</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>VA-29</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_FLOOD</value>
+          </Data>
+          <Data name="road_name">
+            <value>Browns Mill Rd</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T14:15Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>NEW_VERIFIED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>caution</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>NWS_LSR_2dp</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.29,38.95,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>VA-30 Meadowlark Rd near Brookside Ln</name>
+        <styleUrl>#style_va</styleUrl>
+        <description>Status: NEW_VERIFIED | Use: caution | Tier B
+First documented (EDT): 2019-07-08 10:15 [batch_nws]
+Reopened (EDT): n/a
+Impact: Closed by flooding
+Sources: https://mesonet.agron.iastate.edu/geojson/lsr.php?wfo=LWX&amp;sts=2019-07-08T10:00Z&amp;ets=2019-07-09T06:00Z</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>VA-30</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_FLOOD</value>
+          </Data>
+          <Data name="road_name">
+            <value>Meadowlark Rd</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T14:15Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>NEW_VERIFIED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>caution</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>NWS_LSR_2dp</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.28,38.93,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>VA-31 Route 7 (Leesburg Pike) near Faulkner Dr</name>
+        <styleUrl>#style_va</styleUrl>
+        <description>Status: NEW_VERIFIED | Use: caution | Tier B
+First documented (EDT): 2019-07-08 10:15 [batch_nws]
+Reopened (EDT): n/a
+Impact: Closed by flooding
+Sources: https://mesonet.agron.iastate.edu/geojson/lsr.php?wfo=LWX&amp;sts=2019-07-08T10:00Z&amp;ets=2019-07-09T06:00Z</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>VA-31</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_FLOOD</value>
+          </Data>
+          <Data name="road_name">
+            <value>VA-7 / Leesburg Pike</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T14:15Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>NEW_VERIFIED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>caution</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>NWS_LSR_2dp</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.29,38.97,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>VA-32 Holmes Run Rd near Cedarwood Dr, Lake Barcroft</name>
+        <styleUrl>#style_va</styleUrl>
+        <description>Status: NEW_VERIFIED | Use: caution | Tier B
+First documented (EDT): 2019-07-08 10:15 [batch_nws]
+Reopened (EDT): n/a
+Impact: Closed by flooding
+Sources: https://mesonet.agron.iastate.edu/geojson/lsr.php?wfo=LWX&amp;sts=2019-07-08T10:00Z&amp;ets=2019-07-09T06:00Z</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>VA-32</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_FLOOD</value>
+          </Data>
+          <Data name="road_name">
+            <value>Holmes Run Rd</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T14:15Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>NEW_VERIFIED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>caution</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>NWS_LSR_2dp</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.17,38.86,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Suburban Maryland</name>
+      <Placemark>
+        <name>MD-01 Belfast Rd (Whiterim Ter to Laurel Leaf Dr, Potomac), episode 1: washout</name>
+        <styleUrl>#style_md</styleUrl>
+        <description>Status: CORRECTED | Use: yes | Tier A
+First documented (EDT): 2019-07-08 10:10 [exact_nws]
+Reopened (EDT): 2019-07-08 18:30
+Impact: 65-inch culvert failed; path about 10 ft wide washed out across both lanes; about 40 homes (WTOP/MCFRS) to 70+ families (MCDOT) cut off
+Sources: https://mesonet.agron.iastate.edu/geojson/lsr.php?wfo=LWX&amp;sts=2019-07-08T10:00Z&amp;ets=2019-07-09T06:00Z | https://archive.mymcmedia.org/?p=355846 | https://www.connectionnewspapers.com/news/2019/jul/12/flash-floods-water-rescue-damaged-roads | https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>MD-01</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_DAMAGE_REPAIR</value>
+          </Data>
+          <Data name="road_name">
+            <value>Belfast Rd</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T14:10Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value>2019-07-08T22:30Z</value>
+          </Data>
+          <Data name="verification_status">
+            <value>CORRECTED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>yes</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>A</value>
+          </Data>
+          <Data name="coord_source">
+            <value>NWS_LSR_2dp</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.22,38.99,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>MD-01B Belfast Rd (episode 2: permanent repair closure)</name>
+        <styleUrl>#style_md</styleUrl>
+        <description>Status: NEW_VERIFIED | Use: caution | Tier B
+First documented (EDT): 2019-07-11 10:00 [agency_stated]
+Reopened (EDT): 2019-07-14
+Impact: Permanent culvert/road repair
+Sources: https://www.connectionnewspapers.com/news/2019/jul/12/flash-floods-water-rescue-damaged-roads | https://wtop.com/montgomery-county/2019/07/residents-of-potomac-md-neighborhood-relieved-as-belfast-road-reopens-following-washout/ | https://wtop.com/dc-transit/2019/07/canal-road-reopens-other-flood-damaged-area-roads-to-remain-closed/</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>MD-01B</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_DAMAGE_REPAIR</value>
+          </Data>
+          <Data name="road_name">
+            <value>Belfast Rd</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-11T14:00Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>NEW_VERIFIED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>caution</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>NWS_LSR_2dp</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.22,38.99,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>MD-02 Clara Barton Pkwy (under I-495 / Cabin John)</name>
+        <styleUrl>#style_md</styleUrl>
+        <description>Status: CORRECTED | Use: yes | Tier B
+First documented (EDT): 2019-07-08 09:29 [exact_nws]
+Reopened (EDT): n/a
+Impact: Five vehicles in swift water, occupants removed by boat, some cars swept away (MCFRS); reports of 5 ft of water
+Sources: https://mesonet.agron.iastate.edu/geojson/lsr.php?wfo=LWX&amp;sts=2019-07-08T10:00Z&amp;ets=2019-07-09T06:00Z | https://www.connectionnewspapers.com/news/2019/jul/12/flash-floods-water-rescue-damaged-roads | https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>MD-02</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_FLOOD</value>
+          </Data>
+          <Data name="road_name">
+            <value>Clara Barton Pkwy</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T13:29Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>CORRECTED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>yes</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>original_dataset (NWS LSR 38.97,-77.18, 1.9 km away)</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.1583,38.9728,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>MD-03 I-495 Inner Loop (near MD-355 and American Legion Bridge)</name>
+        <styleUrl>#style_md</styleUrl>
+        <description>Status: PARTIAL | Use: caution | Tier C
+First documented (EDT): n/a [none]
+Reopened (EDT): n/a
+Impact: Jackknifed tractor-trailer (crash) and a tree on a vehicle near the bridge; NWS also notes portions of the Beltway closed by water
+Sources: https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/ | https://www.weather.gov/media/publications/presto/2019jul.pdf</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>MD-03</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_INCIDENT</value>
+          </Data>
+          <Data name="road_name">
+            <value>I-495 Inner Loop</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value />
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>PARTIAL</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>caution</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>C</value>
+          </Data>
+          <Data name="coord_source">
+            <value>original_dataset</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.1182,39.0135,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>MD-04 Bethesda / Potomac streets (Mass Ave and Little Falls Pkwy, Brickyard Rd and Coach St)</name>
+        <styleUrl>#style_md</styleUrl>
+        <description>Status: PARTIAL | Use: caution | Tier C
+First documented (EDT): n/a [none]
+Reopened (EDT): n/a
+Impact: People trapped in cars at Mass Ave and Little Falls Pkwy (NBC4); Little Falls Pkwy closed; vehicles and downed power lines at Brickyard Rd and Coach St
+Sources: https://www.nbcwashington.com/news/local/weather-alert-flash-flood-watch-in-effect-heavy-rain-possible/148729/ | https://www.connectionnewspapers.com/news/2019/jul/12/flash-floods-water-rescue-damaged-roads</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>MD-04</value>
+          </Data>
+          <Data name="record_class">
+            <value>FLOOD_REPORT</value>
+          </Data>
+          <Data name="road_name">
+            <value>Mass Ave / Little Falls Pkwy / Coach St</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value />
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>PARTIAL</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>caution</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>C</value>
+          </Data>
+          <Data name="coord_source">
+            <value>original_dataset</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.1065,38.9675,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>MD-05 MD Route 450 (Defense Hwy, Davidsonville)</name>
+        <styleUrl>#style_md</styleUrl>
+        <description>Status: PARTIAL | Use: caution | Tier C
+First documented (EDT): n/a [none]
+Reopened (EDT): n/a
+Impact: High water over the roadway
+Sources: https://wtop.com/dc-transit/2019/07/dc-area-roads-hit-hard-by-closures-after-flooding | https://patch.com/maryland/crofton/defense-highway-crofton-annapolis-faces-frequent-flooding | https://wtop.com/anne-arundel-county/2019/05/as-climate-changes-a-local-highway-keeps-going-under-high-water</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>MD-05</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_FLOOD</value>
+          </Data>
+          <Data name="road_name">
+            <value>MD-450 / Defense Hwy</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value />
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>PARTIAL</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>caution</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>C</value>
+          </Data>
+          <Data name="coord_source">
+            <value>original_dataset</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-76.6283,38.9228,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>MD-06 Goldsboro Rd, Glen Echo</name>
+        <styleUrl>#style_md</styleUrl>
+        <description>Status: NEW_VERIFIED | Use: yes | Tier B
+First documented (EDT): 2019-07-08 09:09 [exact_nws]
+Reopened (EDT): n/a
+Impact: Closed; multiple vehicles stranded in high water
+Sources: https://mesonet.agron.iastate.edu/geojson/lsr.php?wfo=LWX&amp;sts=2019-07-08T10:00Z&amp;ets=2019-07-09T06:00Z | https://www.connectionnewspapers.com/news/2019/jul/12/flash-floods-water-rescue-damaged-roads</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>MD-06</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_FLOOD</value>
+          </Data>
+          <Data name="road_name">
+            <value>Goldsboro Rd</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T13:09Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>NEW_VERIFIED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>yes</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>NWS_LSR_2dp</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.14,38.97,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>MD-07 Wissioming Rd, Glen Echo</name>
+        <styleUrl>#style_md</styleUrl>
+        <description>Status: NEW_VERIFIED | Use: yes | Tier B
+First documented (EDT): 2019-07-08 14:42 [exact_nws]
+Reopened (EDT): n/a
+Impact: Closed after a partial washout
+Sources: https://mesonet.agron.iastate.edu/geojson/lsr.php?wfo=LWX&amp;sts=2019-07-08T10:00Z&amp;ets=2019-07-09T06:00Z</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>MD-07</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_DAMAGE_REPAIR</value>
+          </Data>
+          <Data name="road_name">
+            <value>Wissioming Rd</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T18:42Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>NEW_VERIFIED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>yes</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>NWS_LSR_2dp</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.13,38.96,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>MD-08 Bradley Blvd near Norwood School</name>
+        <styleUrl>#style_md</styleUrl>
+        <description>Status: NEW_VERIFIED | Use: caution | Tier B
+First documented (EDT): 2019-07-08 11:15 [exact_nws]
+Reopened (EDT): n/a
+Impact: Partially washed out
+Sources: https://mesonet.agron.iastate.edu/geojson/lsr.php?wfo=LWX&amp;sts=2019-07-08T10:00Z&amp;ets=2019-07-09T06:00Z</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>MD-08</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_DAMAGE_REPAIR</value>
+          </Data>
+          <Data name="road_name">
+            <value>Bradley Blvd</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T15:15Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>NEW_VERIFIED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>caution</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>NWS_LSR_2dp</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.18,39.0,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>MD-09 MD-28 at MD-355, Rockville</name>
+        <styleUrl>#style_md</styleUrl>
+        <description>Status: NEW_VERIFIED | Use: yes | Tier B
+First documented (EDT): 2019-07-08 09:25 [exact_nws]
+Reopened (EDT): n/a
+Impact: Closed by high water
+Sources: https://mesonet.agron.iastate.edu/geojson/lsr.php?wfo=LWX&amp;sts=2019-07-08T10:00Z&amp;ets=2019-07-09T06:00Z</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>MD-09</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_FLOOD</value>
+          </Data>
+          <Data name="road_name">
+            <value>MD-28</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T13:25Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>NEW_VERIFIED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>yes</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>NWS_LSR_2dp</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.15,39.08,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>MD-10 Newcut Rd near MD-355 (Frederick Rd), Clarksburg</name>
+        <styleUrl>#style_md</styleUrl>
+        <description>Status: NEW_VERIFIED | Use: yes | Tier B
+First documented (EDT): 2019-07-08 09:25 [exact_nws]
+Reopened (EDT): n/a
+Impact: Washed out; MCFRS reported road closed
+Sources: https://mesonet.agron.iastate.edu/geojson/lsr.php?wfo=LWX&amp;sts=2019-07-08T10:00Z&amp;ets=2019-07-09T06:00Z | https://www.connectionnewspapers.com/news/2019/jul/12/flash-floods-water-rescue-damaged-roads</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>MD-10</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_DAMAGE_REPAIR</value>
+          </Data>
+          <Data name="road_name">
+            <value>Newcut Rd</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T13:25Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>NEW_VERIFIED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>yes</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>NWS_LSR_2dp</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.26,39.22,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>MD-11 Riffle Ford Rd (MD-28 to MD-118), Darnestown</name>
+        <styleUrl>#style_md</styleUrl>
+        <description>Status: NEW_VERIFIED | Use: yes | Tier B
+First documented (EDT): 2019-07-08 13:29 [exact_nws]
+Reopened (EDT): n/a
+Impact: Closed by flooding
+Sources: https://mesonet.agron.iastate.edu/geojson/lsr.php?wfo=LWX&amp;sts=2019-07-08T10:00Z&amp;ets=2019-07-09T06:00Z | https://wtop.com/dc-transit/2019/07/dc-area-roads-hit-hard-by-closures-after-flooding</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>MD-11</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_FLOOD</value>
+          </Data>
+          <Data name="road_name">
+            <value>Riffle Ford Rd</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T17:29Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>NEW_VERIFIED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>yes</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>NWS_LSR_2dp</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.27,39.13,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>MD-12 Falling Creek Rd, Gaithersburg</name>
+        <styleUrl>#style_md</styleUrl>
+        <description>Status: NEW_VERIFIED | Use: yes | Tier B
+First documented (EDT): 2019-07-08 13:18 [exact_nws]
+Reopened (EDT): n/a
+Impact: Partial washout; closed until further notice
+Sources: https://mesonet.agron.iastate.edu/geojson/lsr.php?wfo=LWX&amp;sts=2019-07-08T10:00Z&amp;ets=2019-07-09T06:00Z</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>MD-12</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_DAMAGE_REPAIR</value>
+          </Data>
+          <Data name="road_name">
+            <value>Falling Creek Rd</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T17:18Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>NEW_VERIFIED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>yes</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>NWS_LSR_2dp</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.22,39.14,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>MD-13 Barnesville Rd (with W Old Baltimore Rd)</name>
+        <styleUrl>#style_md</styleUrl>
+        <description>Status: NEW_VERIFIED | Use: caution | Tier B
+First documented (EDT): 2019-07-08 13:38 [exact_nws]
+Reopened (EDT): n/a
+Impact: Closed; stream flowing across the roadway
+Sources: https://mesonet.agron.iastate.edu/geojson/lsr.php?wfo=LWX&amp;sts=2019-07-08T10:00Z&amp;ets=2019-07-09T06:00Z | https://www.connectionnewspapers.com/news/2019/jul/12/flash-floods-water-rescue-damaged-roads</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>MD-13</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_FLOOD</value>
+          </Data>
+          <Data name="road_name">
+            <value>Barnesville Rd</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T17:38Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>NEW_VERIFIED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>caution</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>NWS_LSR_2dp</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.34,39.21,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>MD-14 Park Valley Rd at Sligo Creek, Takoma Park</name>
+        <styleUrl>#style_md</styleUrl>
+        <description>Status: NEW_VERIFIED | Use: yes | Tier B
+First documented (EDT): 2019-07-08 13:23 [exact_nws]
+Reopened (EDT): n/a
+Impact: Closed by flooding
+Sources: https://mesonet.agron.iastate.edu/geojson/lsr.php?wfo=LWX&amp;sts=2019-07-08T10:00Z&amp;ets=2019-07-09T06:00Z</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>MD-14</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_FLOOD</value>
+          </Data>
+          <Data name="road_name">
+            <value>Park Valley Rd</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T17:23Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>NEW_VERIFIED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>yes</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>NWS_LSR_2dp</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.01,38.99,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>MD-15 Gue Rd, Friendship</name>
+        <styleUrl>#style_md</styleUrl>
+        <description>Status: NEW_VERIFIED | Use: caution | Tier B
+First documented (EDT): 2019-07-08 13:34 [exact_nws]
+Reopened (EDT): n/a
+Impact: Closed by flooding
+Sources: https://mesonet.agron.iastate.edu/geojson/lsr.php?wfo=LWX&amp;sts=2019-07-08T10:00Z&amp;ets=2019-07-09T06:00Z</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>MD-15</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_FLOOD</value>
+          </Data>
+          <Data name="road_name">
+            <value>Gue Rd</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T17:34Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>NEW_VERIFIED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>caution</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>NWS_LSR_2dp</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.18,39.3,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>MD-16 Brighton Dam Rd, Olney</name>
+        <styleUrl>#style_md</styleUrl>
+        <description>Status: NEW_VERIFIED | Use: caution | Tier B
+First documented (EDT): 2019-07-08 10:39 [exact_nws]
+Reopened (EDT): n/a
+Impact: 2 to 3 ft of water over parts of the road
+Sources: https://mesonet.agron.iastate.edu/geojson/lsr.php?wfo=LWX&amp;sts=2019-07-08T10:00Z&amp;ets=2019-07-09T06:00Z</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>MD-16</value>
+          </Data>
+          <Data name="record_class">
+            <value>FLOOD_REPORT</value>
+          </Data>
+          <Data name="road_name">
+            <value>Brighton Dam Rd</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T14:39Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>NEW_VERIFIED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>caution</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>NWS_LSR_2dp</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.05,39.18,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>MD-17 Gallahan Rd (12900 block), Upper Marlboro</name>
+        <styleUrl>#style_md</styleUrl>
+        <description>Status: NEW_VERIFIED | Use: yes | Tier B
+First documented (EDT): 2019-07-08 11:45 [exact_nws]
+Reopened (EDT): n/a
+Impact: Closed by flooding
+Sources: https://mesonet.agron.iastate.edu/geojson/lsr.php?wfo=LWX&amp;sts=2019-07-08T10:00Z&amp;ets=2019-07-09T06:00Z</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>MD-17</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_FLOOD</value>
+          </Data>
+          <Data name="road_name">
+            <value>Gallahan Rd</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value>2019-07-08T15:45Z</value>
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>NEW_VERIFIED</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>yes</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>B</value>
+          </Data>
+          <Data name="coord_source">
+            <value>NWS_LSR_2dp</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-76.76,38.82,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>MD-18 Water St (MD-4 to Maine St), Upper Marlboro</name>
+        <styleUrl>#style_md</styleUrl>
+        <description>Status: NEW_PARTIAL | Use: caution | Tier C
+First documented (EDT): n/a [none]
+Reopened (EDT): n/a
+Impact: Bridge fully flooded (NWS LSR)
+Sources: https://wtop.com/dc-transit/2019/07/dc-area-roads-hit-hard-by-closures-after-flooding | https://mesonet.agron.iastate.edu/geojson/lsr.php?wfo=LWX&amp;sts=2019-07-08T10:00Z&amp;ets=2019-07-09T06:00Z</description>
+        <ExtendedData>
+          <Data name="record_id">
+            <value>MD-18</value>
+          </Data>
+          <Data name="record_class">
+            <value>CLOSURE_FLOOD</value>
+          </Data>
+          <Data name="road_name">
+            <value>Water St</value>
+          </Data>
+          <Data name="first_documented_utc">
+            <value />
+          </Data>
+          <Data name="reopened_utc">
+            <value />
+          </Data>
+          <Data name="verification_status">
+            <value>NEW_PARTIAL</value>
+          </Data>
+          <Data name="use_in_validation">
+            <value>caution</value>
+          </Data>
+          <Data name="validation_tier">
+            <value>C</value>
+          </Data>
+          <Data name="coord_source">
+            <value>NWS_LSR_2dp (Water Street bridge flooded report; its timestamp was not reliably extracted)</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-76.75,38.81,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

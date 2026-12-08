@@ -1,0 +1,22 @@
+[
+  {
+    "purpose": "Preexisting incident review workbook",
+    "source": "C:\\Users\\akothaw\\OneDrive - George Mason University - O365 Production\\Research\\MWCOG\\OneDrive_1_9-9-2026\\Road Closure Analysis\\Step0_RITISreview\\RITIS_SampleFloodEvents.xlsx",
+    "finding": "69 incident rows on sheet 2; separate NOAA records and precipitation sheets. No completed per-incident confirmation field identified."
+  },
+  {
+    "purpose": "Preexisting briefing slides",
+    "source": "C:\\Users\\akothaw\\OneDrive - George Mason University - O365 Production\\Research\\MWCOG\\OneDrive_1_9-9-2026\\Road Closure Analysis\\Step0_RITISreview\\PasteventsForValidation_2019.pdf",
+    "finding": "44-page briefing; page 20 contains July 8, 2019 example. No completed incident-by-incident validation checklist identified."
+  },
+  {
+    "purpose": "Modeling methodology",
+    "source": "C:\\Users\\akothaw\\OneDrive - George Mason University - O365 Production\\Research\\MWCOG\\OneDrive_1_9-9-2026\\Inland Flooding TDM\\TPB Inland Flooding TDM Analysis_Methodology Memo_04.14.2026 (1).docx",
+    "finding": "Future 2050 depth-based assumptions, not observed July 2019 closure validation. Text says Day 2 threshold 3.3 feet but table prints 3.3 inches; resolve before reusing."
+  },
+  {
+    "purpose": "Backup identity",
+    "source": "C:\\Users\\akothaw\\OneDrive - George Mason University - O365 Production\\BACKUPS\\rclosures (1).zip",
+    "finding": "All 12 files under projectdata/july82019 were byte-identical to the local rclosures/projectdata/july82019 copy on 2026-11-24."
+  }
+]

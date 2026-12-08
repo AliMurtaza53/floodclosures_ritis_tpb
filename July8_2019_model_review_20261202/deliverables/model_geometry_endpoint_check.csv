@@ -1,0 +1,575 @@
+case_id,model_link_id,match_category,node_endpoint_offset_m
+DOT_002,78474,Strong candidate: route/street and direction,0.0
+DOT_002,78472,Strong candidate: route/street and direction,0.0
+DOT_002,66521,Unresolved: spatial candidate only,0.0
+DOT_002,78475,Rejected: opposite direction,0.0
+DOT_002,78473,Rejected: opposite direction,0.0
+DOT_002,78478,Unresolved: spatial candidate only,0.0
+DOT_002,78481,Unresolved: spatial candidate only,0.0
+DOT_002,36321,Rejected: opposite direction,0.0
+DOT_002,5044,Unresolved: spatial candidate only,0.0
+DOT_002,41223,Unresolved: spatial candidate only,0.0
+DOT_002,78479,Rejected: opposite direction,0.0
+DOT_002,78480,Rejected: opposite direction,0.0
+DOT_003,61531,Strong candidate: route/street and direction,0.0
+DOT_003,61532,Strong candidate: route/street and direction,0.0
+DOT_003,4574,Unresolved: spatial candidate only,0.0
+DOT_003,68621,Unresolved: spatial candidate only,0.0
+DOT_003,8965,Unresolved: spatial candidate only,0.0
+DOT_003,8967,Unresolved: spatial candidate only,0.0
+DOT_005,37115,Provisional: route/street; direction or offset unresolved,0.0
+DOT_005,65976,Provisional: route/street; direction or offset unresolved,0.0
+DOT_005,66136,Provisional: route/street; direction or offset unresolved,0.0
+DOT_005,17645,Provisional: route/street; direction or offset unresolved,0.0
+DOT_005,67959,Provisional: route/street; direction or offset unresolved,0.0
+DOT_005,57837,Provisional: route/street; direction or offset unresolved,0.0
+DOT_005,65708,Provisional: route/street; direction or offset unresolved,0.0
+DOT_005,66137,Provisional: route/street; direction or offset unresolved,0.0
+DOT_005,84420,Unresolved: spatial candidate only,0.0
+DOT_005,84341,Unresolved: spatial candidate only,0.0
+DOT_005,80827,Unresolved: spatial candidate only,4.3655745685100555e-09
+DOT_005,80826,Unresolved: spatial candidate only,4.577728160897214e-09
+DOT_006,9570,Strong candidate: route/street and direction,0.0
+DOT_006,43226,Strong candidate: route/street and direction,0.0
+DOT_006,52837,Rejected: opposite direction,0.0
+DOT_006,70372,Rejected: opposite direction,0.0
+DOT_006,7869,Unresolved: spatial candidate only,0.0
+DOT_006,962,Unresolved: route number or concurrency,0.0
+DOT_006,70096,Rejected: opposite direction,0.0
+DOT_006,70093,Unresolved: route number or concurrency,0.0
+DOT_006,16043,Unresolved: route number or concurrency,0.0
+DOT_006,72181,Unresolved: route number or concurrency,0.0
+DOT_006,42865,Unresolved: route number or concurrency,0.0
+DOT_006,57641,Unresolved: route number or concurrency,0.0
+DOT_007,84386,Strong candidate: route/street and direction,0.0
+DOT_007,80764,Strong candidate: route/street and direction,0.0
+DOT_007,80765,Rejected: opposite direction,0.0
+DOT_007,84387,Rejected: opposite direction,0.0
+DOT_007,84384,Unresolved: spatial candidate only,0.0
+DOT_007,80715,Unresolved: spatial candidate only,0.0
+DOT_007,84388,Unresolved: spatial candidate only,0.0
+DOT_007,80766,Unresolved: spatial candidate only,0.0
+DOT_007,80763,Rejected: opposite direction,0.0
+DOT_007,84385,Rejected: opposite direction,0.0
+DOT_007,80768,Unresolved: spatial candidate only,0.0
+DOT_007,84390,Unresolved: spatial candidate only,0.0
+DOT_008,7683,Strong candidate: route/street and direction,0.0
+DOT_008,42606,Strong candidate: route/street and direction,0.0
+DOT_008,66021,Strong candidate: route/street and direction,0.0
+DOT_008,85630,Strong candidate: route/street and direction,3.200637558714337e-05
+DOT_008,40494,Strong candidate: route/street and direction,0.0
+DOT_008,66414,Unresolved: spatial candidate only,0.0
+DOT_008,16291,Rejected: opposite direction,0.0
+DOT_008,41687,Rejected: opposite direction,0.0
+DOT_008,57496,Rejected: opposite direction,0.0
+DOT_008,85629,Rejected: opposite direction,3.7083504876986256e-06
+DOT_008,33236,Rejected: opposite direction,0.0
+DOT_008,2735,Unresolved: spatial candidate only,0.0
+DOT_009,8163,Strong candidate: route/street and direction,0.0
+DOT_009,5043,Rejected: opposite direction,0.0
+DOT_009,6301,Unresolved: spatial candidate only,0.0
+DOT_009,21858,Unresolved: spatial candidate only,0.0
+DOT_009,57699,Unresolved: spatial candidate only,0.0
+DOT_009,48738,Unresolved: route number or concurrency,0.0
+DOT_009,6302,Rejected: opposite direction,0.0
+DOT_009,8157,Unresolved: route number or concurrency,0.0
+DOT_009,4654,Unresolved: route number or concurrency,0.0
+DOT_009,5066,Unresolved: route number or concurrency,0.0
+DOT_009,71009,Unresolved: route number or concurrency,0.0
+DOT_009,34130,Unresolved: route number or concurrency,0.0
+DOT_010,80877,Strong candidate: route/street and direction,0.0
+DOT_010,47487,Strong candidate: route/street and direction,0.0
+DOT_010,53198,Strong candidate: route/street and direction,0.0
+DOT_010,7345,Provisional: route/street; direction or offset unresolved,0.0
+DOT_010,70462,Provisional: route/street; direction or offset unresolved,0.0
+DOT_010,80878,Unresolved: spatial candidate only,0.0
+DOT_010,1734,Unresolved: spatial candidate only,0.0
+DOT_010,8917,Unresolved: spatial candidate only,0.0
+DOT_010,65979,Unresolved: spatial candidate only,0.0
+DOT_010,65983,Unresolved: spatial candidate only,0.0
+DOT_010,67963,Unresolved: route number or concurrency,0.0
+DOT_010,65980,Unresolved: route number or concurrency,0.0
+DOT_011,62388,Unresolved: spatial candidate only,0.0
+DOT_011,64191,Unresolved: spatial candidate only,0.0
+DOT_011,62387,Unresolved: spatial candidate only,0.0
+DOT_011,72399,Unresolved: spatial candidate only,0.0
+DOT_011,1036,Unresolved: spatial candidate only,0.0
+DOT_011,33207,Rejected: opposite direction,0.0
+DOT_012,18562,Provisional: route/street; direction or offset unresolved,0.0
+DOT_012,55670,Provisional: route/street; direction or offset unresolved,0.0
+DOT_012,46238,Provisional: reference-name; direction or offset unresolved,0.0
+DOT_012,46240,Provisional: reference-name; direction or offset unresolved,0.0
+DOT_012,62338,Provisional: reference-name; direction or offset unresolved,0.0
+DOT_012,62340,Provisional: reference-name; direction or offset unresolved,0.0
+DOT_012,62339,Unresolved: spatial candidate only,0.0
+DOT_012,62341,Unresolved: spatial candidate only,0.0
+DOT_013,30089,Strong candidate: route/street and direction,0.0
+DOT_013,38888,Strong candidate: route/street and direction,0.0
+DOT_013,53337,Provisional: route/street; direction or offset unresolved,0.0
+DOT_013,51887,Unresolved: spatial candidate only,0.0
+DOT_013,43274,Rejected: opposite direction,0.0
+DOT_013,58572,Rejected: opposite direction,0.0
+DOT_013,55030,Unresolved: spatial candidate only,0.0
+DOT_013,26601,Unresolved: spatial candidate only,0.0
+DOT_013,37870,Rejected: opposite direction,0.0
+DOT_013,27168,Rejected: opposite direction,0.0
+DOT_013,85718,Review: ramp versus reported road,0.0
+DOT_013,60658,Unresolved: route number or concurrency,0.0
+DOT_014,60376,Strong candidate: route/street and direction,0.0
+DOT_014,29322,Strong candidate: route/street and direction,0.0
+DOT_014,29320,Strong candidate: route/street and direction,0.0
+DOT_014,60375,Provisional: route/street; direction or offset unresolved,0.0
+DOT_014,64453,Provisional: route/street; direction or offset unresolved,0.0
+DOT_014,29321,Rejected: opposite direction,0.0
+DOT_014,70296,Rejected: opposite direction,0.0
+DOT_014,65673,Unresolved: spatial candidate only,0.0
+DOT_014,60923,Rejected: opposite direction,0.0
+DOT_014,29323,Unresolved: spatial candidate only,0.0
+DOT_014,17655,Unresolved: spatial candidate only,0.0
+DOT_014,64777,Unresolved: spatial candidate only,0.0
+DOT_015,9821,Strong candidate: route/street and direction,0.0
+DOT_015,34827,Provisional: route/street; direction or offset unresolved,0.0
+DOT_015,48605,Provisional: route/street; direction or offset unresolved,0.0
+DOT_015,9822,Provisional: route/street; direction or offset unresolved,0.0
+DOT_015,25955,Rejected: opposite direction,0.0
+DOT_015,77326,Unresolved: spatial candidate only,0.0
+DOT_015,77328,Unresolved: spatial candidate only,0.0
+DOT_015,62484,Rejected: opposite direction,0.0
+DOT_015,34830,Unresolved: spatial candidate only,0.0
+DOT_015,47458,Unresolved: spatial candidate only,0.0
+DOT_015,77283,Unresolved: spatial candidate only,0.0
+DOT_015,77285,Unresolved: spatial candidate only,0.0
+DOT_016,26043,Unresolved: spatial candidate only,0.0
+DOT_016,4303,Unresolved: route number or concurrency,0.0
+DOT_016,65042,Unresolved: route number or concurrency,0.0
+DOT_016,9342,Unresolved: route number or concurrency,0.0
+DOT_016,57404,Unresolved: route number or concurrency,0.0
+DOT_016,71005,Rejected: opposite direction,0.0
+DOT_016,5065,Unresolved: route number or concurrency,0.0
+DOT_016,5390,Unresolved: route number or concurrency,0.0
+DOT_016,5391,Unresolved: route number or concurrency,0.0
+DOT_016,8159,Unresolved: route number or concurrency,0.0
+DOT_016,5063,Unresolved: spatial candidate only,0.0
+DOT_016,51410,Rejected: opposite direction,0.0
+DOT_017,28090,Strong candidate: route/street and direction,0.0
+DOT_017,16838,Rejected: opposite direction,0.0
+DOT_017,61886,Unresolved: spatial candidate only,0.0
+DOT_017,32621,Unresolved: spatial candidate only,0.0
+DOT_017,17438,Rejected: opposite direction,0.0
+DOT_017,42504,Unresolved: spatial candidate only,0.0
+DOT_017,38054,Unresolved: spatial candidate only,0.0
+DOT_017,32620,Unresolved: route number or concurrency,0.0
+DOT_017,32618,Unresolved: spatial candidate only,0.0
+DOT_017,44500,Unresolved: spatial candidate only,0.0
+DOT_017,21564,Rejected: opposite direction,0.0
+DOT_017,12472,Unresolved: route number or concurrency,0.0
+DOT_018,17352,Strong candidate: route/street and direction,0.0
+DOT_018,8047,Strong candidate: route/street and direction,0.0
+DOT_018,17351,Provisional: route/street; direction or offset unresolved,0.0
+DOT_018,6708,Rejected: opposite direction,0.0
+DOT_018,8049,Rejected: opposite direction,0.0
+DOT_018,8048,Unresolved: spatial candidate only,0.0
+DOT_018,8345,Unresolved: spatial candidate only,0.0
+DOT_018,32933,Unresolved: spatial candidate only,0.0
+DOT_018,55625,Rejected: opposite direction,0.0
+DOT_018,8050,Rejected: opposite direction,0.0
+DOT_018,8346,Rejected: opposite direction,0.0
+DOT_018,55938,Rejected: opposite direction,0.0
+DOT_019,69861,Unresolved: spatial candidate only,0.0
+DOT_019,69592,Unresolved: spatial candidate only,0.0
+DOT_019,69594,Unresolved: spatial candidate only,0.0
+DOT_019,69860,Rejected: opposite direction,0.0
+DOT_019,9132,Unresolved: spatial candidate only,0.0
+DOT_019,30941,Unresolved: spatial candidate only,0.0
+DOT_019,51892,Unresolved: spatial candidate only,0.0
+DOT_019,69862,Unresolved: spatial candidate only,0.0
+DOT_019,38572,Rejected: opposite direction,0.0
+DOT_019,33816,Rejected: opposite direction,0.0
+DOT_021,6295,Provisional: reference-name and direction,0.0
+DOT_021,57408,Provisional: reference-name; direction or offset unresolved,0.0
+DOT_021,6293,Rejected: opposite direction,0.0
+DOT_021,16757,Unresolved: spatial candidate only,0.0
+DOT_021,56845,Unresolved: spatial candidate only,0.0
+DOT_021,13499,Rejected: opposite direction,0.0
+DOT_021,4308,Unresolved: spatial candidate only,0.0
+DOT_021,4310,Rejected: opposite direction,0.0
+DOT_022,6293,Provisional: reference-name and direction,0.0
+DOT_022,13499,Provisional: reference-name; direction or offset unresolved,0.0
+DOT_022,6295,Rejected: opposite direction,0.0
+DOT_022,16757,Unresolved: spatial candidate only,0.0
+DOT_022,56845,Unresolved: spatial candidate only,0.0
+DOT_022,57408,Rejected: opposite direction,0.0
+DOT_022,4310,Unresolved: spatial candidate only,0.0
+DOT_022,4308,Rejected: opposite direction,0.0
+DOT_023,69860,Unresolved: spatial candidate only,0.0
+DOT_023,69592,Unresolved: spatial candidate only,0.0
+DOT_023,69594,Unresolved: spatial candidate only,0.0
+DOT_023,69861,Rejected: opposite direction,0.0
+DOT_023,9132,Unresolved: spatial candidate only,0.0
+DOT_023,30941,Unresolved: spatial candidate only,0.0
+DOT_023,38572,Unresolved: spatial candidate only,0.0
+DOT_023,33816,Unresolved: spatial candidate only,0.0
+DOT_023,51892,Rejected: opposite direction,0.0
+DOT_023,69862,Rejected: opposite direction,0.0
+DOT_024,72653,Unresolved: route number or concurrency,0.0
+DOT_024,41906,Unresolved: route number or concurrency,0.0
+DOT_025,24383,Strong candidate: route/street and direction,0.0
+DOT_025,21015,Strong candidate: route/street and direction,0.0
+DOT_025,70324,Rejected: opposite direction,0.0
+DOT_025,19358,Rejected: opposite direction,0.0
+DOT_025,53364,Unresolved: spatial candidate only,0.0
+DOT_025,22781,Unresolved: spatial candidate only,0.0
+DOT_025,2436,Unresolved: spatial candidate only,0.0
+DOT_025,7660,Rejected: opposite direction,0.0
+DOT_025,22780,Rejected: opposite direction,0.0
+DOT_025,31085,Unresolved: spatial candidate only,0.0
+DOT_025,51795,Unresolved: spatial candidate only,0.0
+DOT_025,56990,Rejected: opposite direction,0.0
+DOT_026,70324,Strong candidate: route/street and direction,0.0
+DOT_026,19358,Strong candidate: route/street and direction,0.0
+DOT_026,24383,Rejected: opposite direction,0.0
+DOT_026,21015,Rejected: opposite direction,0.0
+DOT_026,7660,Unresolved: spatial candidate only,0.0
+DOT_026,22780,Unresolved: spatial candidate only,0.0
+DOT_026,56990,Unresolved: spatial candidate only,0.0
+DOT_026,53364,Rejected: opposite direction,0.0
+DOT_026,22781,Rejected: opposite direction,0.0
+DOT_026,57255,Unresolved: spatial candidate only,0.0
+DOT_026,35910,Unresolved: spatial candidate only,0.0
+DOT_026,2436,Rejected: opposite direction,0.0
+DOT_027,40338,Unresolved: spatial candidate only,0.0
+DOT_027,60253,Unresolved: spatial candidate only,0.0
+DOT_027,39998,Unresolved: spatial candidate only,0.0
+DOT_027,75750,Unresolved: spatial candidate only,0.0
+DOT_027,75752,Unresolved: spatial candidate only,0.0
+DOT_027,43435,Unresolved: spatial candidate only,0.0
+DOT_027,56227,Unresolved: spatial candidate only,0.0
+DOT_027,21073,Rejected: opposite direction,0.0
+DOT_027,49732,Unresolved: route number or concurrency,0.0
+DOT_027,10728,Unresolved: route number or concurrency,0.0
+DOT_027,41901,Unresolved: route number or concurrency,0.0
+DOT_027,10729,Unresolved: route number or concurrency,0.0
+DOT_028,40338,Unresolved: spatial candidate only,0.0
+DOT_028,60253,Unresolved: spatial candidate only,0.0
+DOT_028,21073,Unresolved: spatial candidate only,0.0
+DOT_028,75750,Unresolved: spatial candidate only,0.0
+DOT_028,75752,Unresolved: spatial candidate only,0.0
+DOT_028,43435,Unresolved: spatial candidate only,0.0
+DOT_028,56227,Unresolved: spatial candidate only,0.0
+DOT_028,39998,Rejected: opposite direction,0.0
+DOT_028,41901,Unresolved: route number or concurrency,0.0
+DOT_028,10729,Unresolved: route number or concurrency,0.0
+DOT_028,49732,Unresolved: route number or concurrency,0.0
+DOT_028,10728,Unresolved: route number or concurrency,0.0
+DOT_029,66686,Unresolved: spatial candidate only,0.0
+DOT_029,31269,Unresolved: spatial candidate only,0.0
+DOT_029,17463,Rejected: opposite direction,0.0
+DOT_029,17252,Rejected: opposite direction,0.0
+DOT_030,17463,Unresolved: spatial candidate only,0.0
+DOT_030,17252,Unresolved: spatial candidate only,0.0
+DOT_030,66686,Rejected: opposite direction,0.0
+DOT_030,31269,Rejected: opposite direction,0.0
+DOT_031,41007,Unresolved: spatial candidate only,0.0
+DOT_031,72381,Unresolved: spatial candidate only,0.0
+DOT_032,41007,Unresolved: spatial candidate only,0.0
+DOT_032,72381,Unresolved: spatial candidate only,0.0
+DOT_033,5056,Unresolved: spatial candidate only,0.0
+DOT_033,40878,Unresolved: spatial candidate only,0.0
+DOT_033,7858,Unresolved: spatial candidate only,0.0
+DOT_033,33817,Unresolved: spatial candidate only,0.0
+DOT_033,69870,Unresolved: spatial candidate only,0.0
+DOT_033,69871,Unresolved: spatial candidate only,0.0
+DOT_034,5056,Unresolved: spatial candidate only,0.0
+DOT_034,40878,Unresolved: spatial candidate only,0.0
+DOT_034,7858,Unresolved: spatial candidate only,0.0
+DOT_034,33817,Unresolved: spatial candidate only,0.0
+DOT_034,69870,Unresolved: spatial candidate only,0.0
+DOT_034,69871,Unresolved: spatial candidate only,0.0
+DOT_035,65777,Provisional: reference-name and direction,0.0
+DOT_035,65778,Provisional: reference-name and direction,0.0
+DOT_035,50718,Unresolved: spatial candidate only,0.0
+DOT_035,7854,Rejected: opposite direction,0.0
+DOT_035,65776,Rejected: opposite direction,0.0
+DOT_035,66050,Rejected: opposite direction,0.0
+DOT_036,7854,Provisional: reference-name and direction,0.0
+DOT_036,65776,Provisional: reference-name and direction,0.0
+DOT_036,66050,Unresolved: spatial candidate only,0.0
+DOT_036,65777,Rejected: opposite direction,0.0
+DOT_036,65778,Rejected: opposite direction,0.0
+DOT_036,50718,Rejected: opposite direction,0.0
+DOT_037,22130,Provisional: reference-name and direction,0.0
+DOT_037,12512,Provisional: reference-name; direction or offset unresolved,0.0
+DOT_037,52490,Provisional: reference-name; direction or offset unresolved,0.0
+DOT_037,44424,Rejected: opposite direction,0.0
+DOT_037,22127,Unresolved: spatial candidate only,0.0
+DOT_037,22129,Rejected: opposite direction,0.0
+DOT_038,44424,Provisional: reference-name and direction,0.0
+DOT_038,12512,Provisional: reference-name; direction or offset unresolved,0.0
+DOT_038,52490,Provisional: reference-name; direction or offset unresolved,0.0
+DOT_038,22130,Rejected: opposite direction,0.0
+DOT_038,22129,Unresolved: spatial candidate only,0.0
+DOT_038,22127,Rejected: opposite direction,0.0
+DOT_039,21256,Unresolved: spatial candidate only,0.0
+DOT_039,21258,Unresolved: spatial candidate only,0.0
+DOT_039,52127,Unresolved: spatial candidate only,0.0
+DOT_039,6323,Unresolved: spatial candidate only,0.0
+DOT_039,20962,Unresolved: spatial candidate only,0.0
+DOT_039,21257,Rejected: opposite direction,0.0
+DOT_039,21265,Unresolved: route number or concurrency,0.0
+DOT_039,21689,Unresolved: route number or concurrency,0.0
+DOT_039,34760,Unresolved: route number or concurrency,0.0
+DOT_039,21264,Unresolved: route number or concurrency,0.0
+DOT_039,52132,Unresolved: route number or concurrency,0.0
+DOT_039,52129,Unresolved: route number or concurrency,0.0
+DOT_040,21257,Unresolved: spatial candidate only,0.0
+DOT_040,21258,Unresolved: spatial candidate only,0.0
+DOT_040,52127,Unresolved: spatial candidate only,0.0
+DOT_040,6323,Unresolved: spatial candidate only,0.0
+DOT_040,20962,Unresolved: spatial candidate only,0.0
+DOT_040,21256,Rejected: opposite direction,0.0
+DOT_040,34760,Unresolved: route number or concurrency,0.0
+DOT_040,52132,Unresolved: route number or concurrency,0.0
+DOT_040,21265,Unresolved: route number or concurrency,0.0
+DOT_040,52129,Unresolved: route number or concurrency,0.0
+DOT_040,21689,Unresolved: route number or concurrency,0.0
+DOT_040,21264,Unresolved: route number or concurrency,0.0
+DOT_042,24588,Unresolved: spatial candidate only,0.0
+DOT_042,38991,Unresolved: spatial candidate only,0.0
+DOT_042,38990,Unresolved: spatial candidate only,0.0
+DOT_042,38992,Unresolved: spatial candidate only,0.0
+DOT_042,69337,Unresolved: spatial candidate only,0.0
+DOT_042,29803,Unresolved: spatial candidate only,0.0
+DOT_042,50538,Unresolved: spatial candidate only,0.0
+DOT_042,39014,Rejected: opposite direction,0.0
+DOT_043,24588,Unresolved: spatial candidate only,0.0
+DOT_043,38991,Unresolved: spatial candidate only,0.0
+DOT_043,38990,Unresolved: spatial candidate only,0.0
+DOT_043,38992,Unresolved: spatial candidate only,0.0
+DOT_043,39014,Unresolved: spatial candidate only,0.0
+DOT_043,29803,Unresolved: spatial candidate only,0.0
+DOT_043,50538,Unresolved: spatial candidate only,0.0
+DOT_043,69337,Rejected: opposite direction,0.0
+DOT_046,16000,Strong candidate: route/street and direction,0.0
+DOT_046,49862,Rejected: opposite direction,0.0
+DOT_046,62554,Unresolved: spatial candidate only,0.0
+DOT_046,64569,Unresolved: spatial candidate only,0.0
+DOT_046,62553,Review: ramp versus reported road,0.0
+DOT_046,12708,Unresolved: spatial candidate only,0.0
+DOT_046,8947,Rejected: opposite direction,0.0
+DOT_046,16002,Review: ramp versus reported road,0.0
+DOT_046,19913,Rejected: opposite direction,0.0
+DOT_046,25424,Unresolved: spatial candidate only,0.0
+DOT_046,12709,Rejected: opposite direction,0.0
+DOT_046,50082,Rejected: opposite direction,0.0
+DOT_047,60164,Unresolved: spatial candidate only,0.0
+DOT_047,64911,Unresolved: spatial candidate only,0.0
+DOT_047,52336,Unresolved: spatial candidate only,0.0
+DOT_047,60165,Rejected: opposite direction,0.0
+DOT_047,64913,Rejected: opposite direction,0.0
+DOT_047,52338,Rejected: opposite direction,0.0
+DOT_047,17453,Unresolved: route number or concurrency,0.0
+DOT_047,63424,Unresolved: route number or concurrency,0.0
+DOT_048,66316,Unresolved: spatial candidate only,0.0
+DOT_048,69089,Unresolved: spatial candidate only,0.0
+DOT_048,70541,Unresolved: spatial candidate only,0.0
+DOT_048,13752,Unresolved: spatial candidate only,0.0
+DOT_048,11741,Unresolved: spatial candidate only,0.0
+DOT_048,48609,Unresolved: spatial candidate only,0.0
+DOT_048,41597,Rejected: opposite direction,0.0
+DOT_048,66317,Rejected: opposite direction,0.0
+DOT_048,15235,Unresolved: route number or concurrency,0.0
+DOT_048,78950,Unresolved: route number or concurrency,0.0
+DOT_048,71845,Rejected: opposite direction,0.0
+DOT_048,39864,Rejected: opposite direction,0.0
+DOT_049,1388,Unresolved: route number or concurrency,0.0
+DOT_049,11621,Unresolved: route number or concurrency,0.0
+DOT_049,15964,Unresolved: route number or concurrency,0.0
+DOT_049,16526,Review: ramp versus reported road,0.0
+DOT_049,16807,Review: ramp versus reported road,0.0
+DOT_049,39445,Review: ramp versus reported road,0.0
+DOT_049,42170,Unresolved: route number or concurrency,0.0
+DOT_049,63764,Unresolved: spatial candidate only,0.0
+DOT_049,19558,Unresolved: route number or concurrency,0.0
+DOT_049,56449,Unresolved: route number or concurrency,0.0
+DOT_049,28998,Unresolved: route number or concurrency,0.0
+DOT_049,56167,Unresolved: route number or concurrency,0.0
+DOT_050,26552,Provisional: route/street; direction or offset unresolved,0.0
+DOT_050,53936,Provisional: route/street; direction or offset unresolved,0.0
+DOT_050,54250,Provisional: route/street; direction or offset unresolved,0.0
+DOT_050,54278,Provisional: route/street; direction or offset unresolved,0.0
+DOT_050,37256,Unresolved: route number or concurrency,0.0
+DOT_050,3340,Unresolved: route number or concurrency,0.0
+DOT_050,873,Unresolved: route number or concurrency,0.0
+DOT_050,36581,Unresolved: route number or concurrency,0.0
+DOT_050,37257,Unresolved: route number or concurrency,0.0
+DOT_050,7255,Unresolved: route number or concurrency,0.0
+DOT_050,57539,Unresolved: route number or concurrency,0.0
+DOT_050,52924,Unresolved: route number or concurrency,0.0
+DOT_051,42170,Unresolved: route number or concurrency,0.0
+DOT_051,1388,Unresolved: route number or concurrency,0.0
+DOT_051,15964,Unresolved: route number or concurrency,0.0
+DOT_051,39445,Review: ramp versus reported road,0.0
+DOT_051,16805,Review: ramp versus reported road,0.0
+DOT_051,36690,Unresolved: spatial candidate only,0.0
+DOT_051,16526,Review: ramp versus reported road,0.0
+DOT_051,80575,Unresolved: route number or concurrency,0.0
+DOT_051,11621,Unresolved: route number or concurrency,0.0
+DOT_051,48440,Unresolved: spatial candidate only,0.0
+DOT_051,80580,Unresolved: route number or concurrency,0.0
+DOT_051,64825,Unresolved: route number or concurrency,0.0
+DOT_052,6440,Provisional: route/street; direction or offset unresolved,0.0
+DOT_052,57496,Provisional: route/street; direction or offset unresolved,0.0
+DOT_052,66021,Provisional: route/street; direction or offset unresolved,0.0
+DOT_052,2735,Provisional: route/street; direction or offset unresolved,0.0
+DOT_052,6441,Provisional: route/street; direction or offset unresolved,0.0
+DOT_052,80932,Provisional: route/street; direction or offset unresolved,0.0
+DOT_052,18779,Provisional: route/street; direction or offset unresolved,0.0
+DOT_052,78729,Provisional: route/street; direction or offset unresolved,0.0
+DOT_052,57070,Review: ramp versus reported road,7.19989002499088e-09
+DOT_052,80131,Review: ramp versus reported road,3.873309029695531e-05
+DOT_052,44800,Unresolved: spatial candidate only,0.0
+DOT_052,84963,Unresolved: spatial candidate only,0.0
+DOT_053,79357,Strong candidate: route/street and direction,0.0
+DOT_053,79358,Strong candidate: route/street and direction,0.0
+DOT_053,79351,Unresolved: spatial candidate only,0.0
+DOT_053,79356,Unresolved: spatial candidate only,0.0
+DOT_053,15235,Rejected: opposite direction,0.0
+DOT_053,78950,Rejected: opposite direction,0.0
+DOT_053,31946,Unresolved: spatial candidate only,0.0
+DOT_053,70541,Unresolved: spatial candidate only,0.0
+DOT_053,71845,Unresolved: spatial candidate only,0.0
+DOT_053,77047,Rejected: opposite direction,0.0
+DOT_053,78951,Rejected: opposite direction,0.0
+DOT_053,31945,Unresolved: spatial candidate only,0.0
+DOT_054,39443,Strong candidate: route/street and direction,0.0
+DOT_054,16580,Strong candidate: route/street and direction,0.0
+DOT_054,24655,Provisional: reference-name; direction or offset unresolved,0.0
+DOT_054,30120,Provisional: reference-name; direction or offset unresolved,0.0
+DOT_054,16582,Rejected: opposite direction,0.0
+DOT_054,56415,Unresolved: spatial candidate only,0.0
+DOT_054,54150,Unresolved: spatial candidate only,0.0
+DOT_054,57471,Unresolved: spatial candidate only,0.0
+DOT_054,76424,Unresolved: spatial candidate only,0.0
+DOT_054,17940,Unresolved: spatial candidate only,0.0
+DOT_054,55900,Unresolved: spatial candidate only,0.0
+DOT_054,17941,Rejected: opposite direction,0.0
+DOT_055,78758,Strong candidate: route/street and direction,0.0
+DOT_055,78760,Strong candidate: route/street and direction,0.0
+DOT_055,34821,Strong candidate: route/street and direction,0.0
+DOT_055,69657,Strong candidate: route/street and direction,0.0
+DOT_055,78748,Unresolved: spatial candidate only,0.0
+DOT_055,78750,Unresolved: spatial candidate only,0.0
+DOT_055,78764,Unresolved: spatial candidate only,0.0
+DOT_055,78765,Unresolved: spatial candidate only,0.0
+DOT_055,78749,Unresolved: spatial candidate only,0.0
+DOT_055,78751,Unresolved: spatial candidate only,0.0
+DOT_055,78762,Unresolved: spatial candidate only,1.953609683119942e-05
+DOT_055,78763,Unresolved: spatial candidate only,1.953609683119942e-05
+DOT_056,19318,Strong candidate: route/street and direction,0.0
+DOT_056,66590,Strong candidate: route/street and direction,0.0
+DOT_056,44303,Strong candidate: route/street and direction,0.0
+DOT_056,44304,Strong candidate: route/street and direction,0.0
+DOT_057,32516,Provisional: reference-name and direction,0.0
+DOT_057,62702,Provisional: reference-name and direction,0.0
+DOT_057,20589,Provisional: reference-name and direction,0.0
+DOT_057,61976,Provisional: reference-name and direction,0.0
+DOT_057,18668,Unresolved: spatial candidate only,0.0
+DOT_057,18670,Unresolved: spatial candidate only,0.0
+DOT_057,20591,Unresolved: spatial candidate only,0.0
+DOT_057,24521,Unresolved: spatial candidate only,0.0
+DOT_057,14476,Unresolved: spatial candidate only,0.0
+DOT_057,31862,Unresolved: spatial candidate only,0.0
+DOT_057,14475,Unresolved: spatial candidate only,0.0
+DOT_057,23942,Unresolved: spatial candidate only,0.0
+DOT_058,60382,Provisional: route/street; direction or offset unresolved,0.0
+DOT_058,28197,Provisional: route/street; direction or offset unresolved,0.0
+DOT_058,65965,Provisional: route/street; direction or offset unresolved,0.0
+DOT_058,64080,Provisional: route/street; direction or offset unresolved,0.0
+DOT_058,8510,Provisional: route/street; direction or offset unresolved,0.0
+DOT_058,57567,Provisional: route/street; direction or offset unresolved,0.0
+DOT_058,46590,Provisional: route/street; direction or offset unresolved,0.0
+DOT_058,36984,Provisional: route/street; direction or offset unresolved,0.0
+DOT_058,64497,Provisional: route/street; direction or offset unresolved,0.0
+DOT_058,27307,Unresolved: spatial candidate only,0.0
+DOT_058,27308,Unresolved: spatial candidate only,0.0
+DOT_058,27207,Unresolved: spatial candidate only,0.0
+DOT_059,20686,Provisional: reference-name and direction,0.0
+DOT_059,68712,Provisional: reference-name and direction,0.0
+DOT_059,21829,Unresolved: route number or concurrency,0.0
+DOT_059,52451,Unresolved: route number or concurrency,0.0
+DOT_059,29796,Unresolved: route number or concurrency,0.0
+DOT_059,45924,Unresolved: route number or concurrency,0.0
+DOT_060,7000,Unresolved: spatial candidate only,0.0
+DOT_060,7017,Unresolved: spatial candidate only,0.0
+DOT_060,22065,Unresolved: spatial candidate only,0.0
+DOT_060,28936,Unresolved: spatial candidate only,0.0
+DOT_060,7016,Unresolved: spatial candidate only,0.0
+DOT_060,7137,Unresolved: spatial candidate only,0.0
+DOT_060,78323,Unresolved: spatial candidate only,0.0
+DOT_060,2357,Unresolved: spatial candidate only,0.0
+DOT_060,28935,Unresolved: spatial candidate only,0.0
+DOT_060,78321,Unresolved: spatial candidate only,0.0
+DOT_060,13355,Unresolved: spatial candidate only,0.0
+DOT_060,12079,Unresolved: spatial candidate only,0.0
+DOT_061,85402,Unresolved: source location unknown,0.0
+DOT_061,1938,Unresolved: source location unknown,0.0
+DOT_061,53317,Unresolved: source location unknown,0.0
+DOT_061,85445,Unresolved: source location unknown,0.0
+DOT_061,85404,Unresolved: source location unknown,0.0
+DOT_061,17707,Unresolved: source location unknown,0.0
+DOT_061,53319,Unresolved: source location unknown,0.0
+DOT_061,47195,Unresolved: source location unknown,0.0
+DOT_061,85403,Unresolved: source location unknown,0.0
+DOT_061,29540,Unresolved: source location unknown,0.0
+DOT_061,1937,Unresolved: source location unknown,0.0
+DOT_061,38543,Unresolved: source location unknown,0.0
+DOT_063,16847,Strong candidate: route/street and direction,0.0
+DOT_063,13088,Provisional: route/street; direction or offset unresolved,0.0
+DOT_063,26488,Provisional: route/street; direction or offset unresolved,0.0
+DOT_063,15219,Rejected: opposite direction,0.0
+DOT_063,13236,Unresolved: spatial candidate only,0.0
+DOT_063,16848,Unresolved: spatial candidate only,0.0
+DOT_063,23055,Unresolved: spatial candidate only,0.0
+DOT_063,37478,Unresolved: spatial candidate only,0.0
+DOT_063,22864,Unresolved: spatial candidate only,0.0
+DOT_063,16849,Rejected: opposite direction,0.0
+DOT_063,65686,Unresolved: spatial candidate only,0.0
+DOT_063,46381,Unresolved: spatial candidate only,0.0
+DOT_064,6700,Strong candidate: route/street and direction,0.0
+DOT_064,74525,Strong candidate: route/street and direction,0.0
+DOT_064,47095,Rejected: opposite direction,0.0
+DOT_064,74523,Rejected: opposite direction,0.0
+DOT_064,61460,Unresolved: spatial candidate only,0.0
+DOT_064,61459,Rejected: opposite direction,0.0
+DOT_065,57727,Strong candidate: route/street and direction,0.0
+DOT_065,57455,Strong candidate: route/street and direction,0.0
+DOT_065,25158,Strong candidate: route/street and direction,0.0
+DOT_065,57726,Strong candidate: route/street and direction,0.0
+DOT_065,25161,Provisional: route/street; direction or offset unresolved,0.0
+DOT_065,57741,Provisional: route/street; direction or offset unresolved,0.0
+DOT_065,54736,Unresolved: route number or concurrency,0.0
+DOT_065,68007,Unresolved: route number or concurrency,0.0
+DOT_065,20343,Unresolved: route number or concurrency,0.0
+DOT_065,57444,Unresolved: route number or concurrency,0.0
+DOT_066,64178,Strong candidate: route/street and direction,0.0
+DOT_066,34992,Strong candidate: route/street and direction,0.0
+DOT_066,25158,Strong candidate: route/street and direction,0.0
+DOT_066,57726,Strong candidate: route/street and direction,0.0
+DOT_067,67890,Provisional: reference-name; direction or offset unresolved,0.0
+DOT_067,59501,Rejected: opposite direction,0.0
+DOT_067,52685,Unresolved: spatial candidate only,0.0
+DOT_067,48535,Rejected: opposite direction,0.0
+DOT_068,44227,Strong candidate: route/street and direction,0.0
+DOT_068,8331,Strong candidate: route/street and direction,0.0
+DOT_068,60276,Provisional: reference-name and direction,0.0
+DOT_068,71227,Provisional: reference-name and direction,0.0
+DOT_068,24527,Provisional: reference-name; direction or offset unresolved,0.0
+DOT_068,71226,Provisional: reference-name; direction or offset unresolved,0.0
+DOT_068,18290,Unresolved: spatial candidate only,0.0
+DOT_068,23040,Unresolved: spatial candidate only,0.0
+DOT_068,21325,Unresolved: spatial candidate only,0.0
+DOT_068,62906,Unresolved: spatial candidate only,0.0
+DOT_068,14194,Unresolved: spatial candidate only,0.0
+DOT_068,68667,Unresolved: spatial candidate only,0.0
+DOT_069,25615,Strong candidate: route/street and direction,0.0
+DOT_069,6417,Strong candidate: route/street and direction,0.0

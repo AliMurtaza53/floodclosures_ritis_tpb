@@ -1,0 +1,60 @@
+{
+  "raw_rows": 63667,
+  "original_all_incident_candidates": 108,
+  "original_flood_candidates": 57,
+  "revised_agency_flood_records": 62,
+  "evidence_classes": {
+    "simultaneous_batch_review": 27,
+    "reported_lane_closure": 23,
+    "flood_report_no_lane_count": 9,
+    "weather_alert": 3
+  },
+  "new_records_beyond_original": 5,
+  "omitted_records": [
+    {
+      "case_id": "dc_070419_071119_37",
+      "Agency": "DCDOT",
+      "Road": "CANAL RD",
+      "Location": "CANAL RD NW @ FOXHALL RD NW",
+      "start_local": "2019-07-08T14:38:00-0400"
+    },
+    {
+      "case_id": "md_070419_071119_16245",
+      "Agency": "MDDOT",
+      "Road": "MD 4",
+      "Location": "MD 4 EAST/WEST AT WATER ST",
+      "start_local": "2019-07-08T20:47:00-0400"
+    },
+    {
+      "case_id": "md_070419_071119_16704",
+      "Agency": "MDDOT",
+      "Road": "MD 227",
+      "Location": "MD 227 NORTH/SOUTH BETWEEN RAY DR AND PHILLIPS RD",
+      "start_local": "2019-07-08T23:22:00-0400"
+    },
+    {
+      "case_id": "md_070419_071119_17273",
+      "Agency": "MDDOT",
+      "Road": "MD 5",
+      "Location": "MD 5 SOUTH PRIOR TO POST OFFICE RD",
+      "start_local": "2019-07-08T14:38:00-0400"
+    },
+    {
+      "case_id": "va_070419_071119_16377",
+      "Agency": "VADOT",
+      "Road": "RT 1701",
+      "Location": "Rt. 1701E (Loudoun County) east",
+      "start_local": "2019-07-08T18:56:00-0400"
+    }
+  ],
+  "old_duration_errors": 52,
+  "lane_evidence_records": 23,
+  "lane_evidence_location_review": 1,
+  "unknown_full_road_closures": 62,
+  "crowdsourced_context": 2223,
+  "nearby_candidate_pairs": 180,
+  "source_event_id_available": false,
+  "duration_discrepancy_gt_2min": 0,
+  "no_nearby_tpb_segment": 4,
+  "timezone": "America/New_York (UTC-04:00 on July 8, 2019)"
+}

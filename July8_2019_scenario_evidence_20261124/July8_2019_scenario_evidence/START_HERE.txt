@@ -1,0 +1,4 @@
+This evidence-only subset contains spatial/july2019_evidence.gdb and July incident tables.
+Start with tables/july2019_reported_lane_closures_for_review.csv (23 reports) and the all-agency table (62 reports).
+Read the JULY 8, 2019 sections of README.txt before applying closures to a model.
+The README/inventory also describe shared_maps.gdb, which is included only in the full GIS handoff, not this smaller subset.

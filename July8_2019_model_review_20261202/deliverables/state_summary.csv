@@ -1,0 +1,4 @@
+state,agency_records,event_families,distinct_sites,reported_lane_records,storm_records,weather_alerts,without_lane_count,strong_model_candidates,provisional_model_candidates,unresolved_model_records,same_road_noaa_candidates,waze_within_200m,news_same_road_use_yes,first_ticket_start,last_ticket_close
+DC,2,2,2,2,0,0,0,1,0,1,1,0,1,2019-07-08 12:36:00-04:00,2019-07-08 15:38:00-04:00
+MD,21,21,21,10,0,6,11,12,5,4,2,5,2,2019-07-08 06:07:00-04:00,2019-07-09 13:49:00-04:00
+VA,46,20,33,15,29,0,31,12,9,25,12,23,6,2019-07-08 07:11:00-04:00,2019-07-11 15:36:00-04:00

@@ -1,0 +1,25 @@
+hour_local,active_flood_tickets,active_lane_closure_tickets,meaning
+2019-07-08T00:00:00-04:00,0,0,ticket overlap only; not confirmed road closure counts
+2019-07-08T01:00:00-04:00,0,0,ticket overlap only; not confirmed road closure counts
+2019-07-08T02:00:00-04:00,0,0,ticket overlap only; not confirmed road closure counts
+2019-07-08T03:00:00-04:00,0,0,ticket overlap only; not confirmed road closure counts
+2019-07-08T04:00:00-04:00,0,0,ticket overlap only; not confirmed road closure counts
+2019-07-08T05:00:00-04:00,0,0,ticket overlap only; not confirmed road closure counts
+2019-07-08T06:00:00-04:00,0,0,ticket overlap only; not confirmed road closure counts
+2019-07-08T07:00:00-04:00,3,2,ticket overlap only; not confirmed road closure counts
+2019-07-08T08:00:00-04:00,7,3,ticket overlap only; not confirmed road closure counts
+2019-07-08T09:00:00-04:00,49,13,ticket overlap only; not confirmed road closure counts
+2019-07-08T10:00:00-04:00,50,14,ticket overlap only; not confirmed road closure counts
+2019-07-08T11:00:00-04:00,47,14,ticket overlap only; not confirmed road closure counts
+2019-07-08T12:00:00-04:00,46,13,ticket overlap only; not confirmed road closure counts
+2019-07-08T13:00:00-04:00,45,13,ticket overlap only; not confirmed road closure counts
+2019-07-08T14:00:00-04:00,35,8,ticket overlap only; not confirmed road closure counts
+2019-07-08T15:00:00-04:00,31,7,ticket overlap only; not confirmed road closure counts
+2019-07-08T16:00:00-04:00,29,5,ticket overlap only; not confirmed road closure counts
+2019-07-08T17:00:00-04:00,27,5,ticket overlap only; not confirmed road closure counts
+2019-07-08T18:00:00-04:00,26,6,ticket overlap only; not confirmed road closure counts
+2019-07-08T19:00:00-04:00,25,5,ticket overlap only; not confirmed road closure counts
+2019-07-08T20:00:00-04:00,26,6,ticket overlap only; not confirmed road closure counts
+2019-07-08T21:00:00-04:00,22,2,ticket overlap only; not confirmed road closure counts
+2019-07-08T22:00:00-04:00,9,1,ticket overlap only; not confirmed road closure counts
+2019-07-08T23:00:00-04:00,10,2,ticket overlap only; not confirmed road closure counts

@@ -1,0 +1,815 @@
+<?xml version="1.0" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>July 8, 2019 DMV Flash Flood Road Closures</name>
+    <description>Documented roadway closures across DC, Northern Virginia, and Suburban Maryland from the July 8, 2019 flash flood event.</description>
+    <Style id="style_dc">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="style_va">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="style_md">
+      <IconStyle>
+        <scale>1.1</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Folder>
+      <name>Washington, D.C.</name>
+      <Placemark>
+        <name>Canal Rd NW (Chain Bridge to Foxhall Rd)</name>
+        <styleUrl>#style_dc</styleUrl>
+        <description>&lt;b&gt;Jurisdiction:&lt;/b&gt; Washington, D.C.&lt;br/&gt;&lt;b&gt;Direction / Lanes:&lt;/b&gt; Both directions / All lanes&lt;br/&gt;&lt;b&gt;Reported Start:&lt;/b&gt; 2019-07-08 ~09:00 AM&lt;br/&gt;&lt;b&gt;Duration / Reopening:&lt;/b&gt; ~22 hours (1-way AM rush July 9); 8 days full repair (July 16)&lt;br/&gt;&lt;b&gt;Impact:&lt;/b&gt; Severe flash flooding near Fletcher's Cove; submerged vehicles and roadway washout/debris.&lt;br/&gt;&lt;b&gt;Source:&lt;/b&gt; DC HSEMA / WTOP / DDOT&lt;br/&gt;&lt;b&gt;Link:&lt;/b&gt; &lt;a href=&quot;https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/&quot;&gt;https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/&lt;/a&gt;</description>
+        <ExtendedData>
+          <Data name="Jurisdiction">
+            <value>Washington, D.C.</value>
+          </Data>
+          <Data name="Direction_Lanes">
+            <value>Both directions / All lanes</value>
+          </Data>
+          <Data name="Start_Time">
+            <value>2019-07-08 ~09:00 AM</value>
+          </Data>
+          <Data name="Duration">
+            <value>~22 hours (1-way AM rush July 9); 8 days full repair (July 16)</value>
+          </Data>
+          <Data name="Impact">
+            <value>Severe flash flooding near Fletcher's Cove; submerged vehicles and roadway washout/debris.</value>
+          </Data>
+          <Data name="Source">
+            <value>DC HSEMA / WTOP / DDOT</value>
+          </Data>
+          <Data name="Source_URL">
+            <value>https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.1035,38.9182,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Arizona Ave NW (Canal St to MacArthur Blvd)</name>
+        <styleUrl>#style_dc</styleUrl>
+        <description>&lt;b&gt;Jurisdiction:&lt;/b&gt; Washington, D.C.&lt;br/&gt;&lt;b&gt;Direction / Lanes:&lt;/b&gt; Both directions / All lanes&lt;br/&gt;&lt;b&gt;Reported Start:&lt;/b&gt; 2019-07-08 ~09:30 AM&lt;br/&gt;&lt;b&gt;Duration / Reopening:&lt;/b&gt; ~7+ hours (still closed at 3:45 PM HSEMA update)&lt;br/&gt;&lt;b&gt;Impact:&lt;/b&gt; High standing water and mud/debris runoff from adjacent palisades.&lt;br/&gt;&lt;b&gt;Source:&lt;/b&gt; DC HSEMA / WTOP&lt;br/&gt;&lt;b&gt;Link:&lt;/b&gt; &lt;a href=&quot;https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/&quot;&gt;https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/&lt;/a&gt;</description>
+        <ExtendedData>
+          <Data name="Jurisdiction">
+            <value>Washington, D.C.</value>
+          </Data>
+          <Data name="Direction_Lanes">
+            <value>Both directions / All lanes</value>
+          </Data>
+          <Data name="Start_Time">
+            <value>2019-07-08 ~09:30 AM</value>
+          </Data>
+          <Data name="Duration">
+            <value>~7+ hours (still closed at 3:45 PM HSEMA update)</value>
+          </Data>
+          <Data name="Impact">
+            <value>High standing water and mud/debris runoff from adjacent palisades.</value>
+          </Data>
+          <Data name="Source">
+            <value>DC HSEMA / WTOP</value>
+          </Data>
+          <Data name="Source_URL">
+            <value>https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.1062,38.9255,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>15th St &amp; Constitution Ave NW</name>
+        <styleUrl>#style_dc</styleUrl>
+        <description>&lt;b&gt;Jurisdiction:&lt;/b&gt; Washington, D.C.&lt;br/&gt;&lt;b&gt;Direction / Lanes:&lt;/b&gt; All directions / Intersection blocked&lt;br/&gt;&lt;b&gt;Reported Start:&lt;/b&gt; 2019-07-08 ~09:30 AM&lt;br/&gt;&lt;b&gt;Duration / Reopening:&lt;/b&gt; ~3-4 hours (cleared early afternoon)&lt;br/&gt;&lt;b&gt;Impact:&lt;/b&gt; Major intersection inundation; multiple vehicle water rescues.&lt;br/&gt;&lt;b&gt;Source:&lt;/b&gt; DC Fire &amp; EMS / WTOP&lt;br/&gt;&lt;b&gt;Link:&lt;/b&gt; &lt;a href=&quot;https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/&quot;&gt;https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/&lt;/a&gt;</description>
+        <ExtendedData>
+          <Data name="Jurisdiction">
+            <value>Washington, D.C.</value>
+          </Data>
+          <Data name="Direction_Lanes">
+            <value>All directions / Intersection blocked</value>
+          </Data>
+          <Data name="Start_Time">
+            <value>2019-07-08 ~09:30 AM</value>
+          </Data>
+          <Data name="Duration">
+            <value>~3-4 hours (cleared early afternoon)</value>
+          </Data>
+          <Data name="Impact">
+            <value>Major intersection inundation; multiple vehicle water rescues.</value>
+          </Data>
+          <Data name="Source">
+            <value>DC Fire &amp; EMS / WTOP</value>
+          </Data>
+          <Data name="Source_URL">
+            <value>https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.0336,38.8921,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Virginia Ave Tunnel / I-66 Underpass (NW)</name>
+        <styleUrl>#style_dc</styleUrl>
+        <description>&lt;b&gt;Jurisdiction:&lt;/b&gt; Washington, D.C.&lt;br/&gt;&lt;b&gt;Direction / Lanes:&lt;/b&gt; Both directions / Underpass lanes&lt;br/&gt;&lt;b&gt;Reported Start:&lt;/b&gt; 2019-07-08 ~09:30 AM&lt;br/&gt;&lt;b&gt;Duration / Reopening:&lt;/b&gt; ~3-4 hours (cleared mid-day)&lt;br/&gt;&lt;b&gt;Impact:&lt;/b&gt; Deep standing water blocking underpass lanes.&lt;br/&gt;&lt;b&gt;Source:&lt;/b&gt; DC HSEMA / WTOP&lt;br/&gt;&lt;b&gt;Link:&lt;/b&gt; &lt;a href=&quot;https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/&quot;&gt;https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/&lt;/a&gt;</description>
+        <ExtendedData>
+          <Data name="Jurisdiction">
+            <value>Washington, D.C.</value>
+          </Data>
+          <Data name="Direction_Lanes">
+            <value>Both directions / Underpass lanes</value>
+          </Data>
+          <Data name="Start_Time">
+            <value>2019-07-08 ~09:30 AM</value>
+          </Data>
+          <Data name="Duration">
+            <value>~3-4 hours (cleared mid-day)</value>
+          </Data>
+          <Data name="Impact">
+            <value>Deep standing water blocking underpass lanes.</value>
+          </Data>
+          <Data name="Source">
+            <value>DC HSEMA / WTOP</value>
+          </Data>
+          <Data name="Source_URL">
+            <value>https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.0522,38.8955,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Rock Creek Pkwy &amp; Beach Dr NW</name>
+        <styleUrl>#style_dc</styleUrl>
+        <description>&lt;b&gt;Jurisdiction:&lt;/b&gt; Washington, D.C.&lt;br/&gt;&lt;b&gt;Direction / Lanes:&lt;/b&gt; Both directions / Low-water crossings&lt;br/&gt;&lt;b&gt;Reported Start:&lt;/b&gt; 2019-07-08 ~09:15 AM&lt;br/&gt;&lt;b&gt;Duration / Reopening:&lt;/b&gt; ~4-6 hours (reopened in stages Monday afternoon)&lt;br/&gt;&lt;b&gt;Impact:&lt;/b&gt; Creek overflow and impassable low-water crossings.&lt;br/&gt;&lt;b&gt;Source:&lt;/b&gt; US Park Police / WTOP&lt;br/&gt;&lt;b&gt;Link:&lt;/b&gt; &lt;a href=&quot;https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/&quot;&gt;https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/&lt;/a&gt;</description>
+        <ExtendedData>
+          <Data name="Jurisdiction">
+            <value>Washington, D.C.</value>
+          </Data>
+          <Data name="Direction_Lanes">
+            <value>Both directions / Low-water crossings</value>
+          </Data>
+          <Data name="Start_Time">
+            <value>2019-07-08 ~09:15 AM</value>
+          </Data>
+          <Data name="Duration">
+            <value>~4-6 hours (reopened in stages Monday afternoon)</value>
+          </Data>
+          <Data name="Impact">
+            <value>Creek overflow and impassable low-water crossings.</value>
+          </Data>
+          <Data name="Source">
+            <value>US Park Police / WTOP</value>
+          </Data>
+          <Data name="Source_URL">
+            <value>https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.0485,38.9268,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Northbound I-395 at 7th St Ramp</name>
+        <styleUrl>#style_dc</styleUrl>
+        <description>&lt;b&gt;Jurisdiction:&lt;/b&gt; Washington, D.C.&lt;br/&gt;&lt;b&gt;Direction / Lanes:&lt;/b&gt; Northbound / Exit ramp&lt;br/&gt;&lt;b&gt;Reported Start:&lt;/b&gt; 2019-07-08 ~09:45 AM&lt;br/&gt;&lt;b&gt;Duration / Reopening:&lt;/b&gt; ~6+ hours (closed into 3:45 PM advisory)&lt;br/&gt;&lt;b&gt;Impact:&lt;/b&gt; Ramp flooding and drainage backup.&lt;br/&gt;&lt;b&gt;Source:&lt;/b&gt; DC HSEMA&lt;br/&gt;&lt;b&gt;Link:&lt;/b&gt; &lt;a href=&quot;https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/&quot;&gt;https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/&lt;/a&gt;</description>
+        <ExtendedData>
+          <Data name="Jurisdiction">
+            <value>Washington, D.C.</value>
+          </Data>
+          <Data name="Direction_Lanes">
+            <value>Northbound / Exit ramp</value>
+          </Data>
+          <Data name="Start_Time">
+            <value>2019-07-08 ~09:45 AM</value>
+          </Data>
+          <Data name="Duration">
+            <value>~6+ hours (closed into 3:45 PM advisory)</value>
+          </Data>
+          <Data name="Impact">
+            <value>Ramp flooding and drainage backup.</value>
+          </Data>
+          <Data name="Source">
+            <value>DC HSEMA</value>
+          </Data>
+          <Data name="Source_URL">
+            <value>https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.0219,38.8837,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>4700 Block of South Capitol St SE &amp; Malcolm X Ave</name>
+        <styleUrl>#style_dc</styleUrl>
+        <description>&lt;b&gt;Jurisdiction:&lt;/b&gt; Washington, D.C.&lt;br/&gt;&lt;b&gt;Direction / Lanes:&lt;/b&gt; Both directions / All lanes&lt;br/&gt;&lt;b&gt;Reported Start:&lt;/b&gt; 2019-07-08 ~09:30 AM&lt;br/&gt;&lt;b&gt;Duration / Reopening:&lt;/b&gt; ~6+ hours (closed through at least 3:45 PM)&lt;br/&gt;&lt;b&gt;Impact:&lt;/b&gt; Deep standing water; multiple motorists rescued from vehicles.&lt;br/&gt;&lt;b&gt;Source:&lt;/b&gt; DC Fire &amp; EMS / DC HSEMA&lt;br/&gt;&lt;b&gt;Link:&lt;/b&gt; &lt;a href=&quot;https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/&quot;&gt;https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/&lt;/a&gt;</description>
+        <ExtendedData>
+          <Data name="Jurisdiction">
+            <value>Washington, D.C.</value>
+          </Data>
+          <Data name="Direction_Lanes">
+            <value>Both directions / All lanes</value>
+          </Data>
+          <Data name="Start_Time">
+            <value>2019-07-08 ~09:30 AM</value>
+          </Data>
+          <Data name="Duration">
+            <value>~6+ hours (closed through at least 3:45 PM)</value>
+          </Data>
+          <Data name="Impact">
+            <value>Deep standing water; multiple motorists rescued from vehicles.</value>
+          </Data>
+          <Data name="Source">
+            <value>DC Fire &amp; EMS / DC HSEMA</value>
+          </Data>
+          <Data name="Source_URL">
+            <value>https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.0076,38.8235,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>1800 Block of Kalorama Rd NW</name>
+        <styleUrl>#style_dc</styleUrl>
+        <description>&lt;b&gt;Jurisdiction:&lt;/b&gt; Washington, D.C.&lt;br/&gt;&lt;b&gt;Direction / Lanes:&lt;/b&gt; Both directions / All lanes&lt;br/&gt;&lt;b&gt;Reported Start:&lt;/b&gt; 2019-07-08 ~10:00 AM&lt;br/&gt;&lt;b&gt;Duration / Reopening:&lt;/b&gt; ~6+ hours (on 3:45 PM HSEMA closure list)&lt;br/&gt;&lt;b&gt;Impact:&lt;/b&gt; Flash runoff and pavement/debris obstruction.&lt;br/&gt;&lt;b&gt;Source:&lt;/b&gt; DC HSEMA&lt;br/&gt;&lt;b&gt;Link:&lt;/b&gt; &lt;a href=&quot;https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/&quot;&gt;https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/&lt;/a&gt;</description>
+        <ExtendedData>
+          <Data name="Jurisdiction">
+            <value>Washington, D.C.</value>
+          </Data>
+          <Data name="Direction_Lanes">
+            <value>Both directions / All lanes</value>
+          </Data>
+          <Data name="Start_Time">
+            <value>2019-07-08 ~10:00 AM</value>
+          </Data>
+          <Data name="Duration">
+            <value>~6+ hours (on 3:45 PM HSEMA closure list)</value>
+          </Data>
+          <Data name="Impact">
+            <value>Flash runoff and pavement/debris obstruction.</value>
+          </Data>
+          <Data name="Source">
+            <value>DC HSEMA</value>
+          </Data>
+          <Data name="Source_URL">
+            <value>https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.0435,38.9213,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Northern Virginia</name>
+      <Placemark>
+        <name>Kirby Rd (1300 Block, McLean)</name>
+        <styleUrl>#style_va</styleUrl>
+        <description>&lt;b&gt;Jurisdiction:&lt;/b&gt; Northern Virginia (Fairfax County)&lt;br/&gt;&lt;b&gt;Direction / Lanes:&lt;/b&gt; Both directions / Full road &amp; bridge&lt;br/&gt;&lt;b&gt;Reported Start:&lt;/b&gt; 2019-07-08 ~09:00 AM&lt;br/&gt;&lt;b&gt;Duration / Reopening:&lt;/b&gt; 5 months, 3 days (reopened Dec. 11, 2019 at 7:00 PM)&lt;br/&gt;&lt;b&gt;Impact:&lt;/b&gt; Pimmit Run &amp; Little Pimmit Run overflow washed out hundreds of feet of roadway and damaged bridge.&lt;br/&gt;&lt;b&gt;Source:&lt;/b&gt; VDOT / InsideNoVa&lt;br/&gt;&lt;b&gt;Link:&lt;/b&gt; &lt;a href=&quot;https://www.insidenova.com/news/vdot-keeps-up-efforts-but-road-closures-remain-after-july-8-storm-96d5996fa48b&quot;&gt;https://www.insidenova.com/news/vdot-keeps-up-efforts-but-road-closures-remain-after-july-8-storm-96d5996fa48b&lt;/a&gt;</description>
+        <ExtendedData>
+          <Data name="Jurisdiction">
+            <value>Northern Virginia (Fairfax County)</value>
+          </Data>
+          <Data name="Direction_Lanes">
+            <value>Both directions / Full road &amp; bridge</value>
+          </Data>
+          <Data name="Start_Time">
+            <value>2019-07-08 ~09:00 AM</value>
+          </Data>
+          <Data name="Duration">
+            <value>5 months, 3 days (reopened Dec. 11, 2019 at 7:00 PM)</value>
+          </Data>
+          <Data name="Impact">
+            <value>Pimmit Run &amp; Little Pimmit Run overflow washed out hundreds of feet of roadway and damaged bridge.</value>
+          </Data>
+          <Data name="Source">
+            <value>VDOT / InsideNoVa</value>
+          </Data>
+          <Data name="Source_URL">
+            <value>https://www.insidenova.com/news/vdot-keeps-up-efforts-but-road-closures-remain-after-july-8-storm-96d5996fa48b</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.1528,38.9324,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Swinks Mill Rd (at Scotts Run, McLean)</name>
+        <styleUrl>#style_va</styleUrl>
+        <description>&lt;b&gt;Jurisdiction:&lt;/b&gt; Northern Virginia (Fairfax County)&lt;br/&gt;&lt;b&gt;Direction / Lanes:&lt;/b&gt; Both directions / Full road&lt;br/&gt;&lt;b&gt;Reported Start:&lt;/b&gt; 2019-07-08 ~09:00 AM&lt;br/&gt;&lt;b&gt;Duration / Reopening:&lt;/b&gt; ~3.5 months (reopened mid-October 2019)&lt;br/&gt;&lt;b&gt;Impact:&lt;/b&gt; Severe pavement washout and structural flood damage.&lt;br/&gt;&lt;b&gt;Source:&lt;/b&gt; VDOT / InsideNoVa&lt;br/&gt;&lt;b&gt;Link:&lt;/b&gt; &lt;a href=&quot;https://www.insidenova.com/news/vdot-keeps-up-efforts-but-road-closures-remain-after-july-8-storm-96d5996fa48b&quot;&gt;https://www.insidenova.com/news/vdot-keeps-up-efforts-but-road-closures-remain-after-july-8-storm-96d5996fa48b&lt;/a&gt;</description>
+        <ExtendedData>
+          <Data name="Jurisdiction">
+            <value>Northern Virginia (Fairfax County)</value>
+          </Data>
+          <Data name="Direction_Lanes">
+            <value>Both directions / Full road</value>
+          </Data>
+          <Data name="Start_Time">
+            <value>2019-07-08 ~09:00 AM</value>
+          </Data>
+          <Data name="Duration">
+            <value>~3.5 months (reopened mid-October 2019)</value>
+          </Data>
+          <Data name="Impact">
+            <value>Severe pavement washout and structural flood damage.</value>
+          </Data>
+          <Data name="Source">
+            <value>VDOT / InsideNoVa</value>
+          </Data>
+          <Data name="Source_URL">
+            <value>https://www.insidenova.com/news/vdot-keeps-up-efforts-but-road-closures-remain-after-july-8-storm-96d5996fa48b</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.2111,38.9557,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>18th St N (N. Lexington St to N. McKinley Rd, Westover)</name>
+        <styleUrl>#style_va</styleUrl>
+        <description>&lt;b&gt;Jurisdiction:&lt;/b&gt; Northern Virginia (Arlington County)&lt;br/&gt;&lt;b&gt;Direction / Lanes:&lt;/b&gt; Both directions / Full block&lt;br/&gt;&lt;b&gt;Reported Start:&lt;/b&gt; 2019-07-08 ~09:30 AM&lt;br/&gt;&lt;b&gt;Duration / Reopening:&lt;/b&gt; ~4-5 days (end-of-week reopening)&lt;br/&gt;&lt;b&gt;Impact:&lt;/b&gt; Surface pavement buckled and damaged by rushing water.&lt;br/&gt;&lt;b&gt;Source:&lt;/b&gt; Arlington DES / ARLnow&lt;br/&gt;&lt;b&gt;Link:&lt;/b&gt; &lt;a href=&quot;https://www.arlnow.com/2019/07/08/flash-flood-warning-issued-for-arlington-3/&quot;&gt;https://www.arlnow.com/2019/07/08/flash-flood-warning-issued-for-arlington-3/&lt;/a&gt;</description>
+        <ExtendedData>
+          <Data name="Jurisdiction">
+            <value>Northern Virginia (Arlington County)</value>
+          </Data>
+          <Data name="Direction_Lanes">
+            <value>Both directions / Full block</value>
+          </Data>
+          <Data name="Start_Time">
+            <value>2019-07-08 ~09:30 AM</value>
+          </Data>
+          <Data name="Duration">
+            <value>~4-5 days (end-of-week reopening)</value>
+          </Data>
+          <Data name="Impact">
+            <value>Surface pavement buckled and damaged by rushing water.</value>
+          </Data>
+          <Data name="Source">
+            <value>Arlington DES / ARLnow</value>
+          </Data>
+          <Data name="Source_URL">
+            <value>https://www.arlnow.com/2019/07/08/flash-flood-warning-issued-for-arlington-3/</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.1419,38.8868,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>20th St N at N. George Mason Dr (High View Park)</name>
+        <styleUrl>#style_va</styleUrl>
+        <description>&lt;b&gt;Jurisdiction:&lt;/b&gt; Northern Virginia (Arlington County)&lt;br/&gt;&lt;b&gt;Direction / Lanes:&lt;/b&gt; Both directions / Intersection &amp; approaches&lt;br/&gt;&lt;b&gt;Reported Start:&lt;/b&gt; 2019-07-08 ~09:30 AM&lt;br/&gt;&lt;b&gt;Duration / Reopening:&lt;/b&gt; ~4-5 days (end-of-week reopening)&lt;br/&gt;&lt;b&gt;Impact:&lt;/b&gt; Severe pavement damage from flash runoff.&lt;br/&gt;&lt;b&gt;Source:&lt;/b&gt; Arlington DES / ARLnow&lt;br/&gt;&lt;b&gt;Link:&lt;/b&gt; &lt;a href=&quot;https://www.arlnow.com/2019/07/08/flash-flood-warning-issued-for-arlington-3/&quot;&gt;https://www.arlnow.com/2019/07/08/flash-flood-warning-issued-for-arlington-3/&lt;/a&gt;</description>
+        <ExtendedData>
+          <Data name="Jurisdiction">
+            <value>Northern Virginia (Arlington County)</value>
+          </Data>
+          <Data name="Direction_Lanes">
+            <value>Both directions / Intersection &amp; approaches</value>
+          </Data>
+          <Data name="Start_Time">
+            <value>2019-07-08 ~09:30 AM</value>
+          </Data>
+          <Data name="Duration">
+            <value>~4-5 days (end-of-week reopening)</value>
+          </Data>
+          <Data name="Impact">
+            <value>Severe pavement damage from flash runoff.</value>
+          </Data>
+          <Data name="Source">
+            <value>Arlington DES / ARLnow</value>
+          </Data>
+          <Data name="Source_URL">
+            <value>https://www.arlnow.com/2019/07/08/flash-flood-warning-issued-for-arlington-3/</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.1268,38.8965,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Chain Bridge (N. Glebe Rd, Arlington/DC)</name>
+        <styleUrl>#style_va</styleUrl>
+        <description>&lt;b&gt;Jurisdiction:&lt;/b&gt; Northern Virginia / DC Border&lt;br/&gt;&lt;b&gt;Direction / Lanes:&lt;/b&gt; Both directions / All bridge lanes&lt;br/&gt;&lt;b&gt;Reported Start:&lt;/b&gt; 2019-07-08 ~09:30 AM&lt;br/&gt;&lt;b&gt;Duration / Reopening:&lt;/b&gt; ~8 hours (reopened at 5:20 PM)&lt;br/&gt;&lt;b&gt;Impact:&lt;/b&gt; Closed on VA side at DC's request due to Canal Rd flooding.&lt;br/&gt;&lt;b&gt;Source:&lt;/b&gt; Arlington County Police / ARLnow&lt;br/&gt;&lt;b&gt;Link:&lt;/b&gt; &lt;a href=&quot;https://www.arlnow.com/2019/07/08/flash-flood-warning-issued-for-arlington-3/&quot;&gt;https://www.arlnow.com/2019/07/08/flash-flood-warning-issued-for-arlington-3/&lt;/a&gt;</description>
+        <ExtendedData>
+          <Data name="Jurisdiction">
+            <value>Northern Virginia / DC Border</value>
+          </Data>
+          <Data name="Direction_Lanes">
+            <value>Both directions / All bridge lanes</value>
+          </Data>
+          <Data name="Start_Time">
+            <value>2019-07-08 ~09:30 AM</value>
+          </Data>
+          <Data name="Duration">
+            <value>~8 hours (reopened at 5:20 PM)</value>
+          </Data>
+          <Data name="Impact">
+            <value>Closed on VA side at DC's request due to Canal Rd flooding.</value>
+          </Data>
+          <Data name="Source">
+            <value>Arlington County Police / ARLnow</value>
+          </Data>
+          <Data name="Source_URL">
+            <value>https://www.arlnow.com/2019/07/08/flash-flood-warning-issued-for-arlington-3/</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.1161,38.9296,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>George Washington Memorial Pkwy (DCA to Chain Bridge / I-495)</name>
+        <styleUrl>#style_va</styleUrl>
+        <description>&lt;b&gt;Jurisdiction:&lt;/b&gt; Northern Virginia&lt;br/&gt;&lt;b&gt;Direction / Lanes:&lt;/b&gt; Both directions / Multiple segments&lt;br/&gt;&lt;b&gt;Reported Start:&lt;/b&gt; 2019-07-08 ~09:00 AM&lt;br/&gt;&lt;b&gt;Duration / Reopening:&lt;/b&gt; ~5-6 hours (DCA section reopened by 3:00 PM)&lt;br/&gt;&lt;b&gt;Impact:&lt;/b&gt; Hundreds of stranded vehicles, high water, and downed trees.&lt;br/&gt;&lt;b&gt;Source:&lt;/b&gt; US Park Police / ARLnow / WTOP&lt;br/&gt;&lt;b&gt;Link:&lt;/b&gt; &lt;a href=&quot;https://www.arlnow.com/2019/07/08/flash-flood-warning-issued-for-arlington-3/&quot;&gt;https://www.arlnow.com/2019/07/08/flash-flood-warning-issued-for-arlington-3/&lt;/a&gt;</description>
+        <ExtendedData>
+          <Data name="Jurisdiction">
+            <value>Northern Virginia</value>
+          </Data>
+          <Data name="Direction_Lanes">
+            <value>Both directions / Multiple segments</value>
+          </Data>
+          <Data name="Start_Time">
+            <value>2019-07-08 ~09:00 AM</value>
+          </Data>
+          <Data name="Duration">
+            <value>~5-6 hours (DCA section reopened by 3:00 PM)</value>
+          </Data>
+          <Data name="Impact">
+            <value>Hundreds of stranded vehicles, high water, and downed trees.</value>
+          </Data>
+          <Data name="Source">
+            <value>US Park Police / ARLnow / WTOP</value>
+          </Data>
+          <Data name="Source_URL">
+            <value>https://www.arlnow.com/2019/07/08/flash-flood-warning-issued-for-arlington-3/</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.0725,38.8988,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>VA Route 110 (at Memorial Bridge)</name>
+        <styleUrl>#style_va</styleUrl>
+        <description>&lt;b&gt;Jurisdiction:&lt;/b&gt; Northern Virginia (Arlington County)&lt;br/&gt;&lt;b&gt;Direction / Lanes:&lt;/b&gt; Both directions / All lanes&lt;br/&gt;&lt;b&gt;Reported Start:&lt;/b&gt; 2019-07-08 ~09:15 AM&lt;br/&gt;&lt;b&gt;Duration / Reopening:&lt;/b&gt; ~3.5 hours (reopened at 12:35 PM)&lt;br/&gt;&lt;b&gt;Impact:&lt;/b&gt; Deep standing water with multiple abandoned/submerged cars.&lt;br/&gt;&lt;b&gt;Source:&lt;/b&gt; Arlington County Police / ARLnow&lt;br/&gt;&lt;b&gt;Link:&lt;/b&gt; &lt;a href=&quot;https://www.arlnow.com/2019/07/08/flash-flood-warning-issued-for-arlington-3/&quot;&gt;https://www.arlnow.com/2019/07/08/flash-flood-warning-issued-for-arlington-3/&lt;/a&gt;</description>
+        <ExtendedData>
+          <Data name="Jurisdiction">
+            <value>Northern Virginia (Arlington County)</value>
+          </Data>
+          <Data name="Direction_Lanes">
+            <value>Both directions / All lanes</value>
+          </Data>
+          <Data name="Start_Time">
+            <value>2019-07-08 ~09:15 AM</value>
+          </Data>
+          <Data name="Duration">
+            <value>~3.5 hours (reopened at 12:35 PM)</value>
+          </Data>
+          <Data name="Impact">
+            <value>Deep standing water with multiple abandoned/submerged cars.</value>
+          </Data>
+          <Data name="Source">
+            <value>Arlington County Police / ARLnow</value>
+          </Data>
+          <Data name="Source_URL">
+            <value>https://www.arlnow.com/2019/07/08/flash-flood-warning-issued-for-arlington-3/</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.0628,38.8856,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Eastbound I-66 (at N. Sycamore St)</name>
+        <styleUrl>#style_va</styleUrl>
+        <description>&lt;b&gt;Jurisdiction:&lt;/b&gt; Northern Virginia (Arlington County)&lt;br/&gt;&lt;b&gt;Direction / Lanes:&lt;/b&gt; Eastbound / All lanes&lt;br/&gt;&lt;b&gt;Reported Start:&lt;/b&gt; 2019-07-08 ~09:45 AM&lt;br/&gt;&lt;b&gt;Duration / Reopening:&lt;/b&gt; ~2-3 hours (cleared by midday)&lt;br/&gt;&lt;b&gt;Impact:&lt;/b&gt; Feet-deep water trapped vehicles where construction narrowed shoulders.&lt;br/&gt;&lt;b&gt;Source:&lt;/b&gt; VDOT / ARLnow&lt;br/&gt;&lt;b&gt;Link:&lt;/b&gt; &lt;a href=&quot;https://www.arlnow.com/2019/07/08/flash-flood-warning-issued-for-arlington-3/&quot;&gt;https://www.arlnow.com/2019/07/08/flash-flood-warning-issued-for-arlington-3/&lt;/a&gt;</description>
+        <ExtendedData>
+          <Data name="Jurisdiction">
+            <value>Northern Virginia (Arlington County)</value>
+          </Data>
+          <Data name="Direction_Lanes">
+            <value>Eastbound / All lanes</value>
+          </Data>
+          <Data name="Start_Time">
+            <value>2019-07-08 ~09:45 AM</value>
+          </Data>
+          <Data name="Duration">
+            <value>~2-3 hours (cleared by midday)</value>
+          </Data>
+          <Data name="Impact">
+            <value>Feet-deep water trapped vehicles where construction narrowed shoulders.</value>
+          </Data>
+          <Data name="Source">
+            <value>VDOT / ARLnow</value>
+          </Data>
+          <Data name="Source_URL">
+            <value>https://www.arlnow.com/2019/07/08/flash-flood-warning-issued-for-arlington-3/</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.1578,38.8858,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>US Route 50 (Washington Blvd to N. Glebe Rd)</name>
+        <styleUrl>#style_va</styleUrl>
+        <description>&lt;b&gt;Jurisdiction:&lt;/b&gt; Northern Virginia (Arlington County)&lt;br/&gt;&lt;b&gt;Direction / Lanes:&lt;/b&gt; Both directions / Mainline &amp; ramps&lt;br/&gt;&lt;b&gt;Reported Start:&lt;/b&gt; 2019-07-08 ~11:15 AM&lt;br/&gt;&lt;b&gt;Duration / Reopening:&lt;/b&gt; ~2-3 hours (cleared early afternoon)&lt;br/&gt;&lt;b&gt;Impact:&lt;/b&gt; Roadway and ramp flooding requiring swift-water rescues.&lt;br/&gt;&lt;b&gt;Source:&lt;/b&gt; Arlington Fire / ARLnow&lt;br/&gt;&lt;b&gt;Link:&lt;/b&gt; &lt;a href=&quot;https://www.arlnow.com/2019/07/08/flash-flood-warning-issued-for-arlington-3/&quot;&gt;https://www.arlnow.com/2019/07/08/flash-flood-warning-issued-for-arlington-3/&lt;/a&gt;</description>
+        <ExtendedData>
+          <Data name="Jurisdiction">
+            <value>Northern Virginia (Arlington County)</value>
+          </Data>
+          <Data name="Direction_Lanes">
+            <value>Both directions / Mainline &amp; ramps</value>
+          </Data>
+          <Data name="Start_Time">
+            <value>2019-07-08 ~11:15 AM</value>
+          </Data>
+          <Data name="Duration">
+            <value>~2-3 hours (cleared early afternoon)</value>
+          </Data>
+          <Data name="Impact">
+            <value>Roadway and ramp flooding requiring swift-water rescues.</value>
+          </Data>
+          <Data name="Source">
+            <value>Arlington Fire / ARLnow</value>
+          </Data>
+          <Data name="Source_URL">
+            <value>https://www.arlnow.com/2019/07/08/flash-flood-warning-issued-for-arlington-3/</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.1056,38.8722,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Lee Hwy &amp; N. Kirkwood Rd / Four Mile Run Dr (Arlington Arterials)</name>
+        <styleUrl>#style_va</styleUrl>
+        <description>&lt;b&gt;Jurisdiction:&lt;/b&gt; Northern Virginia (Arlington County)&lt;br/&gt;&lt;b&gt;Direction / Lanes:&lt;/b&gt; Both directions / Local arterials&lt;br/&gt;&lt;b&gt;Reported Start:&lt;/b&gt; 2019-07-08 ~09:15 AM&lt;br/&gt;&lt;b&gt;Duration / Reopening:&lt;/b&gt; ~2-4 hours (receded after 11:10 AM; debris into afternoon)&lt;br/&gt;&lt;b&gt;Impact:&lt;/b&gt; Flash street flooding, floating cars, and debris; Four Mile Run rose 11 ft in 1 hr.&lt;br/&gt;&lt;b&gt;Source:&lt;/b&gt; ARLnow / Arlington DES&lt;br/&gt;&lt;b&gt;Link:&lt;/b&gt; &lt;a href=&quot;https://www.arlnow.com/2019/07/08/flash-flood-warning-issued-for-arlington-3/&quot;&gt;https://www.arlnow.com/2019/07/08/flash-flood-warning-issued-for-arlington-3/&lt;/a&gt;</description>
+        <ExtendedData>
+          <Data name="Jurisdiction">
+            <value>Northern Virginia (Arlington County)</value>
+          </Data>
+          <Data name="Direction_Lanes">
+            <value>Both directions / Local arterials</value>
+          </Data>
+          <Data name="Start_Time">
+            <value>2019-07-08 ~09:15 AM</value>
+          </Data>
+          <Data name="Duration">
+            <value>~2-4 hours (receded after 11:10 AM; debris into afternoon)</value>
+          </Data>
+          <Data name="Impact">
+            <value>Flash street flooding, floating cars, and debris; Four Mile Run rose 11 ft in 1 hr.</value>
+          </Data>
+          <Data name="Source">
+            <value>ARLnow / Arlington DES</value>
+          </Data>
+          <Data name="Source_URL">
+            <value>https://www.arlnow.com/2019/07/08/flash-flood-warning-issued-for-arlington-3/</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.0982,38.8962,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>King St (Old Town Alexandria) &amp; Cameron Run</name>
+        <styleUrl>#style_va</styleUrl>
+        <description>&lt;b&gt;Jurisdiction:&lt;/b&gt; Northern Virginia (City of Alexandria)&lt;br/&gt;&lt;b&gt;Direction / Lanes:&lt;/b&gt; Both directions / Street &amp; crossings&lt;br/&gt;&lt;b&gt;Reported Start:&lt;/b&gt; 2019-07-08 ~09:30 AM&lt;br/&gt;&lt;b&gt;Duration / Reopening:&lt;/b&gt; ~2-3 hours (receded late morning)&lt;br/&gt;&lt;b&gt;Impact:&lt;/b&gt; Knee-deep water in Old Town; Cameron Run rose 7+ ft in 30 mins.&lt;br/&gt;&lt;b&gt;Source:&lt;/b&gt; City of Alexandria / WTOP&lt;br/&gt;&lt;b&gt;Link:&lt;/b&gt; &lt;a href=&quot;https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/&quot;&gt;https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/&lt;/a&gt;</description>
+        <ExtendedData>
+          <Data name="Jurisdiction">
+            <value>Northern Virginia (City of Alexandria)</value>
+          </Data>
+          <Data name="Direction_Lanes">
+            <value>Both directions / Street &amp; crossings</value>
+          </Data>
+          <Data name="Start_Time">
+            <value>2019-07-08 ~09:30 AM</value>
+          </Data>
+          <Data name="Duration">
+            <value>~2-3 hours (receded late morning)</value>
+          </Data>
+          <Data name="Impact">
+            <value>Knee-deep water in Old Town; Cameron Run rose 7+ ft in 30 mins.</value>
+          </Data>
+          <Data name="Source">
+            <value>City of Alexandria / WTOP</value>
+          </Data>
+          <Data name="Source_URL">
+            <value>https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.0431,38.8048,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Hunter Mill Rd (under Dulles Toll Rd) &amp; Prosperity Ave</name>
+        <styleUrl>#style_va</styleUrl>
+        <description>&lt;b&gt;Jurisdiction:&lt;/b&gt; Northern Virginia (Fairfax County)&lt;br/&gt;&lt;b&gt;Direction / Lanes:&lt;/b&gt; Both directions / Underpass &amp; crossings&lt;br/&gt;&lt;b&gt;Reported Start:&lt;/b&gt; 2019-07-08 ~07:42 AM&lt;br/&gt;&lt;b&gt;Duration / Reopening:&lt;/b&gt; ~2-3 hours (NWS logged 7:42-10:42 AM)&lt;br/&gt;&lt;b&gt;Impact:&lt;/b&gt; Stream overflow underpasses in Fairfax County.&lt;br/&gt;&lt;b&gt;Source:&lt;/b&gt; NWS / VDOT&lt;br/&gt;&lt;b&gt;Link:&lt;/b&gt; &lt;a href=&quot;https://www.insidenova.com/news/vdot-keeps-up-efforts-but-road-closures-remain-after-july-8-storm-96d5996fa48b&quot;&gt;https://www.insidenova.com/news/vdot-keeps-up-efforts-but-road-closures-remain-after-july-8-storm-96d5996fa48b&lt;/a&gt;</description>
+        <ExtendedData>
+          <Data name="Jurisdiction">
+            <value>Northern Virginia (Fairfax County)</value>
+          </Data>
+          <Data name="Direction_Lanes">
+            <value>Both directions / Underpass &amp; crossings</value>
+          </Data>
+          <Data name="Start_Time">
+            <value>2019-07-08 ~07:42 AM</value>
+          </Data>
+          <Data name="Duration">
+            <value>~2-3 hours (NWS logged 7:42-10:42 AM)</value>
+          </Data>
+          <Data name="Impact">
+            <value>Stream overflow underpasses in Fairfax County.</value>
+          </Data>
+          <Data name="Source">
+            <value>NWS / VDOT</value>
+          </Data>
+          <Data name="Source_URL">
+            <value>https://www.insidenova.com/news/vdot-keeps-up-efforts-but-road-closures-remain-after-july-8-storm-96d5996fa48b</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.3364,38.9482,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Suburban Maryland</name>
+      <Placemark>
+        <name>Belfast Rd (Whiterim Ter to Laurel Leaf Dr, Potomac)</name>
+        <styleUrl>#style_md</styleUrl>
+        <description>&lt;b&gt;Jurisdiction:&lt;/b&gt; Suburban Maryland (Montgomery County)&lt;br/&gt;&lt;b&gt;Direction / Lanes:&lt;/b&gt; Both directions / Full road&lt;br/&gt;&lt;b&gt;Reported Start:&lt;/b&gt; 2019-07-08 ~09:30 AM&lt;br/&gt;&lt;b&gt;Duration / Reopening:&lt;/b&gt; ~12-14 hours (temporary passable repair Monday night, July 8)&lt;br/&gt;&lt;b&gt;Impact:&lt;/b&gt; Underlying stream overflowed, creating 10-ft-wide sinkhole cutting off ~40-75 homes.&lt;br/&gt;&lt;b&gt;Source:&lt;/b&gt; MCDOT / WTOP&lt;br/&gt;&lt;b&gt;Link:&lt;/b&gt; &lt;a href=&quot;https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/&quot;&gt;https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/&lt;/a&gt;</description>
+        <ExtendedData>
+          <Data name="Jurisdiction">
+            <value>Suburban Maryland (Montgomery County)</value>
+          </Data>
+          <Data name="Direction_Lanes">
+            <value>Both directions / Full road</value>
+          </Data>
+          <Data name="Start_Time">
+            <value>2019-07-08 ~09:30 AM</value>
+          </Data>
+          <Data name="Duration">
+            <value>~12-14 hours (temporary passable repair Monday night, July 8)</value>
+          </Data>
+          <Data name="Impact">
+            <value>Underlying stream overflowed, creating 10-ft-wide sinkhole cutting off ~40-75 homes.</value>
+          </Data>
+          <Data name="Source">
+            <value>MCDOT / WTOP</value>
+          </Data>
+          <Data name="Source_URL">
+            <value>https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.1753,39.0294,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Clara Barton Pkwy (near I-495 / Cabin John)</name>
+        <styleUrl>#style_md</styleUrl>
+        <description>&lt;b&gt;Jurisdiction:&lt;/b&gt; Suburban Maryland (Montgomery County)&lt;br/&gt;&lt;b&gt;Direction / Lanes:&lt;/b&gt; Both directions / Mainline &amp; Beltway ramps&lt;br/&gt;&lt;b&gt;Reported Start:&lt;/b&gt; 2019-07-08 ~09:15 AM&lt;br/&gt;&lt;b&gt;Duration / Reopening:&lt;/b&gt; ~6-10 hours (main roadway reopened after water/debris cleared)&lt;br/&gt;&lt;b&gt;Impact:&lt;/b&gt; Swift rising water submerged vehicles; major swift-water rescues by MCFRS.&lt;br/&gt;&lt;b&gt;Source:&lt;/b&gt; MCFRS / US Park Police / WTOP&lt;br/&gt;&lt;b&gt;Link:&lt;/b&gt; &lt;a href=&quot;https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/&quot;&gt;https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/&lt;/a&gt;</description>
+        <ExtendedData>
+          <Data name="Jurisdiction">
+            <value>Suburban Maryland (Montgomery County)</value>
+          </Data>
+          <Data name="Direction_Lanes">
+            <value>Both directions / Mainline &amp; Beltway ramps</value>
+          </Data>
+          <Data name="Start_Time">
+            <value>2019-07-08 ~09:15 AM</value>
+          </Data>
+          <Data name="Duration">
+            <value>~6-10 hours (main roadway reopened after water/debris cleared)</value>
+          </Data>
+          <Data name="Impact">
+            <value>Swift rising water submerged vehicles; major swift-water rescues by MCFRS.</value>
+          </Data>
+          <Data name="Source">
+            <value>MCFRS / US Park Police / WTOP</value>
+          </Data>
+          <Data name="Source_URL">
+            <value>https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.1583,38.9728,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>I-495 Inner Loop (at MD-355 &amp; American Legion Bridge)</name>
+        <styleUrl>#style_md</styleUrl>
+        <description>&lt;b&gt;Jurisdiction:&lt;/b&gt; Suburban Maryland (Montgomery County)&lt;br/&gt;&lt;b&gt;Direction / Lanes:&lt;/b&gt; Inner Loop / Multiple lanes&lt;br/&gt;&lt;b&gt;Reported Start:&lt;/b&gt; 2019-07-08 ~09:00 AM&lt;br/&gt;&lt;b&gt;Duration / Reopening:&lt;/b&gt; ~2-4 hours (cleared by midday)&lt;br/&gt;&lt;b&gt;Impact:&lt;/b&gt; Jackknifed tractor-trailer near Rockville Pike and downed tree on vehicle near bridge.&lt;br/&gt;&lt;b&gt;Source:&lt;/b&gt; MDOT SHA / WTOP&lt;br/&gt;&lt;b&gt;Link:&lt;/b&gt; &lt;a href=&quot;https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/&quot;&gt;https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/&lt;/a&gt;</description>
+        <ExtendedData>
+          <Data name="Jurisdiction">
+            <value>Suburban Maryland (Montgomery County)</value>
+          </Data>
+          <Data name="Direction_Lanes">
+            <value>Inner Loop / Multiple lanes</value>
+          </Data>
+          <Data name="Start_Time">
+            <value>2019-07-08 ~09:00 AM</value>
+          </Data>
+          <Data name="Duration">
+            <value>~2-4 hours (cleared by midday)</value>
+          </Data>
+          <Data name="Impact">
+            <value>Jackknifed tractor-trailer near Rockville Pike and downed tree on vehicle near bridge.</value>
+          </Data>
+          <Data name="Source">
+            <value>MDOT SHA / WTOP</value>
+          </Data>
+          <Data name="Source_URL">
+            <value>https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.1182,39.0135,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>River Falls / Coach St &amp; Bethesda (Mass Ave / Little Falls Pkwy)</name>
+        <styleUrl>#style_md</styleUrl>
+        <description>&lt;b&gt;Jurisdiction:&lt;/b&gt; Suburban Maryland (Montgomery County)&lt;br/&gt;&lt;b&gt;Direction / Lanes:&lt;/b&gt; Both directions / Neighborhood streets&lt;br/&gt;&lt;b&gt;Reported Start:&lt;/b&gt; 2019-07-08 ~09:15 AM&lt;br/&gt;&lt;b&gt;Duration / Reopening:&lt;/b&gt; ~2-4 hours (debris cleanup into afternoon)&lt;br/&gt;&lt;b&gt;Impact:&lt;/b&gt; Severe neighborhood street flooding, floating vehicles, and water rescues.&lt;br/&gt;&lt;b&gt;Source:&lt;/b&gt; MCFRS / WTOP&lt;br/&gt;&lt;b&gt;Link:&lt;/b&gt; &lt;a href=&quot;https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/&quot;&gt;https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/&lt;/a&gt;</description>
+        <ExtendedData>
+          <Data name="Jurisdiction">
+            <value>Suburban Maryland (Montgomery County)</value>
+          </Data>
+          <Data name="Direction_Lanes">
+            <value>Both directions / Neighborhood streets</value>
+          </Data>
+          <Data name="Start_Time">
+            <value>2019-07-08 ~09:15 AM</value>
+          </Data>
+          <Data name="Duration">
+            <value>~2-4 hours (debris cleanup into afternoon)</value>
+          </Data>
+          <Data name="Impact">
+            <value>Severe neighborhood street flooding, floating vehicles, and water rescues.</value>
+          </Data>
+          <Data name="Source">
+            <value>MCFRS / WTOP</value>
+          </Data>
+          <Data name="Source_URL">
+            <value>https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-77.1065,38.9675,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>MD Route 450 (Defense Hwy, Davidsonville)</name>
+        <styleUrl>#style_md</styleUrl>
+        <description>&lt;b&gt;Jurisdiction:&lt;/b&gt; Suburban Maryland (Prince George's / Anne Arundel Border)&lt;br/&gt;&lt;b&gt;Direction / Lanes:&lt;/b&gt; Both directions / All lanes&lt;br/&gt;&lt;b&gt;Reported Start:&lt;/b&gt; 2019-07-08 ~10:30 AM&lt;br/&gt;&lt;b&gt;Duration / Reopening:&lt;/b&gt; ~24+ hours (remained closed into Tuesday morning, July 9)&lt;br/&gt;&lt;b&gt;Impact:&lt;/b&gt; High water over roadway.&lt;br/&gt;&lt;b&gt;Source:&lt;/b&gt; MDOT SHA / WTOP&lt;br/&gt;&lt;b&gt;Link:&lt;/b&gt; &lt;a href=&quot;https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/&quot;&gt;https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/&lt;/a&gt;</description>
+        <ExtendedData>
+          <Data name="Jurisdiction">
+            <value>Suburban Maryland (Prince George's / Anne Arundel Border)</value>
+          </Data>
+          <Data name="Direction_Lanes">
+            <value>Both directions / All lanes</value>
+          </Data>
+          <Data name="Start_Time">
+            <value>2019-07-08 ~10:30 AM</value>
+          </Data>
+          <Data name="Duration">
+            <value>~24+ hours (remained closed into Tuesday morning, July 9)</value>
+          </Data>
+          <Data name="Impact">
+            <value>High water over roadway.</value>
+          </Data>
+          <Data name="Source">
+            <value>MDOT SHA / WTOP</value>
+          </Data>
+          <Data name="Source_URL">
+            <value>https://wtop.com/local/2019/07/high-water-and-flooding-close-roads/</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-76.6283,38.9228,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>
